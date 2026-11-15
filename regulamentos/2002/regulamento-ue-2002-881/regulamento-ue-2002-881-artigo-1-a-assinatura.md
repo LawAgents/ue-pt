@@ -8,11 +8,11 @@ year: 2002
 date: 2002-05-27
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-10-10
-consolidated_celex: "02002R0881-20261010"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02002R0881-20261010"
+last_amended: 2026-11-05
+consolidated_celex: "02002R0881-20261105"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02002R0881-20261105"
 eli: "http://data.europa.eu/eli/reg/2002/881/oj"
-retrieved: 2026-11-01
+retrieved: 2026-11-15
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2002-881"
 part: "Artigo 1.º a Assinatura"

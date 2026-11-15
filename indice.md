@@ -34,7 +34,7 @@
 | indice-regulamentos-2009-a.md | Regulamento | 2009 | 2009 | 86 |
 | indice-regulamentos-2009-b.md | Regulamento | 2009 | 2009 | 86 |
 | indice-regulamentos-2009-c.md | Regulamento | 2009 | 2009 | 86 |
-| indice-regulamentos-2009-d.md | Regulamento | 2009 | 2009 | 46 |
+| indice-regulamentos-2009-d.md | Regulamento | 2009 | 2009 | 47 |
 | indice-regulamentos-2010-a.md | Regulamento | 2010 | 2010 | 85 |
 | indice-regulamentos-2010-b.md | Regulamento | 2010 | 2010 | 89 |
 | indice-regulamentos-2010-c.md | Regulamento | 2010 | 2010 | 88 |
@@ -82,5 +82,5 @@
 | indice-regulamentos-2024-c.md | Regulamento | 2024 | 2024 | 28 |
 | indice-regulamentos-2025-a.md | Regulamento | 2025 | 2025 | 84 |
 | indice-regulamentos-2025-b.md | Regulamento | 2025 | 2025 | 63 |
-| indice-regulamentos-2026-a.md | Regulamento | 2026 | 2026 | 82 |
-| indice-regulamentos-2026-b.md | Regulamento | 2026 | 2026 | 32 |
+| indice-regulamentos-2026-a.md | Regulamento | 2026 | 2026 | 81 |
+| indice-regulamentos-2026-b.md | Regulamento | 2026 | 2026 | 35 |

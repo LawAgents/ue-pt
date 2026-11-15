@@ -8,11 +8,11 @@ year: 2017
 date: 2017-04-05
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-07-19
-consolidated_celex: "02017R0745-20260719"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02017R0745-20260719"
+last_amended: 2026-11-09
+consolidated_celex: "02017R0745-20261109"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02017R0745-20261109"
 eli: "http://data.europa.eu/eli/reg/2017/745/oj"
-retrieved: 2026-10-21
+retrieved: 2026-11-15
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2017-745"
 part: "Anexo III a Anexo VI"
@@ -456,3 +456,27 @@ A identificação do software deve ser considerada o mecanismo de controlo do fa
 
 | 6.5.4. | Critérios de colocação da UDI para software <br> a) Quando o software é entregue num suporte físico, por exemplo em CD ou DVD, cada nível de embalagem deve ostentar a representação AIDC e HRI da UDI completa. A UDI aplicada ao suporte físico que contém o software e a sua embalagem deve ser idêntica à UDI atribuída ao nível do sistema de software; <br> b) A UDI deve ser fornecida num ecrã facilmente acessível ao utilizador num formato de texto simples de leitura fácil, como um ficheiro «acerca de» ou incluída no ecrã inicial; <br> c) O software que não disponha de uma interface de utilizador, como o software intermédio para conversão de imagens, deve ser capaz de transmitir a UDI através da interface de programação de aplicações (IPA); <br> d) Deve ser exigida apenas a parte legível (para leitura humana) da UDI nos visores eletrónicos do software. Não é necessária a marcação da UDI usando a AIDC nos visores eletrónicos, como o menu «acerca de», o ecrã de arranque, etc.; <br> e) O formato legível (para leitura humana) da UDI para o software deve incluir os identificadores de aplicação da norma das entidades emissoras que foi utilizada para ajudar o utilizador a identificar a UDI e a determinar a norma utilizada para a criar. |
 |---|---|
+
+6.6. Dispositivos altamente individualizados
+
+6.6.1. Lentes de contacto
+
+6.6.1.1. Lentes de contacto normais
+
+Deve ser atribuído um UDI-DI a lentes de contacto normais que tenham a mesma combinação de parâmetros de conceção da lente de contacto, incluindo, pelo menos, a curva base e o diâmetro
+
+(«Master UDI-DI») .
+
+Para além do requisito estabelecido na secção 3.9, deve ser exigido um novo
+
+Master UDI-DI sempre que se verifique uma alteração na combinação dos parâmetros de conceção referidos no primeiro parágrafo.
+
+6.6.1.2. Lentes de contacto feitas por medida
+
+Deve ser atribuído um UDI-DI a lentes de contacto feitas por medida que tenham a mesma combinação de parâmetros de conceção da lente de contacto, incluindo, pelo menos, a curva base e o diâmetro
+
+(«Master UDI-DI») .
+
+Para além do requisito estabelecido na secção 3.9, deve ser exigido um novo
+
+Master UDI-DI sempre que se verifique uma alteração na combinação dos parâmetros de conceção referidos no primeiro parágrafo.

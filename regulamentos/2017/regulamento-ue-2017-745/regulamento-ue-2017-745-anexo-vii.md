@@ -8,11 +8,11 @@ year: 2017
 date: 2017-04-05
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-07-19
-consolidated_celex: "02017R0745-20260719"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02017R0745-20260719"
+last_amended: 2026-11-09
+consolidated_celex: "02017R0745-20261109"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02017R0745-20261109"
 eli: "http://data.europa.eu/eli/reg/2017/745/oj"
-retrieved: 2026-10-21
+retrieved: 2026-11-15
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2017-745"
 part: "Anexo VII"

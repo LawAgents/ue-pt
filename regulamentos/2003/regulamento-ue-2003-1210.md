@@ -8,11 +8,11 @@ year: 2003
 date: 2003-07-07
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2025-12-24
-consolidated_celex: "02003R1210-20251224"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02003R1210-20251224"
+last_amended: 2026-10-24
+consolidated_celex: "02003R1210-20261024"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02003R1210-20261024"
 eli: "http://data.europa.eu/eli/reg/2003/1210/oj"
-retrieved: 2026-10-21
+retrieved: 2026-11-15
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 ---
 
@@ -1243,7 +1243,7 @@ Antigo Sub-Secretário para as Questões de Segurança, Ministério dos Negócio
 
 96. AVIATRANS ANSTALT (também conhecida por AVIATRANS ESTABLISHMENT). Endereço: Ruggell, Liechtenstein.
 
-97. LOGARCHEO S.A. (também conhecida por LOGARCHEO AG). Endereço: Chemin du Carmel, 1661 Le Paquier-Montbarry, Suíça. Outras informações: N.º Federal: CH-2 17-0-431-423-3 (Suíça).
+—————
 
 —————
 

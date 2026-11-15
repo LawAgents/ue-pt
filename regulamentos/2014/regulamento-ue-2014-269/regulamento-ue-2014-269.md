@@ -8,11 +8,11 @@ year: 2014
 date: 2014-03-17
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-08-07
-consolidated_celex: "02014R0269-20260807"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02014R0269-20260807"
+last_amended: 2026-09-28
+consolidated_celex: "02014R0269-20260928"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02014R0269-20260928"
 eli: "http://data.europa.eu/eli/reg/2014/269/oj"
-retrieved: 2026-10-21
+retrieved: 2026-11-15
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 ---
 

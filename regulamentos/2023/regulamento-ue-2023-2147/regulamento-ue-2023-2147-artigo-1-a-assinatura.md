@@ -8,11 +8,11 @@ year: 2023
 date: 2023-10-09
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-07-15
-consolidated_celex: "02023R2147-20260715"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02023R2147-20260715"
+last_amended: 2026-10-10
+consolidated_celex: "02023R2147-20261010"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02023R2147-20261010"
 eli: "http://data.europa.eu/eli/reg/2023/2147/oj"
-retrieved: 2026-10-21
+retrieved: 2026-11-15
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2023-2147"
 part: "Artigo 1.º a Assinatura"
