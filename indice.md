@@ -7,13 +7,13 @@
 | indice-diretivas-2006-2007.md | Diretiva | 2006 | 2007 | 69 |
 | indice-diretivas-2008-2008.md | Diretiva | 2008 | 2008 | 45 |
 | indice-diretivas-2009-2009.md | Diretiva | 2009 | 2009 | 65 |
-| indice-diretivas-2010-2012.md | Diretiva | 2010 | 2012 | 89 |
+| indice-diretivas-2010-2012.md | Diretiva | 2010 | 2012 | 88 |
 | indice-diretivas-2013-2013.md | Diretiva | 2013 | 2013 | 34 |
 | indice-diretivas-2014-2014.md | Diretiva | 2014 | 2014 | 62 |
 | indice-diretivas-2015-2017.md | Diretiva | 2015 | 2017 | 83 |
 | indice-diretivas-2018-2020.md | Diretiva | 2018 | 2020 | 88 |
 | indice-diretivas-2021-2023.md | Diretiva | 2021 | 2023 | 49 |
-| indice-diretivas-2024-2026.md | Diretiva | 2024 | 2026 | 80 |
+| indice-diretivas-2024-2026.md | Diretiva | 2024 | 2026 | 81 |
 | indice-regulamentos-1958-2000.md | Regulamento | 1958 | 2000 | 93 |
 | indice-regulamentos-2001-2003.md | Regulamento | 2001 | 2003 | 72 |
 | indice-regulamentos-2004-a.md | Regulamento | 2004 | 2004 | 84 |
@@ -34,7 +34,7 @@
 | indice-regulamentos-2009-a.md | Regulamento | 2009 | 2009 | 86 |
 | indice-regulamentos-2009-b.md | Regulamento | 2009 | 2009 | 86 |
 | indice-regulamentos-2009-c.md | Regulamento | 2009 | 2009 | 86 |
-| indice-regulamentos-2009-d.md | Regulamento | 2009 | 2009 | 47 |
+| indice-regulamentos-2009-d.md | Regulamento | 2009 | 2009 | 46 |
 | indice-regulamentos-2010-a.md | Regulamento | 2010 | 2010 | 85 |
 | indice-regulamentos-2010-b.md | Regulamento | 2010 | 2010 | 89 |
 | indice-regulamentos-2010-c.md | Regulamento | 2010 | 2010 | 88 |
@@ -83,4 +83,4 @@
 | indice-regulamentos-2025-a.md | Regulamento | 2025 | 2025 | 84 |
 | indice-regulamentos-2025-b.md | Regulamento | 2025 | 2025 | 63 |
 | indice-regulamentos-2026-a.md | Regulamento | 2026 | 2026 | 81 |
-| indice-regulamentos-2026-b.md | Regulamento | 2026 | 2026 | 35 |
+| indice-regulamentos-2026-b.md | Regulamento | 2026 | 2026 | 38 |
