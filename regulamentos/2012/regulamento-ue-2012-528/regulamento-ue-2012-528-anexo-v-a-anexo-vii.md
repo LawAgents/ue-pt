@@ -8,11 +8,11 @@ year: 2012
 date: 2012-05-22
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-08-19
-consolidated_celex: "02012R0528-20260819"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02012R0528-20260819"
+last_amended: 2026-11-23
+consolidated_celex: "02012R0528-20261123"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02012R0528-20261123"
 eli: "http://data.europa.eu/eli/reg/2012/528/oj"
-retrieved: 2026-10-21
+retrieved: 2026-11-29
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2012-528"
 part: "Anexo V a Anexo VII"

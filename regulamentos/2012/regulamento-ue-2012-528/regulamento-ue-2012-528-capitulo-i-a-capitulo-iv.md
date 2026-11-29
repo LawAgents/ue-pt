@@ -8,11 +8,11 @@ year: 2012
 date: 2012-05-22
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-08-19
-consolidated_celex: "02012R0528-20260819"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02012R0528-20260819"
+last_amended: 2026-11-23
+consolidated_celex: "02012R0528-20261123"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02012R0528-20261123"
 eli: "http://data.europa.eu/eli/reg/2012/528/oj"
-retrieved: 2026-10-21
+retrieved: 2026-11-29
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2012-528"
 part: "Capítulo I a Capítulo IV"
@@ -220,7 +220,7 @@ b) Produtos biocidas utilizados como adjuvantes tecnológicos na aceção do Reg
 
 7. Nenhuma disposição do presente regulamento impede os Estados-Membros de restringirem ou proibirem a utilização de produtos biocidas no abastecimento público de água potável.
 
-8. Os Estados-Membros podem prever derrogações ao presente regulamento em casos específicos, no que se refere a determinados produtos biocidas, estremes ou contidos em artigos tratados, quando necessário para os seus interesses em matéria de defesa.
+8. Os Estados-Membros podem aceitar derrogações do presente regulamento no que se refere a produtos biocidas, estremes ou contidos em artigos tratados, quando necessário para os seus interesses em matéria de defesa.
 
 9. A eliminação de substâncias ativas e produtos biocidas efetua-se nos termos da legislação nacional e da União em vigor, em matéria de resíduos.
 

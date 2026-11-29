@@ -1,22 +1,22 @@
 # Cobertura: Direito da União Europeia em português
 
-Números medidos nos cabeçalhos dos ficheiros publicados em 2026-11-22. Gerado por `scripts/estatisticas.py`.
+Números medidos nos cabeçalhos dos ficheiros publicados em 2026-11-29. Gerado por `scripts/estatisticas.py`.
 
-- Atos em vigor: **5.450**, em 9.137 ficheiros (380 MB sem compressão).
+- Atos em vigor: **5.454**, em 9.146 ficheiros (382 MB sem compressão).
 - Atos revogados listados em `revogados.md`: 0.
 
 ## Por tipo de ato
 
 | Tipo | Atos |
 | --- | ---: |
-| Regulamento | 4.606 |
-| Diretiva | 844 |
+| Regulamento | 4.609 |
+| Diretiva | 845 |
 
 ## Por versão do texto
 
 | Texto | Atos |
 | --- | ---: |
-| original sem consolidação | 4.016 |
+| original sem consolidação | 4.020 |
 | consolidado | 1.434 |
 
 ## Por década do ato
@@ -30,14 +30,14 @@ Números medidos nos cabeçalhos dos ficheiros publicados em 2026-11-22. Gerado 
 | 1990 | 119 |
 | 2000 | 1.749 |
 | 2010 | 2.314 |
-| 2020 | 1.219 |
+| 2020 | 1.223 |
 
 ## Por pasta
 
 | Pasta | Atos |
 | --- | ---: |
-| regulamentos | 4.606 |
-| diretivas | 844 |
+| regulamentos | 4.609 |
+| diretivas | 845 |
 
 ## O que ficou de fora e porquê
 

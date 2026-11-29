@@ -8,11 +8,11 @@ year: 2015
 date: 2015-02-20
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-05-13
-consolidated_celex: "02015R0340-20260513"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02015R0340-20260513"
+last_amended: 2026-09-24
+consolidated_celex: "02015R0340-20260924"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02015R0340-20260924"
 eli: "http://data.europa.eu/eli/reg/2015/340/oj"
-retrieved: 2026-10-21
+retrieved: 2026-11-29
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2015-340"
 part: "Anexo III a Anexo IV"

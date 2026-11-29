@@ -8,11 +8,11 @@ year: 2015
 date: 2015-02-20
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-05-13
-consolidated_celex: "02015R0340-20260513"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02015R0340-20260513"
+last_amended: 2026-09-24
+consolidated_celex: "02015R0340-20260924"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02015R0340-20260924"
 eli: "http://data.europa.eu/eli/reg/2015/340/oj"
-retrieved: 2026-10-21
+retrieved: 2026-11-29
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2015-340"
 part: "Anexo II a Apêndice 4 do anexo II"
@@ -61,6 +61,8 @@ a) a emissão, suspensão e cancelamento de licenças, qualificações, averbame
 b) a emissão de autorizações temporárias de instrutor responsável pela formação no posto de trabalho, em conformidade com a secção ATCO.C.025;
 
 c) a emissão de autorizações temporárias de avaliador, em conformidade com a secção ATCO.C.065;
+
+c-A) os pontos 1 e 2 do anexo II;
 
 d) a revalidação e renovação de averbamentos;
 
