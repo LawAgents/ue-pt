@@ -1,24 +1,24 @@
 ---
-id: "regulamento-ue-2004-883-anexo-x-a-anexo-xi"
+id: "regulamento-ue-2004-883-anexo-x-a-anexo-xiii"
 celex: "32004R0883"
-title: "Regulamento (CE) n.° 883/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo à coordenação dos sistemas de segurança social (Texto relevante para efeitos do EEE e para a Suíça) — Anexo X a Anexo XI"
+title: "Regulamento (CE) n.° 883/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo à coordenação dos sistemas de segurança social (Texto relevante para efeitos do EEE e para a Suíça) — Anexo X a Anexo XIII"
 type: "Regulamento"
 number: "883/2004"
 year: 2004
 date: 2004-04-29
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2019-07-31
-consolidated_celex: "02004R0883-20190731"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02004R0883-20190731"
+last_amended: 2026-11-01
+consolidated_celex: "02004R0883-20261101"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02004R0883-20261101"
 eli: "http://data.europa.eu/eli/reg/2004/883/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-06
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2004-883"
-part: "Anexo X a Anexo XI"
+part: "Anexo X a Anexo XIII"
 ---
 
-# Regulamento (CE) n.° 883/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo à coordenação dos sistemas de segurança social (Texto relevante para efeitos do EEE e para a Suíça) — Anexo X a Anexo XI
+# Regulamento (CE) n.° 883/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo à coordenação dos sistemas de segurança social (Texto relevante para efeitos do EEE e para a Suíça) — Anexo X a Anexo XIII
 
 ## Anexo X — PRESTAÇÕES PECUNIÁRIAS ESPECIAIS DE CARÁCTER NÃO CONTRIBUTIVO
 
@@ -34,9 +34,7 @@ b) Rendimento garantido dos idosos (lei de 22 de Março de 2001).
 
 Pensão social de velhice (artigo 89.º do Código dos Seguros Sociais).
 
-**REPÚBLICA CHECA**
-
-Subsídio social (Lei 117/1995 Sb. relativa à Assistência Social do Estado).
+—————
 
 **DINAMARCA**
 
@@ -46,13 +44,15 @@ Despesas de habitação dos titulares de pensões (Lei sobre o auxílio à habit
 
 a) Rendimento básico de subsistência para pessoas idosas e para pessoas com reduzida capacidade de ganho, ao abrigo do capítulo 4 do Livro XII do Código Social;
 
-b) As prestações destinadas a garantir meios de subsistência que sejam abrangidas pelo seguro de base para candidatos a emprego, salvo se, no que diz respeito a estas prestações, estiverem cumpridos os critérios de elegibilidade para um complemento temporário na sequência do pagamento de prestações de desemprego (n.º 1 do artigo 24.º do Livro II do Código da Segurança Social).
+b) Bürgergeld, seguro de base para candidatos a emprego em conformidade com o volume II do Código de Segurança Social.
 
 **ESTÓNIA**
 
-a) Subsídio para adultos com deficiência (Lei relativa às prestações sociais para pessoas com deficiência, de 27 de Janeiro de 1999);
+—————
 
-b) Subsídio de desemprego do Estado (Lei relativa aos serviços e ao apoio ao mercado de trabalho, de 29 de Setembro de 2005).
+b) Subsídio de desemprego do Estado (Lei relativa aos serviços e ao apoio ao mercado de trabalho, de 29 de Setembro de 2005);
+
+c) Subsídio de subsistência para pensionistas que vivem sozinhos (Lei de 6 de setembro de 2016 relativa à segurança social)
 
 **IRLANDA**
 
@@ -78,9 +78,7 @@ a) Rendimento mínimo garantido (Lei n.º 13/82, de 7 de Abril de 1982);
 
 b) Prestações pecuniárias de assistência aos idosos e aos inválidos impossibilitados de trabalhar (Decreto Real n.º 2620/81 de 24 de Julho de 1981);
 
-c)
-
-i) pensões de invalidez e de reforma de natureza não contributiva, referidas no n.º 1 do artigo 38.º do texto consolidado da Lei Geral da Segurança Social, aprovada pelo Decreto-Lei Real n.º 1/1994, de 20 de Junho de 1994, e
+c) i) pensões de invalidez e de reforma de natureza não contributiva, referidas no n.º 1 do artigo 38.º do texto consolidado da Lei Geral da Segurança Social, aprovada pelo Decreto-Lei Real n.º 1/1994, de 20 de Junho de 1994, e
 
 ii) as prestações que complementam as pensões acima referidas previstas na legislação das Comunidades Autónomas, nos casos em que esses complementos garantem um rendimento mínimo de subsistência, tendo em conta a situação económica e social nas Comunidades Autónomas em questão;
 
@@ -136,11 +134,11 @@ b) Subsídio de compensação das despesas de transporte para pessoas deficiente
 
 **LITUÂNIA**
 
-a) Pensão social (Lei de 2005 relativa às prestações sociais do Estado, artigo 5.º);
+a) Pensões sociais de invalidez e de velhice (Lei de 2005 relativa às pensões sociais, artigos 5.º e 6.º);
 
-b) Prestação de assistência (Lei de 2005 relativa às prestações sociais do Estado, artigo 15.º);
+b) Prestação de assistência (Lei de 2005 relativa às pensões sociais, artigo 12.º);
 
-c) Compensação por transporte especial para deficientes com problemas de mobilidade (Lei de 2000 relativa às compensações de transporte, artigo 7.º).
+c) Subsídio de compensação de transporte para deficientes com problemas de mobilidade, concedido antes de 2019 ao abrigo da Lei relativa às compensações de transporte.
 
 **LUXEMBURGO**
 
@@ -150,9 +148,9 @@ Subsídio especial para grandes inválidos (n.º 2 do artigo 1.º da Lei de 12 d
 
 a) Anuidade de invalidez [Decreto n.º 83/1987 (XII 27) do Conselho de Ministros relativo à Anuidade de Invalidez];
 
-b) Subsídio de velhice de carácter não contributivo (Lei III de 1993 relativa à Administração Social e às Prestações Sociais);
+b) Subsídio de velhice de carácter não contributivo (Lei III de 1993 relativa à Administração Social e às Prestações Sociais).
 
-c) Subsídio de transporte [Decreto governamental n.º 164/1995 (XII 27) relativo aos subsídios de transportes para pessoas com deficiências físicas graves].
+—————
 
 **MALTA**
 
@@ -168,27 +166,33 @@ b) Lei sobre as prestações complementares de 6 de Novembro de 1986 (TW).
 
 **ÁUSTRIA**
 
-Subsídio compensatório [Lei Federal de 9 de Setembro de 1955 relativa ao Sistema de Segurança Social (ASVG), Lei Federal de 11 de Outubro de 1978 relativa à segurança social das pessoas que exercem uma actividade industrial ou comercial (GSVG) e Lei Federal de 11 de Outubro de 1978 relativa à segurança social dos agricultores (BSVG)].
+a) Subsídio compensatório [Lei Federal de 9 de setembro de 1955 relativa ao Sistema de Segurança Social (ASVG), Lei Federal de 11 de outubro de 1978 relativa à segurança social das pessoas que exercem uma atividade industrial ou comercial (GSVG) e Lei Federal de 11 de outubro de 1978 relativa à segurança social dos agricultores (BSVG)];
+
+b) Subsídio complementar (Lei Federal de 18 de novembro de 1965 relativa aos direitos a pensão dos funcionários federais, dos sobrevivos e dependentes – Pensionsgesetz 1965 (PG 1965); Lei federal relativa às prestações de reforma dos funcionários dos caminhos de ferro federais austríacos – Bundesbahn-Pensionsgesetz (BB-PG); Lei federal de 9 de julho de 1958 relativa às prestações de reforma e de pensão dos trabalhadores dos teatros federais [Bundestheaterpensionsgesetz (BThPG)].
 
 **POLÓNIA**
 
-Pensão social (Lei de 27 de Junho de 2003 relativa à assistência social).
+a) Pensão social (Lei de 27 de junho de 2003 relativa às pensões sociais);
+
+b) Prestação parental complementar (Lei de 31 de janeiro de 2019 relativa à prestação parental complementar);
+
+c) Prestação complementar para pessoas incapazes de viver de forma autónoma (Lei de 31 de julho de 2019 relativa às prestações complementares para pessoas incapazes de viver de forma autónoma).
 
 **PORTUGAL**
 
-a) Pensão social de velhice e pensão social de invalidez (não contributivas) (Decreto-Lei n.º 464/80, de 13 de Outubro de 1980);
+a) Pensão de velhice (não contributiva) (Decreto-Lei n.º 464/80, de 13 de outubro de 1980);,
 
 b) Pensão de viuvez (não contributiva) (Decreto Regulamentar n.º 52/81, de 11 de Novembro de 1981);
 
 c) Complemento solidário para idosos (Decreto-Lei N.º 232/2005, de 29 de Dezembro de 2005, alterado pelo Decreto-Lei n.º 236/2006, de 11 de Dezembro de 2006).
 
-**ESLOVÉNIA**
+d) A componente base e o complemento da prestação social para a inclusão (Decreto-lei n.º 126-A/2017, de 6 de outubro de 2017, conforme alterado).
 
-a) Pensão estatal (Lei relativa ao seguro de pensões e de invalidez, de 23 de Dezembro de 1999);
+**ROMÉNIA**
 
-b) Complemento dos rendimentos dos reformados (Lei relativa ao seguro de pensões e de invalidez, de 23 de Dezembro de 1999);
+Subsídio social para os pensionistas (Decreto Urgente do Governo n.º 6/2009, que estabelece uma pensão social mínima garantida, aprovado pela Lei n.º 196/2009).
 
-c) Subsídio de subsistência (Lei de 23 de Dezembro de 1999 relativa ao seguro de pensões e de invalidez).
+—————
 
 **ESLOVÁQUIA**
 
@@ -200,15 +204,15 @@ b) Pensão social concedida antes de 1 de Janeiro de 2004.
 
 a) Subsídio de habitação para reformados (Lei n.º 571/2007 relativa ao subsídio de alojamento para reformados);
 
-b) Apoio do mercado de trabalho (Lei 1290/2002 relativa ao subsídio de desemprego);
+b) Apoio do mercado de trabalho (Lei 1290/2002 relativa ao subsídio de desemprego).
 
-c) Assistência especial aos imigrantes (Lei 1192/2002 relativa à assistência especial aos imigrantes).
+—————
 
 **SUÉCIA**
 
-a) Subsídio de habitação para reformados (Lei 761/2001);
+a) Subsídio de habitação para reformados (capítulos 99 a 103 do Código da Segurança Social) (2010:110);
 
-b) Apoio financeiro a pessoas idosas (Lei 2001:853).
+b) Apoio à subsistência a pessoas idosas (capítulo 74 do Código da Segurança Social) (2010:110).
 
 **REINO UNIDO**
 
@@ -220,7 +224,25 @@ b) Subsídios para candidatos a emprego com base nos rendimentos [Lei relativa a
 
 d) Componente de mobilidade do subsídio de subsistência para deficientes [Lei relativa às contribuições e prestações de segurança social de 1992 e Lei relativa às contribuições e prestações de segurança social (Irlanda do Norte) de 1992];
 
-e) Subsídio de emprego e auxílio com base no rendimento [Welfare Reform Act 2007 e Welfare Reform Act (Irlanda do Norte) 2007)].
+e) Subsídio de emprego e auxílio com base no rendimento [Welfare Reform Act 2007 e Welfare Reform Act (Irlanda do Norte) 2007)];
+
+f) Componente de mobilidade do subsídio de autonomia pessoal [na legislação britânica, parte 4 da Welfare Reform Act (Lei sobre a reforma da segurança social) de 2012, e na legislação da Irlanda do Norte, parte 5 da Welfare Reform (Northern Ireland) Order (Despacho relativo à reforma da segurança social – Irlanda do Norte) de 2015 (S.I. 2015/2006 N.I. 1)];
+
+g) Subsídio de alimentação Best Start Foods [Welfare Foods (Best Start Foods) (Escócia) Regulations de 2019 (SSI 2019/193)];
+
+h) Pacote de subsídios parentais Best Start Grants (subsídio de gravidez e para bebés, subsídio de aprendizagem precoce, subsídio de idade escolar) [The Early Years Assistance (Best Start Grants) (Escócia) Regulations de 2018 (SSI 2018/370)];
+
+i) Subsídio de funeral [Funeral support assistance (Escócia) Regulations de 2019 (SSI 2019/292)];
+
+j) Prestação escocesa por filho a cargo [Scottish Child Payment Regulations de 2020 (SSI 2020/XX)];
+
+k) Componente de mobilidade do subsídio por deficiência para crianças [The Disability Assistance for Children and Young People (Escócia) Regulations de 2021 (SSI 2021/174)];
+
+l) Componente de mobilidade do subsídio de invalidez para adultos [Social Security (Scotland) Act 2018 («SS (S) A»)] e assistência a pessoas em idade ativa com deficiência (Escócia) – Regulations de 2022;
+
+m) Subsídio de aquecimento no inverno para pensionistas [The Winter Heating Assistance (Pension Age) (Scotland) Amendment Regulations 2025];
+
+n) Subsídio para combustíveis no inverno [The Social Fund Winter Fuel Payment Regulations 2025].
 
 ## Anexo XI — DISPOSIÇÕES ESPECIAIS DE APLICAÇÃO DAS LEGISLAÇÕES DOS ESTADOS-MEMBROS
 
@@ -232,7 +254,9 @@ O n.º 1 do artigo 33.º da Lei relativa ao seguro de doença búlgara aplica-se
 
 **REPÚBLICA CHECA**
 
-Para efeitos de definição de «membros da família» nos termos do n.º 1 do artigo 1.º, o termo «cônjuge» abrange também os parceiros registados, na acepção da Lei checa n.º 115/2006 Coll., relativa às parcerias registadas.
+1. Para efeitos de definição de «membros da família» nos termos do artigo 1.º, alínea i), o termo «cônjuge» abrange também os parceiros registados, na aceção da Lei checa n.º 115/2006 Coll., relativa às parcerias registadas.
+
+2. Não obstante o disposto nos artigos 5.º e 6.º do presente regulamento, para efeitos da concessão da prestação complementar em relação a períodos de seguro cumpridos ao abrigo da legislação da antiga República Federativa Checa e Eslovaca, apenas os períodos de seguro cumpridos ao abrigo da legislação checa podem ser tidos em conta para preencher a condição de pelo menos um ano de seguro de pensão checa no período definido após a data da dissolução da federação (§ 106a, n.º 1, alínea b), da Lei n.º 155/1995 Col., relativa ao seguro de pensões).
 
 **DINAMARCA**
 
@@ -256,7 +280,7 @@ b) As disposições acima referidas não são aplicáveis para efeitos do direit
 
 2. Sem prejuízo do artigo 5.º, alínea a), do presente regulamento e do artigo 7.º do Sozialgesetzbuch VI (Livro VI do Código Social), uma pessoa que esteja abrangida pelo seguro obrigatório noutro Estado-Membro, ou que receba uma pensão por velhice ao abrigo da legislação de outro Estado-Membro, pode subscrever o regime de seguro voluntário na Alemanha.
 
-3. Para efeitos da atribuição de prestações pecuniárias ao abrigo do § 47(1) do Sozialgesetzbuch V, do §47(1) do Sozialgesetzbuch VII e do §200(2) do Reichsversicherungsordnung a pessoas seguradas residentes noutro Estado-Membro, os regimes de seguro alemães calculam o pagamento líquido, que é utilizado para avaliar as prestações, como se a pessoa segurada residisse em território alemão, a menos que a pessoa segurada requeira uma avaliação com base no pagamento líquido que efectivamente recebe.
+3. Para efeitos da concessão de prestações pecuniárias ao abrigo do § 47(1) do Sozialgesetzbuch V, do § 47(1) do Sozialgesetzbuch VII e do § 24i do Sozialgesetzbuch V a pessoas seguradas residentes noutro Estado-Membro, os regimes de seguro alemães calculam o pagamento líquido, que é utilizado para determinar as prestações, como se a pessoa segurada residisse em território alemão, a menos que a pessoa segurada requeira que sejam determinadas com base no pagamento líquido que efetivamente recebe. Para efeitos da concessão da prestação por licença parental ao abrigo da Lei relativa à prestação parental e à licença parental (BEEG) às pessoas que residem noutro Estado-Membro, a instituição competente no que respeita à prestação por licença parental alemã calcula o rendimento mensal médio nos termos dos § § 2c a 2f da referida lei, para que o montante da prestação seja determinado como se a pessoa residisse na Alemanha. Assim, se for aplicável a classe de imposto IV nos termos do segundo período do § 2e(3) da BEEG porque o beneficiário não estava classificado em qualquer escalão de imposto alemão durante o período de referência, este pode pedir que a prestação por licença parental seja determinada com base nos seus rendimentos líquidos efetivos tributados no Estado-Membro de residência.
 
 4. Os nacionais de outros Estados-Membros cujo lugar de residência ou domicílio habitual se situe fora do território alemão e que preencham as condições gerais do regime alemão de seguro de pensão podem pagar contribuições voluntárias apenas no caso de terem beneficiado a título voluntário ou obrigatório do regime alemão de seguro de pensão num período anterior; esta disposição é igualmente aplicável aos apátridas e refugiados cujo lugar de residência ou domicílio habitual se situe noutro Estado-Membro.
 
@@ -270,7 +294,9 @@ b) As disposições acima referidas não são aplicáveis para efeitos do direit
 
 **ESTÓNIA**
 
-Para efeitos de cálculo da prestação parental, considera-se que os períodos de emprego cumpridos em Estados-Membros diferentes da Estónia se baseiam no mesmo montante médio de encargos sociais pagos na Estónia nos períodos de emprego aos quais se adicionam. Se, no ano de referência, a pessoa exercer uma actividade profissional apenas noutros Estados-Membros, o cálculo da prestação baseia-se no montante médio de encargos sociais pago na Estónia entre o ano de referência e a licença de maternidade.
+1. Para efeitos de cálculo da prestação parental, considera-se que os períodos de emprego cumpridos em Estados-Membros diferentes da Estónia se baseiam no mesmo montante médio de encargos sociais pagos na Estónia nos períodos de emprego aos quais se adicionam. Se, no ano de referência, a pessoa exercer uma atividade profissional apenas noutros Estados-Membros, o cálculo da prestação baseia-se no montante médio de encargos sociais pago na Estónia entre o ano de referência e a licença de maternidade.
+
+2. Para efeitos do cálculo pro rata do subsídio de capacidade de trabalho reduzida nos termos do artigo 52.º, n.º 1, alínea b), do presente regulamento, os períodos de residência cumpridos na Estónia serão tidos em conta a partir dos 16 anos de idade até à ocorrência da eventualidade em causa.
 
 **IRLANDA**
 
@@ -306,55 +332,33 @@ b) Ao montante da pensão obtido será acrescentado o montante dos aumentos e re
 
 **CHIPRE**
 
-Para efeitos da aplicação do disposto nos artigos 6.º, 51.º e 61.º do presente regulamento, para qualquer período com início em 6 de Outubro de 1980 ou após essa data, uma semana de seguro ao abrigo da legislação da República de Chipre é determinada através da divisão do montante total da remuneração sujeita a contribuição durante o período relevante pelo montante semanal da remuneração de base sujeita a contribuição durante o exercício anual em causa, desde que o número de semanas assim determinado não exceda o número de semanas do período em questão.
+Para efeitos da aplicação do disposto nos artigos 6.º, 51.º e 60.º-A do presente regulamento, para qualquer período com início em 6 de outubro de 1980 ou após essa data, uma semana de seguro ao abrigo da legislação da República de Chipre é determinada através da divisão do montante total da remuneração sujeita a contribuição durante o período relevante pelo montante semanal da remuneração de base sujeita a contribuição durante o exercício anual em causa, desde que o número de semanas assim determinado não exceda o número de semanas do período em questão.
 
 **MALTA**
 
 Disposições especiais aplicáveis a funcionários públicos
 
-a) Unicamente para efeitos da aplicação dos artigos 49.º e 60.º do presente regulamento, os trabalhadores por conta de outrem ao abrigo da Lei relativa às forças armadas de Malta (capítulo 220 das Leis de Malta), da Lei relativa à polícia (capítulo 164 das Leis de Malta) e da Lei relativa às prisões (capítulo 260 das Leis de Malta) são considerados funcionários públicos;
+a) Unicamente para efeitos da aplicação dos artigos 49.º e 60.º do presente regulamento, os trabalhadores por conta de outrem ao abrigo da Lei relativa às forças armadas de Malta (capítulo 220 das Leis de Malta), da Lei relativa à polícia (capítulo 164 das Leis de Malta), da Lei relativa às prisões (capítulo 260 das Leis de Malta) e da Lei relativa à proteção civil (capítulo 411 das Leis de Malta) são considerados funcionários públicos.
 
 b) As pensões atribuídas ao abrigo das leis acima citadas e do Decreto Regulamentar relativo às Pensões (capítulo 93 das Leis de Malta) são, exclusivamente para efeitos da alínea e) do artigo 1.º do presente regulamento, equiparadas a um «regime especial para funcionários públicos».
 
 **PAÍSES BAIXOS**
 
-1. Seguro de cuidados de saúde
+**1. Seguro de cuidados de saúde**
 
 a) No que diz respeito ao direito às prestações em espécie ao abrigo da legislação dos Países Baixos, deve entender-se por beneficiário das prestações em espécie para efeitos da aplicação dos capítulos 1 e 2 do título III do presente regulamento:
 
-i) a pessoa obrigada a subscrever um seguro junto de um segurador de cuidados de saúde, nos termos do artigo 2.º da Zorgverzekeringswet (Lei relativa aos Seguros de Cuidados de Saúde), e
+i) pessoas obrigadas a subscrever um seguro junto de um segurador de cuidados de saúde, nos termos da Zorgverzekeringswet (Lei relativa ao Seguro de Cuidados de Saúde), e
 
-ii) Quando não estejam já abrangidos pela subalínea i), os membros da família de militares no activo que residam noutro Estado-Membro e as pessoas que residam noutro Estado-Membro e que, ao abrigo do presente regulamento, tenham direito a cuidados de saúde no seu país de residência, sendo os custos suportados pelos Países Baixos;
+ii) as pessoas que, não estando abrangidas pela subalínea i), sejam residentes noutro Estado-Membro e que, ao abrigo do presente regulamento, tenham direito a cuidados de saúde no seu país de residência, sendo os custos suportados pelos Países Baixos;
 
-b) As pessoas referidas na subalínea i) da alínea a) do n.º 1 devem, nos termos das disposições da Zorgverzekeringswet (Lei relativa ao Seguro de Cuidados de Saúde), subscrever um seguro junto de um segurador de cuidados de saúde, e as pessoas referidas na subalínea ii) da alínea a) do n.º 1 devem inscrever-se no College voor zorgverzekeringen (Instituição de Seguro de Cuidados de Saúde);
+b) As pessoas referidas no n.º 1, alínea a), subalínea i), devem, nos termos das disposições da Zorgverzekeringswet (Lei relativa ao Seguro de Cuidados de Saúde), subscrever um seguro junto de um segurador de cuidados de saúde; e as pessoas referidas no n.º 1, alínea a), subalínea ii), devem inscrever-se no CAK;
 
-c) As disposições da Zorgverzekeringswet (Lei relativa ao Seguro de Cuidados de Saúde) e da Algemene Wet Bijzondere Ziektekosten (Lei geral relativa a encargos especiais de doença) relativas à responsabilidade pelo pagamento de contribuições aplicam-se às pessoas referidas na alínea a) e aos membros das respectivas famílias. No que respeita aos membros da família, as contribuições são da responsabilidade da pessoa que goza do direito aos cuidados de saúde, com excepção dos membros das famílias de militares que residam noutro Estado-Membro, a quem tais contribuições são cobradas directamente;
+c) As disposições da Zorgverzekeringswet (Lei relativa aos seguros de cuidados de saúde) e da Wet langdurige zorg (Lei relativa aos cuidados de longa duração) relativas à responsabilidade pelo pagamento de contribuições aplicam-se às pessoas referidas na alínea a) e aos membros das respetivas famílias. No que respeita aos membros da família, as contribuições são da responsabilidade da pessoa a quem é conferido o direito aos cuidados de saúde;
 
-d) As disposições da Zorgverzekeringswet (Lei relativa ao Seguro de Cuidados de Saúde) referentes à subscrição tardia de um seguro aplicam-se, com as necessárias adaptações, em caso de inscrição tardia junto do College voor zorgverzekeringen (Instituição de Seguro de Cuidados de Saúde) das pessoas referidas na subalínea ii) da alínea a) do n.º 1;
+d) Os beneficiários das prestações em espécie ao abrigo da legislação de um Estado-Membro que não os Países Baixos, residentes ou em estada temporária nos Países Baixos, têm direito a receber, da instituição do lugar de residência ou do lugar de estada, prestações em espécie nos termos da apólice oferecida às pessoas seguradas nos Países Baixos, nos termos do artigo 11.º, n.ºs 1, 2 e 3, da Zorgverzekeringswet (Lei relativa aos seguros de cuidados de saúde), assim como as prestações em espécie previstas pela Wet langdurige zorg (Lei relativa aos cuidados de longa duração);
 
-e) Os beneficiários das prestações em espécie ao abrigo da legislação de um Estado-Membro que não os Países Baixos, residentes ou em estada temporária nos Países Baixos, têm direito a receber, da instituição do lugar de residência ou do lugar de estada, prestações em espécie nos termos da apólice oferecida às pessoas seguradas nos Países Baixos, nos termos dos n.ºs 1, 2 e 3 do artigo 11.º e do n.º 1 do artigo 19.º da Zorgverzekeringswet (Lei relativa ao Seguro de Cuidados de Saúde), assim como as prestações em espécie previstas pela Algemene Wet Bijzondere Ziektekosten (Lei geral relativa a encargos especiais de doença);
-
-f) Para efeitos dos artigos 23.º a 30.º do presente regulamento, (para além das pensões abrangidas pelo título III, capítulos 4 e 5 do presente regulamento) são equiparadas às pensões devidas ao abrigo da legislação dos Países Baixos:
-
-— as pensões concedidas ao abrigo da Lei de 6 de Janeiro de 1966 relativa às pensões de funcionários públicos e seus sobreviventes (Algemene burgerlijke pensioenwet – Lei Geral sobre as Pensões da Função Pública),
-
-— as pensões concedidas ao abrigo da Lei de 6 de Outubro de 1966, que regula as pensões dos militares e seus parentes sobrevivos (Algemene militaire pensioenwet) (lei geral sobre as pensões dos militares),
-
-— as prestações por incapacidade de trabalho concedidas ao abrigo da Lei de 7 de Junho de 1972 relativa a prestações por incapacidade de trabalho dos militares (Wetarbeidsongeschiktheidsvoorziening militairen – Lei sobre a Incapacidade de Trabalho dos Militares),
-
-— as pensões concedidas ao abrigo da Lei de 15 de Fevereiro de 1967 que regula as pensões dos membros do pessoal dos caminhos-de-ferro neerlandeses (NV Nederlandse Spoorwegen) e seus sobreviventes (Spoorwegpensioenwet – Lei sobre as Pensões dos Caminhos-de-Ferro),
-
-— as pensões concedidas ao abrigo do Reglement Dienstvoorwaarden Nederlandse Spoorwegen (Regulamento relativo às Condições de Trabalho nos Caminhos-de-Ferro dos Países Baixos),
-
-— as prestações concedidas aos reformados antes de atingirem a idade de acesso à pensão de 65 anos ao abrigo de um regime de pensão que tenha por fim proporcionar um rendimento na velhice aos antigos trabalhadores por conta de outrem, ou prestações concedidas em caso de abandono prematuro do mercado de trabalho ao abrigo de um regime estabelecido pelo Estado ou por uma convenção colectiva de trabalho para pessoas com 55 anos ou mais,
-
-— as prestações atribuídas a militares e a funcionários públicos a título de um regime aplicável em caso de despedimento, plano de reforma complementar ou reforma antecipada;
-
-—————
-
-—————
-
-h) Para efeitos do artigo 18.º, do n.º 1, do presente regulamento, as pessoas referidas no n.º 1, alínea a), subalínea ii), do presente anexo que permaneçam temporariamente nos Países Baixos têm direito a prestações em espécie de acordo com as condições oferecidas às pessoas seguradas nos Países Baixos pela instituição do lugar de estada, com base no artigo 11.º, n.ºs 1, 2 e 3, e no artigo 19.º, n.º 1, da Zorgverzekeringswet (Lei relativa ao Seguro de Cuidados de Saúde), assim como a prestações em espécie previstas pela Algemene Wet Bijzondere Ziektekosten (Lei geral relativa a encargos especiais de doença).
+e) O ponto 1, alínea f), na versão em vigor antes de 1 de novembro de 2026, continua a aplicar-se às pessoas que receberam uma prestação referida nessa disposição nessa data e que se inscreveram no CAK.
 
 2. Aplicação da Algemene Ouderdomswet (AOW)
 
@@ -476,21 +480,21 @@ b) Para o cálculo das prestações ao abrigo da WAO, da WIA ou da WAZ, as insti
 
 3. Caso, nos termos do artigo 6.º do presente regulamento, tenham sido cumpridos períodos equiparados ao abrigo do regime austríaco de seguro de pensão, mas não possam constituir uma base de cálculo nos termos dos artigos 238.º e 239.º da Allgemeines Sozialversicherungsgesetz (ASVG) (Lei Geral da Segurança Social), dos artigos 122.º e 123.º da Gewerbliches Sozialversicherungsgesetz (GSVG) (Lei Federal sobre a Segurança Social das Pessoas que exercem uma actividade industrial ou comercial) e dos artigos 113.º e 114.º da Bauern-Sozialversicherungsgesetz (BSVG) (Lei sobre a Segurança Social dos Agricultores), deve utilizar-se a base de cálculo relativa aos períodos de educação de filhos nos termos do artigo 239.º da ASVG, do artigo 123.º da GSVG e do artigo 114.º da BSVG.
 
+**ESLOVÁQUIA**
+
+Não obstante o disposto nos artigos 5.º e 6.º do presente regulamento, para efeitos da concessão da prestação complementar em relação a períodos de seguro cumpridos ao abrigo da legislação da antiga República Federativa Checa e Eslovaca, apenas os períodos de seguro cumpridos ao abrigo da legislação eslovaca podem ser tidos em conta para preencher a condição de pelo menos um ano de seguro de pensão eslovaca no período definido após a data da dissolução da federação (§ 66a, n.º 1, alínea b), da Lei n.º 461/2003 Col., relativa à segurança social).
+
 **FINLÂNDIA**
 
-1. Para efeitos da determinação de direitos e do cálculo do montante da pensão nacional finlandesa ao abrigo dos artigos 52.º a 54.º do presente regulamento, as pensões adquiridas ao abrigo da legislação de outro Estado-Membro são tratadas do mesmo modo que as pensões adquiridas ao abrigo da legislação finlandesa.
+—————
 
 2. Para efeitos da subalínea i) da alínea b) do n.º 1 do artigo 52.º do presente regulamento e do cálculo da remuneração relativa ao período creditado ao abrigo da legislação finlandesa sobre pensões em função da remuneração, sempre que uma pessoa tenha cumprido períodos de seguro de pensão com base no exercício de uma actividade por conta de outrem ou por conta própria noutro Estado-Membro em relação a uma parte do período de referência previsto pela legislação finlandesa, as remunerações relativas ao período creditado são equivalentes à soma das remunerações obtidas durante a parte do período de referência passado na Finlândia, dividido pelo número de meses do período de referência em que foram cumpridos períodos de seguro na Finlândia.
 
 **SUÉCIA**
 
-1. Quando o subsídio parental for pago ao abrigo do disposto no artigo 67.º do presente regulamento a um familiar que não exerça qualquer actividade por conta de outrem, o referido subsídio é pago ao nível correspondente ao nível de base ou ao nível mais baixo.
+—————
 
-2. Para efeitos do cálculo do subsídio parental nos termos do ponto 6 do capítulo 4 da Lag (1962:381) om allmän försäkring (Lei de Seguro Social), destinado a pessoas habilitadas a auferir tal subsídio com base na sua actividade profissional, aplica-se o seguinte:
-
-Relativamente a um progenitor cujo rendimento que lhe confere direito à prestação por doença seja calculado com base no rendimento proveniente de uma actividade assalariada na Suécia, o requisito de ter estado segurado em relação a tal prestação acima do nível mínimo durante, pelo menos, 240 dias consecutivos antes do nascimento da criança considera-se cumprido se, nesse período, o progenitor tiver auferido rendimentos provenientes de uma actividade assalariada noutro Estado-Membro correspondentes a um prémio de seguro superior ao nível mínimo.
-
-3. As disposições do presente regulamento relativas à totalização de períodos de seguros e períodos de residência não se aplicam às disposições transitórias da legislação sueca sobre o direito à pensão garantida para pessoas nascidas em 1937 ou antes que tenham sido residentes na Suécia durante um período específico antes de terem requerido uma pensão (Lei 2000:798).
+3. As disposições do presente regulamento relativas à totalização de períodos de seguros e períodos de residência não se aplicam às disposições transitórias da legislação sueca sobre o direito à pensão garantida para pessoas nascidas em 1937 ou antes que tenham sido residentes na Suécia durante um período específico antes de terem requerido uma pensão (capítulo 6 da Lei (2010:111) relativa à introdução do Código da Segurança Social relativa aos capítulos 53-74).,
 
 4. No cálculo do rendimento teórico para determinação da prestação de doença em função da remuneração e do rendimento de regresso à actividade económica em função da remuneração nos termos de capítulo 8 da Lag (1962:381) om allmän försäkring (Lei de Seguro Social), aplica-se o seguinte:
 
@@ -498,39 +502,55 @@ a) Quando, no período de referência, o segurado esteve abrangido pela legisla�
 
 b) Quando as prestações forem calculadas nos termos do artigo 46.º do presente regulamento e a pessoa não estiver segurada na Suécia, o período de referência é determinado nos termos dos n.ºs 2 e 8 do capítulo 8 da lei supracitada, como se a pessoa em causa estivesse segurada na Suécia. Se, durante este período, a pessoa em causa não possuir rendimentos que lhe confiram direito à pensão nos termos da Lei sobre pensões de velhice com base no rendimento (Lei 1998:674), o período de referência é calculado a partir do primeiro momento em que o segurado auferiu rendimentos provenientes de uma actividade profissional na Suécia.
 
-5. a) Para efeitos do cálculo do capital de pensão teórico a considerar para a determinação da pensão de sobrevivência com base no rendimento (Lei 2000:461), se não for cumprido o requisito da legislação sueca para a aquisição do direito a pensão de um período de, pelo menos, três dos cinco anos civis que precedem imediatamente a morte do segurado (período de referência), devem igualmente ser tidos em conta os períodos de seguro cumpridos noutros Estados-Membros como se tivessem sido cumpridos na Suécia. Considera-se que os períodos de seguro cumpridos noutros Estados-Membros se baseiam no valor médio da pensão sueca de base. Se a pessoa em causa apenas tiver adquirido na Suécia um ano relativo a uma pensão de base, cada período de seguro cumprido noutro Estado-Membro é considerado equivalente ao montante correspondente;
+5. a) Para efeitos do cálculo do capital de pensão teórico a considerar para a determinação da pensão de sobrevivência com base no rendimento (capítulo 82 do Código da Segurança Social) (2010:110), se não for cumprido o requisito da legislação sueca para a aquisição do direito a pensão de um período de, pelo menos, três dos cinco anos civis que precedem imediatamente a morte do segurado (período de referência), devem igualmente ser tidos em conta os períodos de seguro cumpridos noutros Estados-Membros como se tivessem sido cumpridos na Suécia. Considera-se que os períodos de seguro cumpridos noutros Estados-Membros se baseiam no valor médio da pensão sueca de base. Se a pessoa em causa apenas tiver adquirido na Suécia um ano relativo a uma pensão de base, cada período de seguro cumprido noutro Estado-Membro é considerado equivalente ao montante correspondente;
 
 b) No cálculo de créditos de pensão teóricos para pensões de viuvez referentes a óbitos ocorridos a partir de 1 de Janeiro de 2003, inclusive, se o requisito da legislação sueca relativo aos créditos de pensão adquiridos durante, pelo menos, dois dos quatro anos que precedem imediatamente a morte do segurado (período de referência) não for cumprido e os períodos de seguro forem cumpridos noutro Estado-Membro no período de referência, estes anos consideram-se baseados nos mesmos créditos de pensão do ano sueco.
 
 **REINO UNIDO**
 
-1. Caso, por força da legislação do Reino Unido, uma pessoa possa reclamar o direito a uma pensão de velhice se:
+1. Caso, por força da legislação do Reino Unido, uma pessoa que tenha atingido a idade da reforma antes de 6 de abril de 2016 possa reclamar o direito a uma pensão de velhice se:
 
-a) As contribuições do ex-cônjuge forem consideradas como sendo contribuições pessoais; ou
+a) As contribuições do ex-cônjuge ou ex-parceiro registado forem consideradas como sendo contribuições pessoais; ou
 
-b) As condições para as contribuições forem preenchidas pelo cônjuge ou ex-cônjuge, e se, em ambos os casos, o cônjuge ou ex-cônjuge exercer ou tiver exercido uma actividade por conta de outrem ou por conta própria e tiver estado sujeito à legislação de dois ou mais Estados-Membros, aplicam-se as disposições do capítulo 5, título III do presente regulamento para a determinação dos seus direitos à pensão nos termos da legislação do Reino Unido. Neste caso, qualquer referência no mencionado capítulo 5 a um «período de seguro» é considerada como feita em relação a um período de seguro cumprido pelo:
+b) As condições pertinentes para as contribuições forem preenchidas pelo cônjuge, parceiro registado, ex-cônjuge ou ex-parceiro registado,
 
-i) cônjuge ou ex-cônjuge, se o pedido for feito por:
+e se, em cada caso, o cônjuge ou parceiro registado ou ex-cônjuge ou ex-parceiro registado exercer ou tiver exercido uma atividade por conta de outrem ou por conta própria e tiver estado sujeito à legislação de dois ou mais Estados-Membros, aplicam-se as disposições do capítulo 5 do título III do presente regulamento para a determinação dos seus direitos à pensão nos termos da legislação do Reino Unido. Neste caso, qualquer referência no capítulo 5 a um «período de seguro» é considerada como feita em relação a um período de seguro cumprido pelo:
 
-— uma mulher casada, ou
+i) cônjuge, parceiro registado, ex-cônjuge ou ex-parceiro registado, se o pedido for feito por:
 
-— uma pessoa cujo casamento se dissolveu por motivo diferente da morte do cônjuge, ou
+— uma pessoa casada ou um parceiro registado, ou
 
-ii) ex-cônjuge, se o pedido for feito por:
+— uma pessoa cujo casamento ou união de facto se dissolveu por motivo diferente da morte do cônjuge ou do parceiro registado, ou
 
-— um cônjuge sobrevivo (viúvo) não beneficiário de uma prestação de progenitor viúvo imediatamente antes da idade da reforma, ou
+ii) ex-cônjuge ou ex-parceiro registado, se o pedido for feito por:
 
-— uma viúva que, imediatamente antes da idade da reforma, não tenha direito ao subsídio de mãe viúva, a um subsídio de progenitor viúvo, nem a uma pensão de viúva, mas apenas tenha direito a uma pensão de viuvez ligada à idade, calculada nos termos da alínea b) do n.º 1 do artigo 52.º do presente regulamento; para estes efeitos, «pensão de viuvez em função da idade» designa uma pensão de viuvez paga a uma taxa reduzida nos termos do n.º 4 do artigo 39.º da Social Security Contributions and Benefits Act (Lei sobre as Contribuições e as Prestações da Segurança Social) de 1992.
+— um cônjuge ou parceiro registado sobrevivo (viúvo) não beneficiário de uma prestação de progenitor viúvo imediatamente antes da idade de reforma, ou
 
-2. Para efeitos da aplicação do artigo 6.º do presente regulamento às disposições que regem o direito ao subsídio para assistência a terceira pessoa (attendance allowance), ao subsídio de assistência a inválido e ao subsídio de subsistência em caso de deficiência, é tido em conta um período de actividade por conta de outrem, de actividade por conta própria ou de residência cumprido no território de qualquer Estado-Membro que não seja o Reino Unido, na medida do necessário para preencher as condições relativas aos períodos de presença obrigatórios no Reino Unido antes da data em que se constitui o direito ao subsídio em questão.
+— uma viúva cujo cônjuge tenha falecido antes de 9 de abril de 2001 que, imediatamente antes da idade da reforma, não tenha direito ao subsídio de mãe viúva, a um subsídio de progenitor viúvo, nem a uma pensão de viúva, mas apenas tenha direito a uma pensão de viuvez em função da idade, calculada nos termos do artigo 52.º, n.º 1, alínea b), do presente regulamento; para estes efeitos, «pensão de viuvez em função da idade» designa uma pensão de viuvez paga a uma taxa reduzida nos termos do artigo 39.º, n.º 4, da Social Security Contributions and Benefits Act (Lei sobre as contribuições e as prestações da segurança Social) de 1992.
+
+O presente ponto não se aplica às pessoas que atingem a idade da reforma em 6 de abril de 2016 ou após essa data.
+
+2. Para efeitos da aplicação do artigo 6.º do presente regulamento às disposições que regem o direito ao subsídio para assistência a terceira pessoa (attendance allowance), ao subsídio de assistência a inválido, ao subsídio de subsistência em caso de deficiência e ao subsídio de autonomia pessoal, é tido em conta um período de atividade por conta de outrem, de atividade por conta própria ou de residência cumprido no território de qualquer Estado-Membro que não seja o Reino Unido, na medida do necessário para preencher as condições relativas aos períodos de presença obrigatórios no Reino Unido antes da data em que se constitui o direito ao subsídio em questão.,
 
 3. Para efeitos do artigo 7.º do presente regulamento, em caso de prestações pecuniárias por invalidez, velhice ou sobrevivência, pensões por acidente de trabalho ou doença profissional e subsídios por morte, o beneficiário de uma prestação devida ao abrigo da legislação do Reino Unido que se encontre no território de outro Estado-Membro é considerado, durante o período desta estada, como se residisse no território desse outro Estado-Membro.
 
-4. Nos casos abrangidos pelo artigo 46.º do presente regulamento, se o interessado vier a sofrer uma incapacidade de trabalho seguida de invalidez enquanto sujeito à legislação de outro Estado-Membro, o Reino Unido, para efeitos da Secção 30A(5) da referida Lei sobre as Contribuições e Prestações de Segurança Social de 1992, terá em conta todos os períodos durante os quais o interessado recebeu, no que se refere a essa incapacidade de trabalho:
+4. Nos casos abrangidos pelo artigo 46.
 
-i) prestações pecuniárias de doença ou outra forma de remuneração em seu lugar,
+o
 
-ii) prestações na acepção dos capítulos 4 e 5 do título III do presente regulamento, concedidas relativamente à invalidez subsequente à incapacidade de trabalho ao abrigo da legislação do outro Estado-Membro, como se fossem períodos de prestações de incapacidade de curta duração pagas ao abrigo das secções 30A(1)-(4) da Lei sobre as Contribuições e Prestações de Segurança Social de 1992.
+do presente regulamento, se o interessado vier a sofrer uma incapacidade de trabalho seguida de invalidez enquanto sujeito à legislação de outro Estado-Membro, o Reino Unido, para efeitos do artigo 30.
+
+o
+
+-A, n.
+
+o
+
+5, da Social Security Contributions and Benefits Act (Lei sobre as Contribuições e Prestações de Segurança Social) de 1992, da parte 1 da Welfare Reform Act (Lei da Reforma da Proteção Social) de 2007 ou das disposições correspondentes para a Irlanda do Norte, terá em conta todos os períodos durante os quais o interessado recebeu, no que se refere a essa incapacidade de trabalho:
+
+a) Prestações pecuniárias de doença ou outra forma de remuneração em seu lugar; ou
+
+b) prestações na aceção dos capítulos 4 e 5 do título III do presente regulamento, concedidas relativamente à invalidez subsequente à incapacidade de trabalho ao abrigo da legislação do outro Estado-Membro, como se fossem períodos, consoante o caso, de prestações de incapacidade de curta duração pagas ao abrigo das secções 30A(1)-(4) da Lei sobre as Contribuições e Prestações de Segurança Social de 1992, de subsídios de emprego e apoio (fase de avaliação), pago ao abrigo da parte 1 da Welfare Reform Act de 2007 ou das disposições correspondentes para a Irlanda do Norte.
 
 Para efeitos da aplicação desta disposição, apenas se tomam em conta os períodos em que a pessoa esteve incapacitada para o trabalho na acepção da legislação do Reino Unido.
 
@@ -544,6 +564,154 @@ b) Quando qualquer ano fiscal que tenha tido início em 6 de Abril de 1975 ou po
 
 3) Para efeitos da conversão do factor «remuneração» em períodos de seguro, o factor «remuneração» obtido durante o ano fiscal relevante, na acepção da legislação do Reino Unido, é dividido pelo montante do limite inferior de remuneração fixado para esse ano fiscal. O quociente obtido será expresso num número inteiro ignorando os decimais. O número assim calculado é considerado como representando o número de semanas de seguro cumpridas ao abrigo da legislação do Reino Unido durante o referido ano fiscal, não podendo este número exceder o número de semanas em que, no decurso desse ano fiscal, o interessado esteve sujeito a essa legislação.
 
+## Anexo XII — PRESTAÇÕES PARA CUIDADOS DE LONGA DURAÇÃO CONCEDIDAS EM DERROGAÇÃO DO ARTIGO 33.º-A, N.º 2
+
+**(Artigo 33.º-A, n.º 2)**
+
+**ÁUSTRIA**
+
+A prestação pecuniária para cuidados de longa duração (Lei federal das prestações para cuidados de longa duração, BGBI. I n.º 110/1993, conforme alterada) concedida por acidentes de trabalho ou por doença profissional é coordenada nos termos do título III, capítulo 2 – Prestações por acidentes de trabalho e doenças profissionais.
+
+**FRANÇA**
+
+a) O subsídio para assistência permanente a terceira pessoa (Código da Segurança Social, artigo L.355-1) é coordenado nos termos do título III, capítulo 4 – Prestações por invalidez, ou do título III, capítulo 5 – Prestação por velhice, consoante a prestação que o suplemento para cuidados se destina a complementar;
+
+b) A prestação suplementar para assistência permanente (Código da Segurança Social, artigo L.434-2) é coordenada nos termos do título III, capítulo 2 – Prestações por acidentes de trabalho e doenças profissionais.
+
+**ALEMANHA**
+
+As prestações para cuidados de longa duração por acidentes de trabalho e doenças profissionais (Livro VII do Código social alemão, ponto 44) são coordenadas nos termos do título III, capítulo 2 – Prestações por acidentes de trabalho e doenças profissionais.
+
+**POLÓNIA**
+
+O suplemento para cuidados (Lei de 17 de dezembro de 1998 das prestações por velhice e invalidez do Fundo da Segurança Social) é coordenado nos termos do título III, capítulo 4 – Prestações por invalidez, ou do título III, capítulo 5 – Prestações por velhice, em função da prestação que os cuidados se destinam a complementar.
+
+## Anexo XIII — PRESTAÇÕES FAMILIARES PECUNIÁRIAS DESTINADAS A SUBSTITUIR RENDIMENTOS DURANTE OS PERÍODOS DE EDUCAÇÃO DE FILHOS
+
+**(Artigo 68.º-B)**
+
+**Parte I**
+
+**Prestações familiares pecuniárias destinadas a substituir rendimentos durante os períodos de educação de filhos**
+
+**(Artigo 68.º-B, n.º 1)**
+
+**ÁUSTRIA**
+
+a) Abono de família fixo (Lei 2001/103, relativa ao abono de família);
+
+b) Abono de família em substituição do rendimento profissional (Lei 2001/103, relativa ao abono de família);
+
+c) Subsídio ao companheiro (Lei 2001/103, relativa ao abono de família).
+
+**BÉLGICA**
+
+Direito a licença parental no quadro de uma interrupção da carreira profissional (Decreto Real de 29/10/1997 relativo à introdução de uma licença parental no quadro de uma interrupção da carreira profissional).
+
+**BULGÁRIA**
+
+a) Prestação por gravidez e parto (Código da Segurança Social, promulgado no jornal oficial n.º 110, de 17.12.1999, em vigor desde 1 de janeiro de 2000) a partir do sexto mês de idade da criança;
+
+b) Prestação por adoção de criança com idade compreendida entre os dois e os cinco anos (Código da Segurança Social, promulgado no jornal oficial n.º 110, de 17.12.1999, em vigor desde 1 de janeiro de 2000);
+
+c) Prestação para educação de criança pequena (Código da Segurança Social, promulgado no jornal oficial n.º 110, de 17.12.1999, em vigor desde 1 de janeiro de 2000).
+
+**REPÚBLICA CHECA**
+
+Subsídio parental (Lei n.º 117/1995 Coll., conforme alterada, relativa à assistência social do Estado).
+
+**DINAMARCA**
+
+a) Compensação de rendimentos (Lei sobre o sistema de perequação no setor privado em caso de maternidade) a partir da 15.ª semana após o nascimento;
+
+b) Prestações pecuniárias de maternidade e paternidade (Lei de consolidação sobre o direito a licenças e a prestações em caso de nascimento de filhos), a partir da 15.ª semana após o nascimento.
+
+**ESTÓNIA**
+
+Prestação parental (Lei relativa às prestações familiares, de 15 de junho de 2016).
+
+**FINLÂNDIA**
+
+Subsídio parental (Lei n.º 1224/2004, relativa ao seguro de saúde).
+
+**FRANÇA**
+
+a) Complemento aplicável à livre escolha de atividade (filhos nascidos/adotados antes de 1 de janeiro de 2015) (artigo 60.º, n.º II, da Lei sobre o financiamento da segurança social para 2004);
+
+b) Prestação partilhada para educação de filhos (PREPARE) (crianças nascidas a partir de 1 de janeiro de 2015) (Artigo 8.º, n.º I, alínea 7, da Lei n.º 2014-873, de 4 de agosto de 2014, para a verdadeira igualdade entre mulheres e homens).
+
+**ALEMANHA**
+
+Subsídio parental (Lei relativa ao subsídio parental e à licença parental).
+
+**HUNGRIA**
+
+Contribuição para o cuidado dos filhos (Lei LXXXIII de 1997 sobre o regime obrigatório de seguro de saúde).
+
+**ITÁLIA**
+
+Subsídio para licença parental (Decreto Legislativo de 26 de março de 2001, n.º 151).
+
+**LETÓNIA**
+
+Prestação parental (Lei sobre o seguro de maternidade e de doença de 6.11.1995).
+
+**LITUÂNIA**
+
+Prestação pelo cuidado a crianças (Lei n.º IX-110, conforme alterada, da República da Lituânia de 21 de dezembro de 2000 sobre o seguro social de doença e de maternidade).
+
+**LUXEMBURGO**
+
+Rendimento de substituição para licença parental (Lei de 3 de novembro de 2016 que reforma a licença parental).
+
+**POLÓNIA**
+
+a) Complemento ao abono de família para cuidados a crianças durante o período da licença parental (Lei de 28 de novembro de 2003 relativa às prestações familiares);
+
+b) Prestação parental (Lei de 28 de novembro de 2003 relativa às prestações familiares).
+
+**PORTUGAL**
+
+a) Subsídio parental (Decretos-Lei n.º 89/2009, de 9 de abril de 2009, e n.º 91/2009, de 9 de abril de 2009) a partir da sétima semana após o parto;
+
+b) Subsídio parental alargado (Decretos-Lei n.º 89/2009, de 9 de abril de 2009, e n.º 91/2009, de 9 de abril de 2009);
+
+c) Subsídio por adoção (Decretos-Lei n.º 89/2009, de 9 de abril de 2009, e n.º 91/2009, de 9 de abril de 2009).
+
+**ROMÉNIA**
+
+Prestação mensal para educação de crianças (Decreto Urgente do Governo n.º 111, de 8 de dezembro de 2010, relativo à licença parental e à prestação mensal para educação de crianças, com as posteriores alterações e aditamentos).
+
+**ESLOVÁQUIA**
+
+Subsídio parental (Lei n.º 571/2009, conforme alterada, relativa ao subsídio parental).
+
+**ESLOVÉNIA**
+
+a) Compensação parental (Lei sobre a proteção parental e as prestações familiares, Jornal Oficial n.º 26/14 e 15/90, ZSDP-1);
+
+b) Subsídio parental (Lei sobre a proteção parental e as prestações familiares, Jornal Oficial n.º 26/14 e 15/90, ZSDP-1).
+
+**SUÉCIA**
+
+Prestação parental (capítulo 12 do Código da Segurança Social (2010:110)).
+
+**Parte II**
+
+**Estados-Membros que concedem as prestações familiares referidas no artigo 68.º-B, por inteiro**
+
+**(Artigo 68.º-B, n.º 2)**
+
+ESTÓNIA
+
+FINLÂNDIA
+
+LITUÂNIA
+
+LUXEMBURGO
+
+SUÉCIA
+
 (
 
 1
@@ -554,28 +722,38 @@ b) Quando qualquer ano fiscal que tenha tido início em 6 de Abril de 1975 ou po
 
 2
 
-) JO L 124 de 20.5.2003, p. 1.
+)
+
+JO L 124 de 20.5.2003, p. 1.
 
 (
 
 3
 
-) JO L 160 de 20.6.1985, p. 7.
+)
+
+JO L 160 de 20.6.1985, p. 7.
 
 (
 
 4
 
-) JO L 1 de 3.1.1994, p. 1.
+)
+
+JO L 1 de 3.1.1994, p. 1.
 
 (
 
 5
 
-) JO L 114 de 30.4.2002, p. 76. Acordo com a última redacção que lhe foi dada pela Decisão n.º 2/2003 do Comité UE-Suíça (JO L 187 de 26.7.2003, p. 55).
+)
+
+JO L 114 de 30.4.2002, p. 76. Acordo com a última redacção que lhe foi dada pela Decisão n.º 2/2003 do Comité UE-Suíça (JO L 187 de 26.7.2003, p. 55).
 
 (
 
 6
 
-) JO L 209 de 25.7.1998, p. 46.
+)
+
+JO L 209 de 25.7.1998, p. 46.

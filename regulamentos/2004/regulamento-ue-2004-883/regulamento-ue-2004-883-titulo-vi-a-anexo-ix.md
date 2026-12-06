@@ -8,11 +8,11 @@ year: 2004
 date: 2004-04-29
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2019-07-31
-consolidated_celex: "02004R0883-20190731"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02004R0883-20190731"
+last_amended: 2026-11-01
+consolidated_celex: "02004R0883-20261101"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02004R0883-20261101"
 eli: "http://data.europa.eu/eli/reg/2004/883/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-06
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2004-883"
 part: "Título VI a Anexo IX"
@@ -54,11 +54,73 @@ part: "Título VI a Anexo IX"
 
 1. Se, devido à entrada em vigor do Regulamento (UE) n.º 465/2012, uma pessoa estiver sujeita, nos termos do Título II do presente regulamento, à legislação de um Estado-Membro diferente daquela a que estava sujeita antes dessa entrada em vigor, a legislação do Estado-Membro aplicável antes dessa data continua a aplicar-se-lhe por um período transitório enquanto a situação relevante se mantiver inalterada e, em todo o caso, por um período máximo de 10 anos a contar da data de entrada em vigor do Regulamento (UE) n.º 465/2012. A pessoa em causa pode pedir que o período transitório deixe de se lhe aplicar. Esse pedido é apresentado à instituição designada pela autoridade competente do Estado-Membro de residência. Considera-se que os pedidos apresentados até 29 de setembro de 2012 produzem efeitos a partir de 28 de junho de 2012. Os pedidos apresentados após 29 de setembro de 2012 produzem efeitos a partir do primeiro dia do mês seguinte ao da sua apresentação.
 
-2. Até 29 de junho de 2014, a Comissão Administrativa avalia a aplicação das disposições do artigo 65.º-A do presente regulamento e apresenta um relatório sobre a sua aplicação. Com base nesse relatório, a Comissão Europeia pode, se adequado, apresentar propostas de alteração a essas disposições.
+—————
 
-### Artigo 88.º — Actualização dos anexos
+### Artigo 87.º-B
 
-Os anexos do presente regulamento são revistos periodicamente.
+Disposição transitória relativa às disposições referidas no artigo 91.º do presente regulamento e no artigo 97.º do regulamento de aplicação
+
+1. As disposições referidas no artigo 91.º, terceiro parágrafo, do presente regulamento ou no artigo 97.º, segundo parágrafo, do regulamento de aplicação, não conferem qualquer direito antes das datas de aplicação pertinentes aí referidas.
+
+2. Qualquer período de seguro, bem como, se for caso disso, qualquer período de emprego, de atividade por conta própria ou de residência cumprido ao abrigo da legislação de um Estado-Membro antes das datas de aplicação pertinentes previstas no artigo 91.º, terceiro, quarto e quinto parágrafos, do presente regulamento e no artigo 97.º, segundo, terceiro e quarto parágrafos, do regulamento de aplicação, é tido em consideração pelo Estado-Membro em causa para a determinação dos direitos adquiridos nos termos de tais disposições.
+
+3. Sem prejuízo do n.º 1 do presente artigo, os direitos podem ser adquiridos nos termos das disposições referidas no artigo 91.º, terceiro parágrafo, do presente regulamento e no artigo 97.º, segundo parágrafo, do regulamento de aplicação, mesmo que se refiram a uma eventualidade ocorrida antes da data de aplicação de tais disposições no Estado-Membro em causa.
+
+4. Se, nos termos do título II do presente regulamento, uma pessoa estiver sujeita à legislação de um Estado-Membro diferente daquela a que estava sujeita antes 2 de novembro de 2028, a legislação aplicável antes dessa data continua a aplicar-se durante um período transitório, enquanto a situação se mantiver inalterada. Esse período de transição termina, em qualquer caso, em 2 de novembro de 2036.
+
+A pessoa em causa pode pedir que o período transitório deixe de se lhe aplicar. Esse pedido é apresentado à instituição designada pela autoridade competente do Estado-Membro de residência. Os pedidos apresentados em ou antes de 2 de janeiro de 2029 consideram-se apresentados em 2 de novembro de 2028. Os pedidos apresentados após 2 de janeiro de 2029 consideram-se apresentados no primeiro dia do mês seguinte à data da sua apresentação.
+
+O presente número não é aplicável ao artigo 12.º. O artigo 12.º, na versão em vigor antes de 1 de novembro de 2026, continua a aplicar-se aos trabalhadores por conta de outrem enviados para outro Estado-Membro ou aos trabalhadores por conta própria que exerçam uma atividade semelhante noutro Estado-Membro antes de 2 de novembro de 2028.
+
+5. O título III, capítulo 1, na versão em vigor antes de 1 de novembro de 2026, continua a aplicar-se às prestações para cuidados de longa duração cujos pedidos tenham sido apresentados antes de 2 de novembro de 2028.
+
+6. O título III, capítulo 6, na versão em vigor antes de 1 de novembro de 2026, continua a aplicar-se às prestações por desemprego cujos pedidos tenham sido apresentados antes da data de aplicação pertinente prevista no artigo 91.º, terceiro, quarto e quinto parágrafos.
+
+7. O título III, capítulo 8, na versão em vigor antes de 1 de novembro de 2026, continua a aplicar-se às prestações familiares para os filhos nascidos antes de 2 de novembro de 2028.
+
+### Artigo 88.º
+
+Delegação do poder de alterar os anexos
+
+São conferidos à Comissão poderes para adotar atos delegados em conformidade com o artigo 88.º-A, a fim de alterar periodicamente, a pedido da Comissão Administrativa, os anexos do presente regulamento e do regulamento de aplicação.
+
+### Artigo 88.º-A
+
+Exercício da delegação
+
+1. O poder de adotar atos delegados é conferido à Comissão nas condições estabelecidas no presente artigo.
+
+2. O poder de adotar atos delegados referido no artigo 88.º é conferido à Comissão por um período de tempo indeterminado a contar de 1 de novembro de 2026.
+
+3. A delegação de poderes referida no artigo 88.º pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no Jornal Oficial da União Europeia ou de uma data posterior nela especificada. A decisão de revogação não afeta os atos delegados já em vigor.
+
+4. Antes de adotar um ato delegado, a Comissão consulta os peritos designados por cada Estado-Membro em conformidade com os princípios estabelecidos no Acordo Interinstitucional, de 13 de abril de 2016, sobre legislar melhor.
+
+5. Assim que adotar um ato delegado, a Comissão notifica-o simultaneamente ao Parlamento Europeu e ao Conselho.
+
+6. Os atos delegados adotados em aplicação do disposto no artigo 88.º só entram em vigor se não tiverem sido formuladas objeções pelo Parlamento Europeu ou pelo Conselho no prazo de dois meses a contar da notificação do ato ao Parlamento Europeu e ao Conselho ou se, antes do termo desse prazo, o Parlamento Europeu e o Conselho tiverem informado a Comissão de que não têm objeções a formular. O referido prazo é prorrogável por dois meses por iniciativa do Parlamento Europeu ou do Conselho.
+
+### Artigo 88.º-B
+
+Competência para adotar atos de execução
+
+1. A Comissão adota atos de execução destinados a especificar o procedimento a seguir, incluindo, se for caso disso, os prazos, a fim de assegurar condições uniformes de execução do título II do presente regulamento e dos procedimentos correspondentes estabelecidos no regulamento de aplicação. Estes atos de execução estabelecem procedimentos normalizados para:
+
+a) A emissão, o formato e o conteúdo de atestados que comprovem a legislação em matéria de segurança social aplicável ao seu titular, bem como o aviso de receção automático do pedido de tais atestados, aviso de receção esse que deve indicar a sua data de emissão e as informações contidas no pedido;
+
+b) Os elementos a verificar antes de os atestados poderem ser emitidos, revogados ou retificados;
+
+c) A revogação ou a retificação dos atestados pela instituição emissora, em conformidade com o procedimento estabelecido no regulamento de aplicação.
+
+2. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 88.º-C, n.º 2.
+
+### Artigo 88.º-C
+
+Procedimento de comité
+
+1. A Comissão é assistida por um comité. O comité é um comité na aceção do Regulamento (UE) n.º 182/2011.
+
+2. Caso se remeta para o presente artigo, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 
 ### Artigo 89.º — Regulamento de aplicação
 
@@ -98,11 +160,71 @@ c) Acordo sobre o Espaço Económico Europeu (
 
 ), entendem-se feitas para o presente regulamento.
 
-### Artigo 91.º — Entrada em vigor
+### Artigo 91.º
 
-O presente regulamento entra em vigor 20 dias após o da sua publicação no Jornal Oficial da União Europeia.
+Entrada em vigor e aplicação
 
-É aplicável a partir da data de entrada em vigor do regulamento de aplicação.
+O presente regulamento entra em vigor no vigésimo dia seguinte ao da sua publicação no Jornal Oficial da União Europeia.
+
+É aplicável a partir de 1 de maio de 2010.
+
+Não obstante o disposto no segundo parágrafo, são aplicáveis as seguintes datas de aplicação:
+
+1) As seguintes disposições, na versão em vigor a partir de 1 de novembro de 2026, são aplicáveis a partir dessa data:
+
+a) Artigo 11.º, n.º 5;
+
+b) Artigo 50.º, n.º 2;
+
+c) Artigo 72.º, alínea e-A);
+
+d) Artigos 75.º-A e 86.º;
+
+e) Artigo 87.º-A, n.º 2;
+
+f) Artigos 87.º-B, 88.º, 88.º-A, 88.º-B e 88.º-C;
+
+g) Anexos I, II, III, IV, VI, VIII, IX, X e XI.
+
+2) As seguintes disposições, na versão em vigor a partir de 1 de novembro de 2026, são aplicáveis a partir de 2 de novembro de 2028:
+
+a) Artigo 1.º, alínea i), ponto 1, subalínea ii), alínea v-A), subalínea i), alínea v-A), subalínea i-A), e alínea v-B);
+
+b) Artigo 3.º, n.º 1, alínea a);
+
+c) Artigo 9.º, n.º 1;
+
+d) Artigo 11.º, n.º 2;
+
+e) Artigo 12.º;
+
+f) Artigo 13.º, n.ºs 4-A e 5;
+
+g) Artigo 19.º;
+
+h) Artigo 20.º, n.º 1;
+
+i) Artigo 30.º;
+
+j) Artigo 32.º, n.º 3;
+
+k) Artigos 33.º-A, 34.º, 60.º-A, 61.º, 62.º e 63.º;
+
+l) Artigo 64.º, n.º 1, alínea c), e n.º 3;
+
+m) Artigos 64.º-A, 65.º e 65.º-A;
+
+n) Artigo 68.º, n.ºs 2 e 2-A;
+
+o) Artigo 68.º-B;
+
+p) Anexos XII e XIII.
+
+Não obstante o terceiro parágrafo do presente artigo, no que diz respeito às pessoas relativamente às quais, durante a sua última atividade por conta de outrem ou por conta própria, o Luxemburgo era o Estado-Membro competente, os artigos 65.º, 65.º-A e 86.º, na versão em vigor antes de 1 de novembro de 2026, são aplicáveis até 2 de novembro de 2031.
+
+O Luxemburgo pode notificar a Comissão de que é necessário prorrogar o prazo referido no quarto parágrafo até 2 de novembro de 2033. Essa notificação de prorrogação é efetuada num prazo razoável antes do termo do prazo a que se refere o quarto parágrafo. A notificação é publicada no Jornal Oficial da União Europeia.
+
+## Assinatura
 
 presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
 
@@ -120,6 +242,10 @@ Adiantamentos de pensões de alimentos referidas na Lei de 21 de Fevereiro de 20
 
 Pensões de alimentos pagas pelo Estado ao abrigo do artigo 92.º do Código da Família
 
+**REPÚBLICA CHECA**
+
+Adiantamento de pensões de alimentos em conformidade com a Lei relativa ao adiantamento de pensões de alimentos (n.º 588/2020 Coll.),
+
 **DINAMARCA**
 
 Pagamento de adiantamentos do subsídio de apoio por descendente previsto na Lei das Prestações Familiares
@@ -132,7 +258,7 @@ Adiantamentos de pensões de alimentos ao abrigo da Lei Alemã sobre os Adiantam
 
 **ESTÓNIA**
 
-Pensões de alimentos ao abrigo da Lei do Subsídio de Subsistência de 21 de Fevereiro de 2007
+Subsídios de subsistência nos termos da Lei relativa às prestações familiares de 1 de janeiro de 2017,
 
 **ESPANHA**
 
@@ -172,7 +298,7 @@ Substituição da pensão de alimentos nos termos da Lei relativa ao fundo públ
 
 **ESLOVÁQUIA**
 
-Pensão de alimentos de substituição nos termos da Lei n.º 452/2004 relativa à pensão de alimentos de substituição, na redacção que lhe foi dada por legislação posterior
+Pensão de alimentos de substituição prevista na Lei n.º 201/2008 Coll., conforme alterada,
 
 **FINLÂNDIA**
 
@@ -180,7 +306,7 @@ Pensões de alimentos nos termos da Lei relativa à segurança das pensões de a
 
 **SUÉCIA**
 
-Pensões de alimentos nos termos da Lei relativa ao apoio alimentar (1996:1030)
+Apoio alimentar (capítulos 17 a 19 do Código da Segurança Social) (2010:110)
 
 **II. Subsídios especiais de nascimento e de adopção**
 
@@ -208,7 +334,11 @@ Subsídios de nascimento e adopção sob a forma de pagamento único
 
 **FRANÇA**
 
-Subsídios de nascimento ou de adopção no âmbito das «prestações de acolhimento da criança de tenra idade» («Prestations d’accueil au jeune enfant» – PAJE)
+Subsídios de nascimento ou de adopção no âmbito das «prestações de acolhimento da criança de tenra idade» («
+
+Prestations d’accueil au jeune enfant
+
+» – PAJE)
 
 , excepto quando são pagos a uma pessoa que permaneça sujeita à legislação francesa nos termos do artigo 12.º ou do artigo 16.º
 
@@ -228,7 +358,7 @@ b) Subsídio de adopção
 
 **LITUÂNIA**
 
-Abono de montante fixo por filho
+Pagamentos de alimentos para crianças ao abrigo da Lei relativa aos pagamentos de alimentos para crianças,
 
 **LUXEMBURGO**
 
@@ -236,19 +366,15 @@ Abonos pré-natais
 
 Subsídios de nascimento
 
-**HUNGRIA**
-
-Subsídio de maternidade
+—————
 
 **POLÓNIA**
 
 Prestação única por nascimento (Lei relativa às prestações familiares)
 
-**ROMÉNIA**
+Prestação única pelo nascimento de uma criança que foi diagnosticada com uma deficiência grave e irreversível ou uma doença incurável que põe a vida em perigo e que teve origem no período de desenvolvimento pré-natal da criança ou durante o parto,
 
-a) Subsídio de nascimento
-
-b) Enxoval para recém-nascidos
+—————
 
 **ESLOVÉNIA**
 
@@ -256,13 +382,15 @@ Subsídio de nascimento
 
 **ESLOVÁQUIA**
 
-a) Subsídio de nascimento
-
-b) Complemento ao subsídio de nascimento
+Subsídio de nascimento,
 
 **FINLÂNDIA**
 
-O subsídio global por maternidade, o subsídio por maternidade de montante fixo e o auxílio sob a forma de um montante fixo destinado a compensar o custo da adopção internacional em aplicação da Lei relativa às prestações por maternidade.
+O subsídio global por maternidade, o subsídio por maternidade de montante fixo e o auxílio sob a forma de um montante fixo destinado a compensar o custo da adoção internacional em aplicação da Lei relativa às prestações por maternidade (477/1993),
+
+**SUÉCIA**
+
+Subsídio de adoção (capítulo 21 do Código da Segurança Social (2010:110)).
 
 ## Anexo II — DISPOSIÇÕES DE CONVENÇÕES MANTIDAS EM VIGOR E, CONFORME O CASO, LIMITADAS ÀS PESSOAS ABRANGIDAS POR ESSAS CONVENÇÕES
 
@@ -318,13 +446,7 @@ N.º 3 do artigo 32.º da Convenção relativa à Segurança Social, de 20 de Ju
 
 Artigos 12.º, 20.º e 33.º da Convenção relativa à Segurança Social, de 29 de Outubro de 1992 (o artigo 12.º determina a competência para a atribuição de pensões de sobrevivência; o artigo 20.º determina a competência para o cálculo dos períodos de seguro cumpridos até à dissolução da República Federal Checa e Eslovaca; o artigo 33.º determina a competência para o pagamento de pensões atribuídas antes da dissolução da República Federal Checa e Eslovaca).
 
-**DINAMARCA-FINLÂNDIA**
-
-Artigo 7.º da Convenção Nórdica de Segurança Social, de 18 de Agosto de 2003 (relativa à cobertura das despesas de viagem adicionais em caso de doença durante uma estada noutro país nórdico que implique uma viagem mais dispendiosa de regresso ao país de residência).
-
-**DINAMARCA-SUÉCIA**
-
-Artigo 7.º da Convenção Nórdica de Segurança Social, de 18 de Agosto de 2003 (relativa à cobertura das despesas de viagem adicionais em caso de doença durante uma estada noutro país nórdico que implique uma viagem mais dispendiosa de regresso ao país de residência).
+—————
 
 **ALEMANHA-ESPANHA**
 
@@ -358,9 +480,7 @@ Artigos 2.º e 3.º do Acordo Complementar n.º 4, de 21 de Dezembro de 1956, à
 
 **ALEMANHA-ÁUSTRIA**
 
-a) O n.º 5 do artigo 1.º e o artigo 8.º da Convenção relativa ao seguro de desemprego, de 19 de Julho de 1978, e o artigo 10.º do Protocolo Final à mesma Convenção (concessão de subsídios de desemprego aos trabalhadores fronteiriços pelo Estado de emprego anterior) continuam a aplicar-se às pessoas que, em 1 de Janeiro de 2005 ou antes desta data, exerciam uma actividade como trabalhadores fronteiriços e fiquem desempregadas antes de 1 de Janeiro de 2011;
-
-b) Alíneas g), h), i) e j) do n.º 2 do artigo 14.º da Convenção relativa à Segurança Social, de 4 de Outubro de 1995, (determinação de competências entre ambos os países no que se refere a situações anteriores de vínculo ao seguro e a períodos de seguro adquiridos); a aplicação desta disposição permanece limitada às pessoas abrangidas por essa Convenção.
+Artigo 14.º, n.º 2, alíneas g), h), i) e j), da Convenção relativa à Segurança Social, de 4 de outubro de 1995 (determinação de competências entre ambos os países no que se refere a situações anteriores de vínculo ao seguro e a períodos de seguro adquiridos); a aplicação desta disposição permanece limitada às pessoas abrangidas por essa Convenção.
 
 **ALEMANHA-POLÓNIA**
 
@@ -390,9 +510,7 @@ b) N.ºs 5 e 6 do artigo 5.º da Convenção relativa ao seguro de desemprego, d
 
 N.º 2 do artigo 19.º do Acordo relativo à Segurança Social, de 14 de Dezembro de 2004 (referente à transferência e tomada em conta de certos créditos de invalidez).
 
-**ESPANHA-PORTUGAL**
-
-Artigo 22.º da Convenção Geral Luso-espanhola sobre Segurança Social, de 11 de Junho de 1969 (exportação de prestações de desemprego). Esta inscrição mantém-se válida durante dois anos a contar da data de início da aplicação do presente regulamento.
+—————
 
 **CROÁCIA-ITÁLIA**
 
@@ -456,9 +574,7 @@ N.º 3 do artigo 37.º da Convenção relativa à Segurança Social, de 10 de Ma
 
 N.º 3 do artigo 34.º da Convenção relativa à Segurança Social, de 21 de Dezembro de 2001 (tomada em conta dos períodos de seguro cumpridos até 27 de Novembro de 1961); a aplicação desta disposição permanece limitada às pessoas abrangidas por essa Convenção.
 
-**FINLÂNDIA-SUÉCIA**
-
-Artigo 7.º da Convenção Nórdica de Segurança Social, de 18 de Agosto de 2003 (relativa à cobertura das despesas de viagem adicionais em caso de doença durante uma estada noutro país nórdico que implique uma viagem mais dispendiosa de regresso ao país de residência).
+—————
 
 ## Anexo III — RESTRIÇÃO DOS DIREITOS A PRESTAÇÕES EM ESPÉCIE PARA OS FAMILIARES DE UM TRABALHADOR FRONTEIRIÇO
 
@@ -466,25 +582,11 @@ Artigo 7.º da Convenção Nórdica de Segurança Social, de 18 de Agosto de 200
 
 DINAMARCA
 
-ESTÓNIA (esta inscrição será válida durante o período referido no n.º 10-A do artigo 87.º)
+—————
 
 IRLANDA
 
-ESPANHA (esta inscrição será válida durante o período referido no n.º 10-A do artigo 87.º)
-
-CROÁCIA
-
-ITÁLIA (esta inscrição será válida durante o período referido no n.º 10-A do artigo 87.º)
-
-LITUÂNIA (esta inscrição será válida durante o período referido no n.º 10-A do artigo 87.º)
-
-HUNGRIA (esta inscrição será válida durante o período referido no n.º 10-A do artigo 87.º)
-
-PAÍSES BAIXOS (esta inscrição será válida durante o período referido no n.º 10-A do artigo 87.º)
-
-FINLÂNDIA
-
-SUÉCIA
+—————
 
 REINO UNIDO
 
@@ -500,6 +602,8 @@ REPÚBLICA CHECA
 
 ALEMANHA
 
+ESTONIA
+
 GRÉCIA
 
 ESPANHA
@@ -508,11 +612,17 @@ FRANÇA
 
 CHIPRE
 
+LATVIA
+
+LITHUANIA
+
 —————
 
 LUXEMBURGO
 
 HUNGRIA
+
+MALTA
 
 PAÍSES BAIXOS
 
@@ -520,9 +630,19 @@ PAÍSES BAIXOS
 
 POLÓNIA
 
+PORTUGAL
+
+ROMANIA
+
 ESLOVÉNIA
 
+SLOVAKIA
+
+FINLAND
+
 SUÉCIA
+
+UNITED KINGDOM
 
 ## Anexo V — Direitos suplementares em relação aos antigos trabalhadores fronteiriços que regressem ao Estado-Membro onde exerceram anteriormente uma actividade por conta de outrem ou por conta própria (aplicável apenas se estiver também indicado o Estado-Membro onde está situada a instituição competente responsável pelo custo das prestações em espécie concedidas ao titular de uma pensão no seu Estado-Membro de residência)
 
@@ -592,11 +712,7 @@ Pensão de invalidez para uma pessoa que tenha ficado inválida enquanto filho a
 
 —————
 
-**FINLÂNDIA**
-
-Pensões nacionais para pessoas que tenham nascido deficientes ou que se tenham tornado deficientes numa idade precoce (Lei Nacional das Pensões, 568/2007)
-
-Pensões de invalidez fixadas de acordo com disposições transitórias e concedidas antes de 1 de Janeiro de 1994 (Lei relativa à aplicação da Lei Nacional das Pensões, 569/2007)
+—————
 
 **SUÉCIA**
 
@@ -620,15 +736,17 @@ Legislação da Irlanda do Norte: Parte 1 da Welfare Reform Act (Irlanda do Nort
 
 **BÉLGICA**
 
-<table> <tbody> <tr> <td rowspan="3">Estados-Membros</td> <td rowspan="3">Regimes aplicados pelas instituições dos Estados-Membros que tenham tomado a decisão de reconhecer o estado de invalidez</td> <td colspan="5">Regimes aplicados pelas instituições belgas vinculados pela decisão em caso de concordância</td> </tr> <tr> <td rowspan="2">Regime geral</td> <td colspan="2">Regime minero</td> <td rowspan="2">Regime dos marítimos</td> <td rowspan="2">OSSOM</td> </tr> <tr> <td>Invalidez geral</td> <td>Invalidez profissional</td> </tr> <tr> <td rowspan="13">FRANÇA</td> <td>1. Regime geral:</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>– terceiro grupo (assistência a terceiros)</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– segundo grupo</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– primeiro grupo</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="7">2. Regime agrícola:</td> </tr> <tr> <td>– invalidez geral total</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez geral de dois terços</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– Assistência a terceiros</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="7">3. Regime mineiro:</td> </tr> <tr> <td>– invalidez geral parcial</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– assistência a terceiros</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="7">4. Regime dos marítimos:</td> </tr> <tr> <td>– invalidez geral</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– assistência a terceiros</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td rowspan="4">ITÁLIA</td> <td>1. Regime geral:</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>– Invalidez dos operários</td> <td>Não concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– Invalidez dos empregados</td> <td>Não concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="7">2. Regime dos marítimos:</td> </tr> <tr> <td>– inaptidão para a navegação</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="7">—————</td> </tr> <tr> <td></td> </tr> </tbody> </table>
+—————
+
+<table> <tbody> <tr> <td rowspan="7">Estados-Membros</td> <td rowspan="7">Regimes aplicados pelas instituições dos Estados-Membros que tenham tomado a decisão de reconhecer o estado de invalidez</td> <td colspan="5">Regimes aplicados pelas instituições belgas vinculados pela decisão em caso de concordância</td> </tr> <tr> <td rowspan="6">Regime geral</td> <td colspan="2">Regime minero</td> <td rowspan="6">Regime dos marítimos</td> <td rowspan="6">OSSOM</td> </tr> <tr> <td>Invalidez geral</td> <td>Invalidez profissional</td> </tr> <tr> <td rowspan="4">FRANÇA</td> <td>1. Regime geral:</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>– terceiro grupo (assistência a terceiros)</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– segundo grupo</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– primeiro grupo</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="7">2. Regime agrícola:</td> </tr> <tr> <td>– invalidez geral total</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez geral de dois terços</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– Assistência a terceiros</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="7">3. Regime mineiro:</td> </tr> <tr> <td>– invalidez geral parcial</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– assistência a terceiros</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="7">4. Regime dos marítimos:</td> </tr> <tr> <td>– invalidez geral</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– assistência a terceiros</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td rowspan="3">ITÁLIA</td> <td>1. Regime geral:</td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>– Invalidez dos operários</td> <td>Não concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– Invalidez dos empregados</td> <td>Não concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="7">2. Regime dos marítimos:</td> </tr> <tr> <td>– inaptidão para a navegação</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="7">—————</td> </tr> <tr> <td colspan="7"></td> </tr> </tbody> </table>
 
 **FRANÇA**
 
-<table> <tbody> <tr> <td rowspan="3">Estados-Membros</td> <td rowspan="3">Regimes aplicados pelas instituições dos Estados-Membros que tenham tomado a decisão de reconhecer o estado de invalidez</td> <td colspan="12">Regimes aplicados pelas instituições francesas vinculados pela decisão em caso de concordância</td> </tr> <tr> <td colspan="3">Regime geral</td> <td colspan="3">Regime agrícola</td> <td colspan="3">Regime mineiro</td> <td colspan="3">Regime dos marítimos</td> </tr> <tr> <td>Primeiro grupo I</td> <td>Segundo Grupo</td> <td>Terceiro grupo (assistência a terceiros)</td> <td>Invalidez 2/3</td> <td>Invalidez total</td> <td>Assistência a terceiros</td> <td>Invalidez geral 2/3</td> <td>Assistência a terceiros</td> <td>Invalidez profissional</td> <td>Invalidez geral 2/3</td> <td>invalidez profissional total</td> <td>Assistência a terceiros</td> </tr> <tr> <td rowspan="4">BÉLGICA</td> <td>1. Regime geral</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="14">2. Regime mineiro</td> </tr> <tr> <td>– invalidez geral parcial</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância (2)</td> <td></td> <td></td> <td></td> </tr> <tr> <td>3. Regime dos marítimos</td> <td>Concordância (1)</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância (1)</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância (1)</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td rowspan="4">ITÁLIA</td> <td>1. Regime geral</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>– invalidez dos operários</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez dos empregados</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="14">2. Regime dos marítimos</td> </tr> <tr> <td>– inaptidão para a navegação</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="14">—————</td> </tr> <tr> <td></td> </tr> <tr> <td colspan="14">(1) Desde que a invalidez reconhecida pelas instituições belgas seja geral. (2) Apenas se a instituição belga reconheceu a inaptidão para o trabalho no fundo e à superfície.</td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td rowspan="7">Estados-Membros</td> <td rowspan="7">Regimes aplicados pelas instituições dos Estados-Membros que tenham tomado a decisão de reconhecer o estado de invalidez</td> <td colspan="12">Regimes aplicados pelas instituições francesas vinculados pela decisão em caso de concordância</td> </tr> <tr> <td colspan="3">Regime geral</td> <td colspan="3">Regime agrícola</td> <td colspan="3">Regime mineiro</td> <td colspan="3">Regime dos marítimos</td> </tr> <tr> <td>Primeiro grupo I</td> <td>Segundo Grupo</td> <td>Terceiro grupo (assistência a terceiros)</td> <td>Invalidez 2/3</td> <td>Invalidez total</td> <td>Assistência a terceiros</td> <td>Invalidez geral 2/3</td> <td>Assistência a terceiros</td> <td>Invalidez profissional</td> <td>Invalidez geral 2/3</td> <td>invalidez profissional total</td> <td>Assistência a terceiros</td> </tr> <tr> <td>BÉLGICA</td> <td>1. Regime geral</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="14">2. Regime mineiro</td> </tr> <tr> <td>– invalidez geral parcial</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância (2)</td> <td></td> <td></td> <td></td> </tr> <tr> <td>3. Regime dos marítimos</td> <td>Concordância (1)</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância (1)</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância (1)</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td rowspan="3">ITÁLIA</td> <td>1. Regime geral</td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> <td></td> </tr> <tr> <td>– invalidez dos operários</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez dos empregados</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="14">2. Regime dos marítimos</td> </tr> <tr> <td>– inaptidão para a navegação</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="14">—————</td> </tr> <tr> <td colspan="14"></td> </tr> <tr> <td colspan="14">(1) Desde que a invalidez reconhecida pelas instituições belgas seja geral. (2) Apenas se a instituição belga reconheceu a inaptidão para o trabalho no fundo e à superfície.</td> </tr> </tbody> </table>
 
 **ITÁLIA**
 
-<table> <tbody> <tr> <td rowspan="3">Estados-Membros</td> <td rowspan="3">Regimes aplicados pelas instituições dos Estados-Membros que tenham tomado a decisão de reconhecer o estado de invalidez</td> <td colspan="3">Regimes aplicados pelas instituições italianas vinculados pela decisão em caso de concordância</td> </tr> <tr> <td colspan="2">Regime geral</td> <td rowspan="2">Marítimos – Inaptidão para a navegação</td> </tr> <tr> <td>Operários</td> <td>Empregados</td> </tr> <tr> <td rowspan="4">BÉLGICA</td> <td>1. Regime geral</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="5">2. Regime mineiro</td> </tr> <tr> <td>– invalidez geral parcial</td> <td>Concordância</td> <td>concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td>3. Regime dos marítimos</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td rowspan="13">FRANÇA</td> <td>1. Regime geral</td> <td></td> <td></td> <td></td> </tr> <tr> <td>– terceiro grupo (assistência a terceiros)</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– segundo grupo</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– primeiro grupo</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="5">2. Regime agrícola</td> </tr> <tr> <td>– invalidez geral total</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– nvalidez geral parcial</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– assistência a terceiros</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="5">3. Regime mineiro</td> </tr> <tr> <td>– invalidez geral parcial</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– assistência a terceiros</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="5">4. Regime dos marítimos</td> </tr> <tr> <td>– invalidez geral parcial</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td>– assistência a terceiros</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td></td> <td></td> <td></td> </tr> </tbody> </table>
+<table> <tbody> <tr> <td rowspan="5">Estados-Membros</td> <td rowspan="5">Regimes aplicados pelas instituições dos Estados-Membros que tenham tomado a decisão de reconhecer o estado de invalidez</td> <td colspan="3">Regimes aplicados pelas instituições italianas vinculados pela decisão em caso de concordância</td> </tr> <tr> <td colspan="2">Regime geral</td> <td rowspan="4">Marítimos – Inaptidão para a navegação</td> </tr> <tr> <td>Operários</td> <td>Empregados</td> </tr> <tr> <td>BÉLGICA</td> <td>1. Regime geral</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="5">2. Regime mineiro</td> </tr> <tr> <td>– invalidez geral parcial</td> <td>Concordância</td> <td>concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td>3. Regime dos marítimos</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td rowspan="4">FRANÇA</td> <td>1. Regime geral</td> <td></td> <td></td> <td></td> </tr> <tr> <td>– terceiro grupo (assistência a terceiros)</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– segundo grupo</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– primeiro grupo</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="5">2. Regime agrícola</td> </tr> <tr> <td>– invalidez geral total</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– nvalidez geral parcial</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– assistência a terceiros</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="5">3. Regime mineiro</td> </tr> <tr> <td>– invalidez geral parcial</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– assistência a terceiros</td> <td>Concordância</td> <td>Concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td colspan="5">4. Regime dos marítimos</td> </tr> <tr> <td>– invalidez geral parcial</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td>– assistência a terceiros</td> <td>Não concordância</td> <td>Não concordância</td> <td>Não concordância</td> </tr> <tr> <td>– invalidez profissional</td> <td></td> <td></td> <td></td> </tr> </tbody> </table>
 
 —————
 
@@ -658,7 +776,7 @@ b) Todos os pedidos de pensão de sobrevivência (Lei de 1 de Janeiro de 1996 re
 
 **LITUÂNIA**
 
-Todos os pedidos de pensão de sobrevivência da segurança social do Estado, calculados a partir do montante básico da pensão de sobrevivência (Lei relativa às pensões da segurança social do Estado).
+Todos os pedidos de pensão de viuvez da segurança social calculados a partir do montante base da pensão de viuvez (Lei relativa às pensões da segurança social).
 
 **PAÍSES BAIXOS**
 
@@ -678,7 +796,9 @@ e) Todos os pedidos de apoio por invalidez profissional permanente e de sobreviv
 
 f) Todos os pedidos de prestações das pensões de invalidez profissional, viuvez e orfandade, de acordo com os estatutos das instituições de previdência das ordens de advogados austríacas, parte A;
 
-g) Todos os pedidos de prestações ao abrigo da Lei relativa à segurança social dos notários de 3 de fevereiro de 1972 – NVG 1972.
+g) Todos os pedidos de prestações ao abrigo da Lei Federal de 22 de dezembro de 2018 relativa às pensões de reforma dos notários austríacos – NVG 2020;
+
+h) Bónus por início antecipado nos termos dos artigos 262.º-A e 286.º-A da Allgemeines Sozialversicherungsgesetz (ASVG) (Lei Geral da Segurança Social), de 9 de setembro de 1955, do artigo 144.º-A da Gewerbliches Sozialversicherungsgesetz (GSVG) (Lei da Segurança Social das Pessoas que trabalham no Comércio), de 11 de outubro de 1978, e do artigo 135.º-A da Bauern-Sozialversicherungsgesetz (BSVG) (Lei da Segurança Social dos Agricultores), de 11 de outubro de 1978.
 
 **POLÓNIA**
 
@@ -804,6 +924,10 @@ As prestações relativas à invalidez no âmbito do regime da segurança social
 
 A pensão nacional dinamarquesa completa por velhice adquirida após uma residência de 10 anos pelas pessoas às quais tenha sido atribuída uma pensão até 1 de Outubro de 1989, o mais tardar
 
+**ESTÓNIA**
+
+Subsídio de capacidade de trabalho concedido ao abrigo da Lei sobre o subsídio de capacidade de trabalho,
+
 **IRLANDA**
 
 A pensão por invalidez de tipo A
@@ -840,9 +964,7 @@ Lei sobre o Trabalho e os Rendimentos segundo a Capacidade de Trabalho de 10 de 
 
 **FINLÂNDIA**
 
-Pensões nacionais para pessoas que tenham nascido deficientes ou que se tenham tornado deficientes numa idade precoce (Lei Nacional das Pensões n.º 568/2007)
-
-Pensões nacionais e pensões do cônjuge determinadas de acordo com as disposições transitórias e atribuídas antes de 1 de Janeiro de 1994 (Lei sobre a Aplicação da Lei Nacional das Pensões n.º 569/2007)
+Pensões do cônjuge determinadas de acordo com as disposições transitórias e atribuídas antes de 1 de janeiro de 1994 (Lei da Aplicação da Lei Nacional das Pensões n.º 569/2007)
 
 Montante suplementar da pensão por filhos aquando do cálculo das prestações independentes nos termos da Lei Nacional das Pensões (Lei Nacional das Pensões n.º 568/2007)
 
@@ -874,9 +996,9 @@ Pensão de sobrevivência calculada com base em períodos de seguro (n.º 8 do a
 
 **LITUÂNIA**
 
-a) Pensões por incapacidade de trabalho do seguro social do Estado pagas ao abrigo da Lei relativa às pensões do seguro social do Estado
+a) Pensões por incapacidade de trabalho do seguro social, pagas ao abrigo da Lei das pensões do seguro social
 
-b) Pensões de sobrevivência e de orfandade do seguro social do Estado, calculadas com base na pensão por incapacidade de trabalho do falecido ao abrigo da Lei relativa às pensões do seguro social do Estado
+b) Pensões de viuvez e de orfandade do seguro social, calculadas com base na pensão por incapacidade de trabalho da pessoa falecida ao abrigo da Lei das pensões do seguro social
 
 **LUXEMBURGO**
 
@@ -904,4 +1026,4 @@ Acordo sobre Segurança Social de 28 de Abril de 1997 entre a República da Finl
 
 Acordo sobre Segurança Social de 10 de Novembro de 2000 entre a República da Finlândia e o Grão-Ducado do Luxemburgo
 
-Convenção Nórdica sobre Segurança Social, de 18 de Agosto de 2003
+Convenção Nórdica sobre a Segurança Social, de 12 de junho de 2012

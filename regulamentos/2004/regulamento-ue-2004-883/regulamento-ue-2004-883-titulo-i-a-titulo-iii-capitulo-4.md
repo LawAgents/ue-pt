@@ -8,11 +8,11 @@ year: 2004
 date: 2004-04-29
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2019-07-31
-consolidated_celex: "02004R0883-20190731"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02004R0883-20190731"
+last_amended: 2026-11-01
+consolidated_celex: "02004R0883-20261101"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02004R0883-20261101"
 eli: "http://data.europa.eu/eli/reg/2004/883/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-06
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2004-883"
 part: "Título I a Título III, Capítulo 4"
@@ -44,11 +44,9 @@ h) «Apátrida», o apátrida na acepção do artigo 1.º da Convenção relativ
 
 i) «Familiar»:
 
-1.
+1. i) uma pessoa definida ou reconhecida como tal ou designada como membro do agregado familiar pela legislação nos termos da qual as prestações são concedidas,
 
-i) uma pessoa definida ou reconhecida como tal ou designada como membro do agregado familiar pela legislação nos termos da qual as prestações são concedidas,
-
-ii) no que se refere a prestações em espécie na acepção do capítulo 1 do título III sobre prestações por doença, maternidade e paternidade equiparadas, uma pessoa definida ou reconhecida como tal ou designada como membro do agregado familiar pela legislação do Estado-Membro em que resida.
+ii) no que se refere a prestações em espécie na aceção do capítulo 1 do título III, uma pessoa definida ou reconhecida como tal ou designada como membro do agregado familiar pela legislação do Estado-Membro em que resida.
 
 2. Se a legislação de um Estado-Membro que for aplicável nos termos do ponto 1 não permitir distinguir os familiares das demais pessoas a quem a referida legislação se aplica, são considerados familiares o cônjuge, os descendentes menores e os descendentes maiores a cargo.
 
@@ -104,9 +102,13 @@ v) «Período de residência», os períodos definidos ou considerados como tais
 
 v-A) «Prestações em espécie»:
 
-i) para efeitos do capítulo 1 do título III (prestações por doença, maternidade e paternidade equiparadas), as prestações em espécie previstas na legislação de um Estado-Membro destinadas a fornecer, disponibilizar, pagar directamente ou reembolsar cuidados de saúde, produtos medicinais e respectivos serviços auxiliares, incluindo as prestações em espécie para os cuidados de longa duração;
+i) para efeitos do capítulo 1 do título III, no que respeita a prestações por doença, maternidade e paternidade equiparadas, as prestações em espécie previstas na legislação de um Estado-Membro destinadas a fornecer, disponibilizar, pagar diretamente ou reembolsar cuidados de saúde, produtos medicinais e respetivos serviços auxiliares,
+
+i-A) para efeitos do capítulo 1 do título III, no que respeita a prestações para cuidados de longa duração, as prestações em espécie previstas na legislação de um Estado-Membro destinadas a fornecer, disponibilizar, pagar diretamente ou reembolsar os custos dos cuidados de longa duração a que se refere a alínea v-B) do presente artigo;
 
 ii) para efeitos do capítulo 2 do título III (prestações por acidentes de trabalho e doenças profissionais), todas as prestações em espécie relacionadas com acidentes de trabalho e doenças profissionais, tal como definido na subalínea i) e previsto nos regimes de acidentes de trabalho e doenças profissionais dos Estados-Membros;
+
+v-B) «Prestações para cuidados de longa duração», as prestações em espécie ou pecuniárias que se destinam a satisfazer as necessidades de cuidados de uma pessoa que, por motivos de deficiência, necessita de uma assistência considerável por parte de outra pessoa ou pessoas para realizar atividades essenciais da vida quotidiana durante um longo período de tempo para apoiar a sua autonomia pessoal, incluindo as prestações concedidas para o mesmo efeito à pessoa que presta a assistência em questão;
 
 w) «Pensão», tanto as pensões como as prestações em capital que as possam substituir, os pagamentos efectuados a título de reembolso de contribuições, assim como, sem prejuízo do título III, os acréscimos de revalorização ou subsídios complementares;
 
@@ -126,7 +128,7 @@ z) «Prestação familiar», qualquer prestação em espécie ou pecuniária des
 
 1. O presente regulamento aplica-se a todas as legislações relativas aos ramos da segurança social que digam respeito a:
 
-a) Prestações por doença;
+a) Prestações por doença e para cuidados de longa duração;
 
 b) Prestações por maternidade e por paternidade equiparadas;
 
@@ -178,7 +180,7 @@ Salvo disposição em contrário do presente regulamento, a instituição compet
 
 — a aplicação de uma legislação,
 
-— ou
+ou
 
 — o acesso ou isenção em relação ao seguro voluntário, facultativo continuado ou obrigatório,
 
@@ -196,7 +198,7 @@ Salvo disposição em contrário do presente regulamento, as prestações pecuni
 
 ### Artigo 9.º — Declarações dos Estados-Membros sobre o âmbito do presente regulamento
 
-1. Os Estados-Membros notificam por escrito a Comissão Europeia das declarações feitas nos termos do artigo 1.º, alínea l), das leis e regimes referidos no artigo 3.º, das convenções celebradas a que se faz referência no artigo 8.º, n.º 2, das prestações mínimas referidas no artigo 58.º e da inexistência do regime de seguro a que se refere o artigo 65.º-A, n.º 1, bem como de alterações materiais. Essas notificações indicam a data a partir da qual o presente regulamento se aplica aos regimes especificados pelos Estados-Membros nas suas declarações.
+1. Os Estados-Membros notificam por escrito a Comissão das declarações feitas nos termos do artigo 1.º, alínea l), das leis e regimes referidos no artigo 3.º, das convenções celebradas a que se faz referência no artigo 8.º, n.º 2, das prestações mínimas referidas no artigo 58.º, bem como de quaisquer alterações materiais às mesmas. Essas notificações indicam a data a partir da qual o presente regulamento se aplica aos regimes especificados pelos Estados-Membros.
 
 2. As referidas notificações são apresentadas anualmente à Comissão Europeia e são devidamente publicadas.
 
@@ -210,7 +212,7 @@ Salvo disposição em contrário, o presente regulamento não confere nem manté
 
 1. As pessoas a quem o presente regulamento se aplica apenas estão sujeitas à legislação de um Estado-Membro. Essa legislação é determinada em conformidade com o presente título.
 
-2. Para efeitos do presente título, considera-se que as pessoas que recebem uma prestação pecuniária por motivo ou em resultado do exercício da sua actividade por conta de outrem ou por conta própria continuam a exercer essa actividade. Tal não se aplica às pensões por invalidez, por velhice ou sobrevivência, nem às pensões recebidas por acidentes de trabalho ou por doença profissional, nem às prestações pecuniárias por doença para cuidados de duração ilimitada.
+2. Para efeitos do presente título, considera-se que as pessoas que recebem uma prestação pecuniária por motivo ou em resultado do exercício da sua atividade por conta de outrem ou por conta própria continuam a exercer essa atividade. Tal não se aplica às pensões por invalidez, por velhice ou sobrevivência, às pensões por acidentes de trabalho ou por doença profissional, nem às prestações pecuniárias para cuidados de longa duração concedidas à pessoa que necessita dos cuidados.
 
 3. Sem prejuízo dos artigos 12.º a 16.º:
 
@@ -226,13 +228,17 @@ e) Outra pessoa à qual não sejam aplicáveis as alíneas a) a d) está sujeita
 
 4. Para efeitos do presente título, uma actividade por conta de outrem ou por conta própria normalmente exercida a bordo de um navio no mar com pavilhão de um Estado-Membro é considerada uma actividade exercida nesse Estado-Membro. Contudo, a pessoa que exerça uma actividade por conta de outrem a bordo de um navio com pavilhão de um Estado-Membro e que seja remunerada, em virtude desta actividade, por uma empresa ou pessoa que tenha a sede ou domicílio noutro Estado-Membro, está sujeita à legislação deste último Estado-Membro, desde que aí resida. A empresa ou pessoa que pagar a remuneração é considerada o empregador para efeitos da referida legislação.
 
-5. Uma atividade exercida por um membro de uma tripulação de voo ou de cabina que preste serviços aéreos de passageiros ou de carga considera-se exercida no Estado-Membro onde está situada a sua base, conforme definida no Anexo III do Regulamento (CEE) n.º 3922/91.
+5. Uma atividade exercida por um membro de uma tripulação de voo ou de cabina que preste serviços aéreos de passageiros ou de carga considera-se exercida no Estado-Membro onde está situada a sua base, conforme definida no anexo III, subparte FTL, do Regulamento (UE) n.º 965/2012.
 
-### Artigo 12.º — Regras especiais
+### Artigo 12.º
 
-1. A pessoa que exerça uma atividade por conta de outrem num Estado-Membro ao serviço de um empregador que normalmente exerce as suas atividades nesse Estado-Membro, e que seja destacada por esse empregador para realizar um trabalho por conta deste noutro Estado-Membro, continua sujeita à legislação do primeiro Estado-Membro, desde que a duração previsível do referido trabalho não exceda 24 meses e que essa pessoa não seja enviada em substituição de outra pessoa destacada.
+Regras especiais
 
-2. A pessoa que exerça normalmente uma actividade por conta própria num Estado-Membro e vá exercer uma actividade semelhante noutro Estado-Membro permanece sujeita à legislação do primeiro Estado-Membro, na condição de a duração previsível da referida actividade não exceder 24 meses.
+1. A pessoa que exerça uma atividade por conta de outrem num Estado-Membro ao serviço de um empregador que normalmente exerce as suas atividades nesse Estado-Membro e que seja enviada por esse empregador para outro Estado-Membro para realizar um trabalho por conta desse empregador, continua sujeita à legislação do primeiro Estado-Membro, desde que a duração previsível do referido trabalho não exceda 24 meses e que essa pessoa não esteja a substituir outro trabalhador por conta de outrem enviado nos termos do presente número ou um trabalhador por conta própria a que se refere o n.º 2.
+
+2. A pessoa que exerça normalmente uma atividade por conta própria num Estado-Membro e vá exercer uma atividade semelhante noutro Estado-Membro permanece sujeita à legislação do primeiro Estado-Membro, na condição de a duração previsível da referida atividade não exceder 24 meses e de essa pessoa não estar a substituir outro trabalhador por conta de outrem enviado nos termos do n.º 1 ou um trabalhador por conta própria a que se refere o presente número.
+
+3. Quando um trabalhador por conta de outrem a que se refere o n.º 1 ou um trabalhador por conta própria a que se refere o n.º 2 não concluir o trabalho ou atividade no outro Estado-Membro e for substituído por outra pessoa, a outra pessoa continua a estar sujeita à legislação do Estado-Membro a partir do qual é enviada ou no qual exerce habitualmente uma atividade por conta própria, desde que a duração total de trabalho ou atividade de todas as pessoas em causa no outro Estado-Membro não exceda 24 meses e que as outras condições previstas nos n.ºs 1 ou 2 estejam preenchidas.
 
 ### Artigo 13.º — Exercício de actividades em dois ou mais Estados-Membros
 
@@ -260,7 +266,9 @@ b) Do Estado-Membro em que se encontra o centro de interesse das suas actividade
 
 4. A pessoa empregada como funcionário público num Estado-Membro e que exerça uma actividade por conta de outrem e/ou por conta própria em um ou mais Estados-Membros está sujeita à legislação do Estado-Membro de que depende a administração que a emprega.
 
-5. Para efeitos da legislação determinada de acordo com as presentes disposições, as pessoas referidas nos n.ºs 1 a 4 são consideradas como se exercessem todas as suas actividades por conta de outrem ou por conta própria e recebessem a totalidade dos seus rendimentos no Estado-Membro em causa.
+4-A. A pessoa que exerça uma atividade por conta de outrem ou por conta própria num Estado-Membro e receba prestações por desemprego de outro Estado-Membro está sujeita à legislação do Estado-Membro que paga as prestações por desemprego.
+
+5. Para efeitos da legislação determinada de acordo com as presentes disposições, as pessoas referidas nos n.ºs 1 a 4-A são consideradas como se exercessem todas as suas atividades por conta de outrem ou por conta própria e recebessem a totalidade dos seus rendimentos no Estado-Membro em causa.
 
 ### Artigo 14.º — Seguro voluntário ou seguro facultativo continuado
 
@@ -286,7 +294,7 @@ agentes contratuais das Comunidades Europeias pode optar entre a aplicação da 
 
 ## Título III — DISPOSIÇÕES ESPECIAIS RELATIVAS ÀS DIFERENTES CATEGORIAS DE PRESTAÇÕES
 
-### Capítulo 1 — Prestações por doença, maternidade e paternidade equiparadas
+### Capítulo 1 — Prestações por doença, para cuidados de longa duração, maternidade e paternidade equiparadas
 
 #### Secção 1 — Pessoas seguradas e seus familiares, com excepção dos titulares de pensões e seus familiares
 
@@ -304,13 +312,13 @@ No entanto, se o Estado-Membro competente constar da lista do anexo III, os fami
 
 ##### Artigo 19.º — Estada fora do Estado-Membro competente
 
-1. Salvo disposição em contrário no n.º 2, uma pessoa segurada e os seus familiares em situação de estada num Estado-Membro que não seja o Estado-Membro competente têm direito às prestações em espécie que se tornem clinicamente necessárias durante a sua estada, em função da natureza das prestações e da duração prevista da estada. Essas prestações são concedidas, a cargo da instituição competente, pela instituição do lugar de estada, de acordo com a legislação por ela aplicada, como se os interessados estivessem segurados de acordo com essa legislação.
+1. Salvo disposição em contrário nos termos do n.º 2, uma pessoa segurada e os seus familiares em situação de estada num Estado-Membro que não seja o Estado-Membro competente têm direito às prestações em espécie que se tornem necessárias, durante a sua estada, por motivos clínicos ou devido à necessidade de cuidados de longa duração, em função da natureza das prestações e da duração prevista da estada. Essas prestações são concedidas, a cargo da instituição competente, pela instituição do Estado-Membro de estada, de acordo com a legislação desse Estado-Membro, como se o interessado estivesse segurado ao abrigo dessa legislação.
 
 2. A Comissão Administrativa estabelece uma lista das prestações em espécie que, para serem concedidas durante a estada noutro Estado-Membro, requerem, por razões práticas, um acordo prévio entre o interessado e a instituição prestadora dos cuidados.
 
 ##### Artigo 20.º — Viagem com o objectivo de receber prestações em espécie – Autorização para receber tratamento adequado fora do Estado-Membro de residência
 
-1. Salvo disposição em contrário no presente regulamento, uma pessoa segurada que viaje para outro Estado-Membro com o objectivo de receber prestações em espécie durante a estada deve pedir autorização à instituição competente.
+1. Salvo disposição em contrário no presente regulamento, uma pessoa segurada que viaje para outro Estado-Membro com o objetivo de receber, durante a estada, as prestações em espécie a que se refere o artigo 1.º, alínea v-A), subalínea i), deve pedir autorização à instituição competente.
 
 2. A pessoa segurada autorizada pela instituição competente a deslocar-se a outro Estado-Membro para aí receber o tratamento adequado ao seu estado beneficia das prestações em espécie concedidas, a cargo da instituição competente, pela instituição do lugar de estada, de acordo com as disposições da legislação por ela aplicada, como se fosse segurada de acordo com essa legislação. A autorização deve ser concedida sempre que o tratamento em questão figure entre as prestações previstas pela legislação do Estado-Membro onde o interessado reside e onde esse tratamento não possa ser prestado dentro de um prazo clinicamente seguro, tendo em conta o seu estado de saúde actual e a evolução provável da doença.
 
@@ -392,11 +400,13 @@ Esta disposição aplica-se, com as necessárias adaptações, aos familiares do
 
 2. O n.º 1 aplica-se também aos familiares de um titular de pensão.
 
-##### Artigo 30.º — Contribuições a cargo dos titulares de pensão
+##### Artigo 30.º
 
-1. A instituição de um Estado-Membro responsável, nos termos da legislação que aplica, por efectuar a dedução de contribuições destinadas ao financiamento das prestações por doença, maternidade e paternidade equiparadas, só pode pedir e recuperar essas deduções, calculadas nos termos da legislação por ela aplicada, na medida em que o encargo das prestações nos termos dos artigos 23.º a 26.º seja suportado por uma instituição desse Estado-Membro.
+Contribuições a cargo dos titulares de pensão
 
-2. Quando, nos casos previstos no artigo 25.º, a aquisição de prestações por doença, maternidade e paternidade equiparadas esteja sujeita a contribuições ou pagamentos similares nos termos da legislação do Estado-Membro em que o titular de pensão em causa reside, essas contribuições não são exigíveis pelo facto da sua residência.
+1. A instituição de um Estado-Membro responsável, nos termos da legislação que aplica, por efetuar a dedução de contribuições destinadas ao financiamento das prestações por doença, cuidados de longa duração, maternidade e paternidade equiparadas só pode pedir e recuperar essas deduções, calculadas nos termos da legislação por ela aplicada, na medida em que o encargo das prestações nos termos dos artigos 23.º a 26.º seja suportado por uma instituição desse Estado-Membro.
+
+2. Quando, nos casos previstos no artigo 25.º, a aquisição de prestações por doença, cuidados de longa duração, maternidade e paternidade equiparadas esteja sujeita a contribuições ou pagamentos similares nos termos da legislação do Estado-Membro em que o titular de pensão em causa reside, essas contribuições não são exigíveis pelo facto da sua residência.
 
 #### Secção 3 — Disposições comuns
 
@@ -410,19 +420,45 @@ Os artigos 23.º a 30.º não se aplicam ao titular de pensão, nem aos seus fam
 
 2. Quando os familiares da pessoa segurada residam num Estado-Membro cuja legislação não faça depender o direito a prestações em espécie de condições de seguro ou do exercício de uma actividade por conta de outrem ou por conta própria, as prestações em espécie são concedidas a cargo da instituição competente do Estado-Membro no qual residem, caso o cônjuge ou a pessoa que cuida dos descendentes da pessoa segurada exerça uma actividade por conta de outrem no referido Estado-Membro ou receba uma pensão desse Estado-Membro em virtude do exercício de uma actividade por conta de outrem ou por conta própria.
 
+3. Quando um familiar tenha um direito derivado a prestações ao abrigo da legislação de mais do que um Estado-Membro, aplicam-se as seguintes regras de prioridade:
+
+a) No caso de direitos adquiridos a diversos títulos, a ordem de prioridade é a seguinte:
+
+i) direitos adquiridos a título de uma atividade por conta de outrem ou por conta própria da pessoa segurada,
+
+ii) direitos adquiridos a título do recebimento de uma pensão pela pessoa segurada,
+
+iii) direitos adquiridos a título da residência da pessoa segurada;
+
+b) No caso de direitos derivados adquiridos a um mesmo título, a ordem de prioridade é estabelecida por referência ao lugar de residência dos familiares, como critério subsidiário;
+
+c) Quando for impossível determinar a ordem de prioridades de acordo com as alíneas a) ou b), aplica-se o período mais longo de seguro da pessoa segurada ao abrigo de um regime nacional de pensões.
+
 ##### Artigo 33.º — Prestações em espécie de grande importância
 
 1. Uma pessoa segurada ou um seu familiar que tenha adquirido direito a uma prótese, a um aparelho ou a outras prestações em espécie de grande importância reconhecido pela instituição de um Estado-Membro, antes de estar segurado nos termos da legislação aplicada pela instituição de outro Estado-Membro, beneficia dessas prestações a cargo da primeira instituição, ainda que lhe sejam concedidas depois de a referida pessoa já se encontrar segurada nos termos da legislação aplicada pela segunda instituição.
 
 2. Compete à Comissão Administrativa estabelecer a lista das prestações abrangidas pelo n.º 1.
 
-##### Artigo 34.º — Cumulação de prestações para cuidados de longa duração
+##### Artigo 33.º-A
 
-1. Se o beneficiário de prestações pecuniárias para cuidados de longa duração, que têm que ser tratadas como prestações por doença e são, por conseguinte, concedidas pelo Estado-Membro competente no que respeita às prestações pecuniárias nos termos dos artigos 21.º ou 29.º, tiver, simultaneamente ao abrigo do presente capítulo, direito a requerer prestações em espécie para o mesmo efeito à instituição do lugar de residência ou de estada de outro Estado-Membro, e uma instituição do primeiro Estado-Membro for também obrigada a reembolsar o encargo dessas prestações em espécie nos termos do artigo 35.º, a disposição geral de não cumulação de prestações prevista no artigo 10.º aplica-se, unicamente com a seguinte restrição: se o interessado requerer e receber a prestação em espécie, o montante da prestação pecuniária é reduzido do montante da prestação em espécie que é ou pode ser requerida à instituição do primeiro Estado-Membro obrigada a reembolsar o encargo.
+Prestações para cuidados de longa duração
 
-2. Compete à Comissão Administrativa estabelecer a lista das prestações pecuniárias e das prestações em espécie abrangidas pelo n.º 1.
+1. A Comissão Administrativa, após consulta aos parceiros sociais, elabora uma lista pormenorizada das prestações para cuidados de longa duração que cumprem os critérios estabelecidos no artigo 1.º, alínea v-B), indicando, em cada caso, se constituem prestações em espécie ou prestações pecuniárias e se são concedidas à pessoa que recebe cuidados ou à pessoa que os presta.
 
-3. Dois ou mais Estados-Membros, ou as respectivas autoridades competentes, podem acordar outras medidas ou medidas complementares que não devem ser menos favoráveis para os interessados do que os princípios estabelecidos no n.º 1.
+2. Se as prestações para cuidados de longa duração ao abrigo do presente capítulo tiverem igualmente as características das prestações coordenadas ao abrigo de outro capítulo do título III, um Estado-Membro pode, em derrogação do n.º 1 do presente artigo, coordenar essas prestações em conformidade com as regras desse capítulo, desde que o resultado global dessa coordenação seja pelo menos tão favorável para os beneficiários como se as prestações fossem coordenadas como prestações para cuidados de longa duração ao abrigo do presente capítulo e desde que estejam enumeradas no anexo XII, especificando-se que capítulo do título III é aplicável.
+
+3. O artigo 34.º, n.ºs 1 e 2, do presente regulamento são igualmente aplicáveis às prestações enumeradas no anexo XII.
+
+##### Artigo 34.º
+
+Cumulação de prestações para cuidados de longa duração
+
+1. Se a pessoa que recebe prestações pecuniárias para cuidados de longa duração do Estado-Membro competente nos termos do artigo 21.º ou 29.º também tiver direito, nos termos do presente capítulo, a requerer prestações em espécie para o mesmo efeito à instituição do Estado-Membro de residência ou de estada, e essas prestações em espécie estiverem sujeitas a reembolso pela instituição do Estado-Membro competente nos termos do artigo 35.º, aplica-se o artigo 10.º. Para esse fim, se a pessoa em causa receber essas prestações em espécie, o montante das prestações pecuniárias concedidas pelo Estado-Membro competente é reduzido do valor dessas prestações em espécie.
+
+2. Dois ou mais Estados-Membros, ou as respetivas autoridades competentes, podem acordar outras medidas ou medidas complementares que não devem ser menos favoráveis para os interessados do que os princípios estabelecidos no n.º 1.
+
+3. Se forem concedidas prestações pecuniárias para cuidados de longa duração ao abrigo da legislação de mais de um Estado-Membro durante o mesmo período e relativamente aos mesmos descendentes, aplicam-se as regras de prioridade em caso de cumulação estabelecidas no artigo 68.º, n.º 1.
 
 ##### Artigo 35.º — Reembolsos entre instituições
 
@@ -524,7 +560,7 @@ A instituição competente de um Estado-Membro cuja legislação faça depender 
 
 — o interessado preencha as condições estabelecidas exclusivamente nessa legislação ou em outras legislações do mesmo tipo, tendo em conta, se for caso disso, o artigo 45.º, mas sem recurso a períodos de seguro ou de residência cumpridos ao abrigo de uma legislação de tipo B,
 
-— e
+e
 
 — o interessado não tenha requerido prestações por velhice, tendo em conta o n.º 1 do artigo 50.º
 

@@ -8,11 +8,11 @@ year: 2004
 date: 2004-04-29
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2019-07-31
-consolidated_celex: "02004R0883-20190731"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02004R0883-20190731"
+last_amended: 2026-11-01
+consolidated_celex: "02004R0883-20261101"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02004R0883-20261101"
 eli: "http://data.europa.eu/eli/reg/2004/883/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-06
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2004-883"
 part: "Título III, Capítulo 5 a Título V"
@@ -26,7 +26,7 @@ part: "Título III, Capítulo 5 a Título V"
 
 1. Quando tenha sido apresentado um pedido de liquidação, todas as instituições competentes determinam o direito às prestações, nos termos de todas as legislações dos Estados-Membros a que o interessado tenha estado sujeito, salvo se o interessado tiver expressamente requerido o diferimento da liquidação das prestações por velhice ao abrigo da legislação de um ou mais Estados-Membros.
 
-2. Se, num determinado momento, o interessado não preencher ou tiver deixado de preencher as condições previstas por todas as legislações dos Estados-Membros às quais tenha estado sujeito, as instituições que apliquem uma legislação cujas condições estejam preenchidas, ao procederem ao cálculo de acordo com a alínea a) ou b) do n.º 1 artigo 52.º não tomam em conta os períodos cumpridos ao abrigo das legislações cujas condições não estejam ou tenham deixado de estar preenchidas, sempre que tal der lugar a uma prestação de montante menos elevado.
+2. Se, num determinado momento, o interessado não preencher ou tiver deixado de preencher as condições previstas por todas as legislações dos Estados-Membros às quais tenha estado sujeito, as instituições que apliquem uma legislação cujas condições estejam preenchidas, ao procederem ao cálculo de acordo com o artigo 52.º, n.º 1, alínea b), não tomam em conta os períodos cumpridos ao abrigo das legislações cujas condições não estejam ou tenham deixado de estar preenchidas, sempre que tal der lugar a uma prestação de montante menos elevado.
 
 3. O n.º 2 aplica-se, com as devidas adaptações, quando o interessado tenha expressamente requerido o diferimento da liquidação de prestações por velhice.
 
@@ -146,7 +146,7 @@ d) Caso a alínea c) não seja aplicável pelo facto de a legislação do Estado
 
 — a duração dos referidos períodos for inferior a um ano,
 
-— e
+e
 
 — tendo em conta apenas esses períodos, não tiver sido adquirido nenhum direito às prestações ao abrigo dessa legislação.
 
@@ -182,37 +182,39 @@ Se, tendo em conta os períodos assim cumpridos, o interessado não preencher as
 
 3. Se, nos termos da legislação de um Estado-Membro, as prestações ao abrigo de um regime especial dos funcionários públicos forem calculadas com base no último salário ou nos últimos salários recebidos durante um período de referência, a instituição competente desse Estado tem apenas em conta, para efeitos do cálculo, os salários, devidamente revalorizados, recebidos durante o período ou períodos em que o interessado esteve sujeito a essa legislação.
 
+#### Artigo 60.º-A
+
+Regras especiais sobre a totalização dos períodos para efeitos de prestações por desemprego
+
+Para efeitos da aplicação do artigo 6.º no contexto do presente capítulo, só são totalizados pelos Estados-Membros competentes os períodos que são tomados em conta nos termos da legislação do Estado-Membro em que foram cumpridos para efeitos de adquirir e manter o direito a prestações por desemprego.
+
 ### Capítulo 6 — Prestações por desemprego
 
-#### Artigo 61.º — Regras especiais sobre a totalização dos períodos de seguro, de emprego ou de actividade por conta própria
+#### Artigo 61.º
 
-1. A instituição competente de um Estado-Membro cuja legislação faça depender a aquisição, a conservação, a recuperação ou a duração do direito às prestações do cumprimento de períodos de seguro, de emprego ou de actividade por conta própria, tem em conta, na medida em que tal seja necessário, os períodos de seguro, de emprego ou de actividade por conta própria cumpridos ao abrigo da legislação de qualquer outro Estado-Membro, como se tivessem sido cumpridos ao abrigo da legislação por ela aplicada.
+Regras especiais sobre a totalização dos períodos de seguro, de emprego ou de atividade por conta própria e competência para o pagamento de prestações de desemprego
 
-Todavia, sempre que a legislação aplicável faça depender o direito às prestações do cumprimento de períodos de seguro, os períodos de emprego ou de actividade por conta própria cumpridos ao abrigo da legislação de outro Estado-Membro só são tomados em conta desde que fossem considerados períodos de seguro se tivessem sido cumpridos ao abrigo da legislação aplicável.
+1. Exceto no que diz respeito às pessoas em situação de desemprego completo referidas no artigo 65.º, n.ºs 2, 3 e 5, a aplicação dos artigos 6.º e 60.º-A pelo Estado-Membro do período mais recente de seguro, emprego ou atividade por conta própria fica subordinada à condição de o interessado ter cumprido em último lugar um período ininterrupto de, pelo menos, um mês de seguro, de emprego ou de atividade por conta própria, em conformidade com a legislação do Estado-Membro ao abrigo da qual são requeridas as prestações.
 
-2. Salvo nos casos referidos na alínea a) do n.º 5 do artigo 65.º, a aplicação do n.º 1 do presente artigo fica subordinada à condição de o interessado ter cumprido em último lugar, em conformidade com a legislação ao abrigo da qual são requeridas as prestações:
+2. Quando um desempregado não tiver cumprido um período ininterrupto de, pelo menos, um mês de seguro, de emprego ou de atividade por conta própria em conformidade com a legislação do Estado-Membro referido no n.º 1, essa pessoa terá direito a prestações por desemprego em conformidade com a legislação do Estado-Membro anterior em que cumpriu um período de seguro, de emprego ou de atividade por conta própria, desde que esse período tenha sido um período ininterrupto de, pelo menos, um mês. O Estado-Membro que passa a ser competente nos termos do presente número concede as prestações por desemprego, em conformidade com a respetiva legislação, após aplicar os artigos 6.º e 60.º-A na medida do necessário, e em conformidade com o artigo 64.º-A.
 
-— períodos de seguro, se tal legislação exigir períodos de seguro,
+3. Se um desempregado não tiver cumprido um período ininterrupto de, pelo menos, um mês de seguro, de emprego ou de atividade por conta própria num dos Estados-Membros referidos nos n.ºs 1 ou 2 do presente artigo, o Estado-Membro do período de seguro, de emprego ou de atividade por conta própria mais recente passa a ser competente, e concede as prestações por desemprego, de acordo com a respetiva legislação, após aplicar os artigos 6.º e 60.º-A na medida do necessário.
 
-— períodos de emprego, se tal legislação exigir períodos de emprego,
+#### Artigo 62.º
 
-— ou
+Cálculo das prestações
 
-— períodos de actividade por conta própria, se tal legislação exigir períodos de actividade por conta própria.
+1. A instituição competente de um Estado-Membro cuja legislação estabeleça o cálculo das prestações com base no montante do salário ou do rendimento profissional anterior tem exclusivamente em conta o salário ou o rendimento profissional recebido pelo interessado em relação à sua última atividade por conta de outrem ou por conta própria que exerceu ao abrigo dessa legislação.
 
-#### Artigo 62.º — Cálculo das prestações
+2. O n.º 1 aplica-se igualmente na hipótese de a legislação aplicada pela instituição competente estabelecer um período de referência específico para a determinação do salário ou do rendimento profissional que sirva de base ao cálculo das prestações e de, durante a totalidade ou parte desse período, o interessado ter estado sujeito à legislação de outro Estado-Membro.
 
-1. A instituição competente de um Estado-Membro cuja legislação estabeleça o cálculo das prestações com base no montante do salário ou do rendimento profissional anterior tem exclusivamente em conta o salário ou o rendimento profissional recebido pelo interessado em relação à última actividade por conta de outrem ou actividade por conta própria que exerceu ao abrigo dessa legislação.
+3. Em derrogação dos n.ºs 1 e 2 do presente artigo e no que diz respeito aos desempregados abrangidos pelo artigo 65.º, n.º 2, primeiro e segundo parágrafos, a instituição do Estado-Membro de residência toma em conta, de acordo com as condições e limites da legislação que aplica, o salário ou rendimento profissional recebido pelo interessado no Estado-Membro a cuja legislação tenha estado sujeito durante a sua última atividade por conta de outrem ou por conta própria, em conformidade com o regulamento de aplicação.
 
-2. O n.º 1 aplica-se igualmente na hipótese de a legislação aplicada pela instituição competente estabelecer um período de referência específico para a determinação do salário que sirva de base ao cálculo das prestações e de, durante a totalidade ou parte desse período, o interessado ter estado sujeito à legislação de outro Estado-Membro.
+#### Artigo 63.º
 
-3. Em derrogação dos n.ºs 1 e 2 e no que diz respeito aos
+Disposições especiais relativas à derrogação das regras de residência
 
-desempregados abrangidos pela alínea a) do n.º 5 do artigo 65.º, a instituição do lugar de residência toma em conta o salário ou rendimento profissional recebido pelo interessado no Estado-Membro a cuja legislação tenha estado sujeito durante a sua última actividade por conta de outrem ou por conta própria, em conformidade com o regulamento de aplicação.
-
-#### Artigo 63.º — Disposições especiais relativas à derrogação das regras de residência
-
-Para efeitos do presente capítulo, o artigo 7.º só se aplica nos casos previstos nos artigos 64.º, 65.º e 65.º-A e dentro dos limites neles estabelecidos.
+Para efeitos do presente capítulo, o artigo 7.º só é aplicável nos casos previstos nos artigos 64.º, 64.º-A e 65.º e dentro dos limites neles estabelecidos.
 
 #### Artigo 64.º — Desempregados que se deslocam para outro Estado-Membro
 
@@ -222,47 +224,53 @@ a) Antes da partida, o desempregado deve ter-se inscrito como candidato a empreg
 
 b) O desempregado deve inscrever-se como candidato a emprego nos serviços de emprego do Estado-Membro para onde se deslocou, estar sujeito ao controlo que aí é organizado e respeitar as condições estabelecidas pela legislação desse Estado-Membro. Considera-se que esta condição fica preenchida em relação ao período anterior à inscrição se o interessado se inscrever no prazo de sete dias a contar da data em que deixou de estar à disposição dos serviços de emprego do Estado-Membro de onde partiu. Em casos excepcionais, os serviços ou instituições competentes podem prorrogar este prazo;
 
-c) O direito às prestações mantém-se durante um período de três meses a contar da data em que o desempregado deixou de estar à disposição dos serviços de emprego do Estado-Membro de onde partiu, desde que a duração total de concessão das prestações não exceda a duração total do período em que tem direito às prestações ao abrigo da legislação do referido Estado-Membro; os serviços ou as instituições competentes podem prorrogar o período de três meses até um máximo de seis meses;
+c) O desempregado mantém o direito às prestações durante um período de seis meses a contar da data em que deixou de estar à disposição dos serviços de emprego do Estado-Membro de onde partiu, desde que a duração total de concessão das prestações não exceda a duração total do período em que tem direito às prestações ao abrigo da legislação do referido Estado-Membro; as instituições ou os serviços competentes podem prorrogar o período de seis meses até ao termo do período em que o desempregado tem direito às prestações;
 
 d) As prestações são concedidas pela instituição competente e a seu cargo, nos termos da legislação por ela aplicada.
 
 2. Se o interessado regressar ao Estado-Membro competente no termo ou antes do termo do período durante o qual tem direito às prestações, ao abrigo da alínea c) do n.º 1, continua a ter direito às prestações nos termos da legislação desse Estado-Membro. Se não regressar no termo ou antes do termo daquele período, perde qualquer direito às prestações nos termos da legislação do Estado-Membro competente, salvo disposições mais favoráveis dessa legislação. Em casos excepcionais, os serviços ou as instituições competentes podem permitir que o interessado regresse numa data posterior sem que perca os seus direitos.
 
-3. Salvo se a legislação do Estado-Membro competente for mais favorável, entre dois períodos de emprego a duração máxima total do período durante o qual o direito às prestações se mantém, nas condições previstas no n.º 1, é de três meses; os serviços ou as instituições competentes podem prorrogar este prazo até um máximo de seis meses.
+3. Salvo se a legislação do Estado-Membro competente for mais favorável, entre dois períodos de emprego a duração máxima total do período durante o qual o desempregado mantém o seu direito às prestações ao abrigo do n.º 1 do presente artigo e do artigo 64.º-A é de seis meses; as instituições ou os serviços competentes podem prorrogar o referido período até ao termo do período em que o desempregado tem direito às prestações.
 
 4. As modalidades de intercâmbio de informações, de cooperação e de assistência mútua entre as instituições e os serviços do Estado-Membro competente e do Estado-Membro para onde a pessoa se deslocou para procurar emprego serão definidas pelo regulamento de aplicação.
 
-#### Artigo 65.º — Desempregados que residiam num Estado-Membro que não seja o Estado-Membro competente
+#### Artigo 64.º-A
 
-1. A pessoa em situação de desemprego parcial ou intermitente que, no decurso da sua última actividade por conta de outrem ou por conta própria, residia num Estado-Membro que não seja o Estado-Membro competente, deve colocar-se à disposição do seu empregador ou dos serviços de emprego do Estado-Membro competente. Beneficia das prestações em conformidade com a legislação do Estado-Membro competente como se residisse nesse Estado-Membro. Essas prestações são concedidas pela instituição do Estado-Membro competente.
+Regras especiais aplicáveis aos desempregados que se desloquem para outro Estado-Membro sem preencher as condições previstas no artigo 61.º, n.º 1, e no artigo 64.º
 
-2. A pessoa em situação de desemprego completo que, no decurso da sua última actividade por conta de outrem ou por conta própria, residia num Estado-Membro que não seja o Estado-Membro competente e que nele continue a residir ou a ele regresse deve colocar-se à disposição dos serviços de emprego do Estado-Membro de residência. Sem prejuízo do artigo 64.º, uma pessoa em situação de desemprego completo pode, além disso, colocar-se à disposição dos serviços de emprego do Estado-Membro em que exerceu a última actividade por conta de outrem ou por conta própria.
+1. Na situação referida no artigo 61.º, n.º 2, o Estado-Membro que passa a ser competente concede as prestações por desemprego, de acordo com a sua legislação, durante o período previsto no artigo 64.º, n.º 1, alínea c), se o desempregado se colocar à disposição dos serviços de emprego do Estado-Membro do período de seguro, de emprego ou de atividade por conta própria mais recente e se cumprir as condições estabelecidas na legislação desse Estado-Membro. A inscrição nos serviços de emprego do Estado-Membro do período de seguro, de emprego ou de atividade por conta própria mais recente tem o mesmo efeito do que a inscrição nos serviços de emprego do Estado-Membro competente. O artigo 64.º, n.ºs 3 e 4, aplica-se com as devidas adaptações.
 
-O desempregado que, não sendo trabalhador fronteiriço, não regresse ao Estado-Membro da sua residência, deve colocar-se à disposição dos serviços de emprego do Estado-Membro a cuja legislação esteve sujeito em último lugar.
+2. Se o desempregado referido no n.º 1 pretender procurar trabalho num Estado-Membro diferente do Estado-Membro competente para as prestações por desemprego ou do Estado-Membro do período de seguro, de emprego ou de atividade por conta própria mais recente, aplica-se, com as devidas adaptações, o artigo 64.º. Para esse efeito, o artigo 64.º, n.º 1, alínea a), é entendido como fazendo referência aos serviços de emprego do Estado-Membro do período de seguro, de emprego ou de atividade por conta própria mais recente.
 
-3. A pessoa em situação de desemprego a que se refere o primeiro período do n.º 2 deve inscrever-se como candidata a emprego nos serviços de emprego competentes do Estado-Membro em que reside, estar sujeita ao controlo que aí é organizado e respeitar as condições estabelecidas pela legislação desse Estado-Membro. Se optar por se inscrever também como candidata a emprego no Estado-Membro em que exerceu a sua última actividade por conta de outrem ou por conta própria, deve cumprir as obrigações aplicáveis nesse Estado.
+#### Artigo 65.º
 
-4. A aplicação do segundo período do n.º 2 e do segundo período do n.º 3, bem como as modalidades de intercâmbio de informações, de cooperação e de assistência mútua entre as instituições e serviços do Estado-Membro de residência e do Estado-Membro em que o desempregado exerceu a sua última actividade, são definidas pelo regulamento de aplicação.
+Desempregados que residiam num Estado-Membro que não seja o Estado-Membro competente
 
-5.
+1. Uma pessoa em situação de desemprego completo, parcial ou intermitente e que, no decurso da sua última atividade por conta de outrem ou por conta própria, residia num Estado-Membro que não seja o Estado-Membro competente deve colocar-se à disposição dos serviços de emprego do Estado-Membro competente ou, no caso de pessoas em situação de desemprego parcial ou intermitente, se aplicável, do empregador perante o qual permanece disponível.
 
-a) A pessoa em situação de desemprego a que se referem o primeiro e o segundo períodos do n.º 2 beneficia das prestações em conformidade com a legislação do Estado-Membro de residência como se tivesse estado sujeita a essa legislação durante a sua última actividade por conta de outrem ou por conta própria. Essas prestações são concedidas pela instituição do lugar de residência.
+Essa pessoa beneficia das prestações em conformidade com a legislação do Estado-Membro competente como se residisse nesse Estado-Membro e está sujeita aos direitos e obrigações previstos nessa legislação. Essas prestações são concedidas pela instituição do Estado-Membro competente.
 
-b) Todavia, um trabalhador não fronteiriço a quem tenham sido concedidas prestações a cargo da instituição competente do Estado-Membro a cuja legislação esteve sujeito em último lugar, começa por beneficiar, aquando do seu regresso ao Estado-Membro de residência, das prestações ao abrigo do artigo 64.º, ficando suspensas as prestações previstas na alínea a) durante o período em que beneficiar de prestações ao abrigo da legislação a que esteve sujeito em último lugar.
+2. Em derrogação do n.º 1, uma pessoa em situação de desemprego completo deve colocar-se à disposição dos serviços de emprego do Estado-Membro de residência desde que:
 
-6. As prestações concedidas pela instituição do lugar de residência nos termos do n.º 5 continuam a cargo desta. Todavia, sem prejuízo do n.º 7, a instituição competente do Estado-Membro a cuja legislação esteve sujeito em último lugar reembolsa à instituição do lugar de residência o montante das prestações por esta concedidas durante os primeiros três meses. O valor do reembolso pago durante este período pode não exceder o do montante devido, em caso de desemprego, nos termos da legislação do Estado-Membro competente. No caso a que se refere a alínea b) do n.º 5, o período durante o qual as prestações são concedidas nos termos do artigo 64.º será deduzido do período referido no segundo período do presente número. As modalidades desse reembolso serão definidas no regulamento de aplicação.
+a) No decurso da sua última atividade por conta de outrem ou por conta própria, tenha residido num Estado-Membro que não seja o Estado-Membro competente;
 
-7. Todavia, o período de reembolso a que se refere o n.º 6 é prorrogado por cinco meses quando o interessado tiver cumprido, no decurso dos 24 meses anteriores, períodos de emprego ou de actividade por conta própria de, pelo menos, 12 meses no Estado-Membro a cuja legislação esteve sujeito em último lugar, quando esses períodos contem para determinar o direito a prestações por desemprego.
+b) Continue a residir no Estado-Membro de residência ou tenha regressado ao mesmo; e
 
-8. Para efeitos dos n.ºs 6 e 7, dois ou mais Estados-Membros ou as suas autoridades competentes podem prever outras formas de reembolso ou renunciar a qualquer reembolso entre as instituições sujeitas à sua jurisdição.
+c) Não tenha cumprido um período ininterrupto de seguro, de emprego ou de atividade por conta própria de 22 semanas exclusivamente ao abrigo da legislação do Estado-Membro competente.
 
-#### Artigo 65.º-A — Disposições especiais para trabalhadores fronteiriços por conta própria em situação de desemprego completo na falta de um regime de prestações de desemprego que cubra trabalhadores por conta própria no Estado-Membro de residência
+A pessoa em situação de desemprego completo referida no primeiro parágrafo beneficia das prestações em conformidade com a legislação do Estado-Membro de residência como se tivesse cumprido todos os períodos de seguro, de emprego ou de atividade por conta própria ao abrigo da legislação desse Estado-Membro. Tais prestações são concedidas pela instituição do Estado-Membro de residência.
 
-1. Em derrogação do artigo 65.º, uma pessoa em situação de desemprego completo que, enquanto trabalhador fronteiriço, tenha cumprido em último lugar períodos de seguro como trabalhador por conta própria ou períodos de atividade por conta própria, reconhecidos para efeitos da concessão das prestações de desemprego num Estado-Membro diferente do seu Estado-Membro de residência, e cujo Estado-Membro de residência tenha notificado a impossibilidade, para qualquer categoria de trabalhadores por conta própria, de cobertura por um regime de prestações de desemprego desse Estado-Membro, deve inscrever-se nos serviços de emprego no Estado-Membro em que exerceu a sua última atividade como trabalhador por conta própria, pôr-se à disposição desses serviços e, quando requerer as prestações, continuar a cumprir as condições estabelecidas ao abrigo da legislação deste último Estado-Membro. Essa pessoa pode, como medida complementar, colocar-se à disposição dos serviços de emprego do Estado-Membro de residência.
+A pessoa em situação de desemprego completo a que se refere o presente número, que teria direito a prestações por desemprego unicamente ao abrigo da legislação nacional do Estado-Membro competente sem a aplicação do artigo 6.º do presente regulamento, pode, em alternativa, colocar-se à disposição dos serviços de emprego desse Estado-Membro e beneficiar de prestações em conformidade com a legislação desse Estado-Membro, como se aí residisse.
 
-2. As prestações são pagas à pessoa em situação de desemprego completo a que se refere o n.º 1 pelo Estado-Membro a cuja legislação esteve sujeita em último lugar, em conformidade com a legislação aplicada por esse Estado-Membro.
+3. O n.º 2 do presente artigo não se aplica a uma pessoa em situação de desemprego completo que, durante a sua atividade mais recente antes de ficar desempregada, tenha cumprido períodos de seguro como trabalhador por conta própria ou períodos de atividade por conta própria reconhecidos para efeitos do direito a prestações por desemprego num Estado-Membro que não seja o seu Estado-Membro de residência, e cujo Estado-Membro de residência tenha notificado, nos termos do artigo 9.º, declarando que nenhuma categoria de trabalhadores por conta própria está abrangida por um regime de prestações por desemprego desse Estado-Membro.
 
-3. Se a pessoa em situação de desemprego completo a que refere o n.º 1 não desejar colocar-se ou ficar à disposição dos serviços de emprego do Estado-Membro onde exerceu a última atividade, após nele ter feito a sua inscrição, e se pretender procurar trabalho no Estado-Membro de residência, aplica-se, com as necessárias adaptações, o artigo 64.º, com exceção do artigo 64.º, n.º 1, alínea a). A instituição competente pode prorrogar o período referido no artigo 64.º, n.º 1, alínea c), primeira frase, até ao final do período de direito às prestações.
+4. Se a pessoa em situação de desemprego completo a que se refere o n.º 1, o n.º 2, terceiro parágrafo, ou o n.º 3, do presente artigo, não pretender colocar-se ou ficar à disposição dos serviços de emprego do Estado-Membro competente após aí ter feito a sua inscrição, e decidir procurar trabalho no Estado-Membro de residência, aplica-se, com as devidas adaptações, o artigo 64.º, com exceção do n.º 1, alínea a).
+
+5. Se a pessoa em situação de desemprego completo a que se refere o n.º 4 decidir procurar trabalho no Estado-Membro de residência e tiver cumprido anteriormente períodos de seguro, de emprego ou de atividade por conta própria ao abrigo da legislação desse Estado-Membro, totalizados com períodos cumpridos no Estado-Membro da última atividade e noutros Estados-Membros de outras atividades anteriores, pode, após o termo do período durante o qual beneficia de prestações por desemprego da instituição do Estado-Membro competente nos termos do n.º 4, requerer prestações por desemprego ao abrigo da legislação do Estado-Membro de residência, como se tivesse cumprido todos os períodos nesse Estado-Membro. A instituição competente do Estado-Membro de residência concede as prestações de desemprego em conformidade com a legislação desse Estado-Membro. O período durante o qual o desempregado beneficiou de prestações ao abrigo da legislação do Estado-Membro competente é deduzido do período correspondente de direito às prestações ao abrigo da legislação do Estado-Membro de residência.
+
+6. A pessoa em situação de desemprego completo a que se refere o presente artigo pode colocar-se à disposição dos serviços de emprego do Estado-Membro competente ou do Estado-Membro de residência, além de se colocar à disposição dos serviços de emprego do Estado-Membro que concede as prestações nos termos dos n.ºs 1 ou 2.
+
+—————
 
 ### Capítulo 7 — Prestações por pré-reforma
 
@@ -290,7 +298,13 @@ ii) no caso de direitos adquiridos a título do benefício de pensões: o lugar 
 
 iii) no caso de direitos adquiridos a título da residência: o lugar de residência dos descendentes.
 
-2. Em caso de cumulação de direitos, as prestações familiares são concedidas em conformidade com a legislação designada como prioritária nos termos do n.º 1. Os direitos a prestações familiares devidas nos termos da ou das outras legislações em causa são suspensos até ao montante previsto na primeira legislação e é concedido um complemento diferencial, se for caso disso, relativamente à parte que excede esse montante. Todavia, esse complemento diferencial pode não ser concedido a descendentes residentes noutro Estado-Membro caso o direito à prestação em causa seja adquirido com base exclusivamente na residência.
+2. Em caso de cumulação de direitos, as prestações familiares são concedidas em conformidade com a legislação designada como prioritária nos termos do n.º 1. Os direitos a prestações familiares devidas por força de legislação contraditória são suspensos até ao montante previsto na primeira legislação para prestações da mesma natureza e é concedido um complemento diferencial, se for caso disso, relativamente à parte que exceda esse montante. Todavia, não existe qualquer obrigação de conceder esse complemento diferencial quando se trata de descendentes residentes noutro Estado-Membro caso o direito às prestações em causa seja adquirido com base exclusivamente na residência.
+
+2-A. Para efeitos do cálculo do complemento diferencial de prestações familiares a que se refere o n.º 2 são estabelecidas duas categorias de prestações da mesma natureza:
+
+a) Prestações familiares pecuniárias que se destinam principalmente a substituir rendimentos não auferidos, parcial ou integralmente, ou rendimentos que a pessoa não pode auferir por se consagrar à educação de filhos; e
+
+b) Prestações familiares que não as referidas na alínea a).
 
 3. Se, ao abrigo do artigo 67.º, for apresentado um requerimento de prestações familiares à instituição competente de um Estado-Membro cuja legislação é aplicável mas não prioritária nos termos dos n.ºs 1 e 2 do presente artigo:
 
@@ -301,6 +315,14 @@ b) A instituição competente do Estado-Membro cuja legislação seja prioritari
 #### Artigo 68.ºA — Concessão das prestações
 
 Caso as prestações familiares não sejam utilizadas para o sustento dos familiares pela pessoa a quem devam ser concedidas, a instituição competente concederá essas prestações, com efeito liberatório, à pessoa singular ou colectiva que tenha efectivamente a cargo os membros da família, a pedido e por intermédio da instituição do Estado-Membro da residência destes ou da instituição ou do organismo designado para o efeito pela autoridade competente do Estado-Membro da sua residência.
+
+#### Artigo 68.º-B
+
+Disposição especial relativa às prestações familiares pecuniárias destinadas a substituir rendimentos durante o período de educação de filhos
+
+1. As prestações familiares referidas no artigo 68.º, n.º 2-A, alínea a), do presente regulamento, que são enumeradas no anexo XIII, parte I, do presente regulamento são concedidas ao abrigo da legislação do Estado-Membro competente, exclusivamente à pessoa sujeita a essa legislação. Não há lugar a direitos derivados a estas prestações. O artigo 68.º-A do presente regulamento não é aplicável a essas prestações, e a instituição competente não é obrigada a considerar um pedido apresentado pelo outro progenitor ou por uma pessoa ou instituição a quem tenha sido confiada a guarda dos filhos, nos termos do artigo 60.º, n.º 1, do regulamento de aplicação.
+
+2. Em derrogação do disposto no artigo 68.º, n.º 2, em caso de cumulação de direitos adquiridos ao abrigo de legislação contraditória, um Estado-Membro pode conceder a um beneficiário a totalidade de uma prestação familiar a que se refere o n.º 1 do presente artigo, independentemente do montante previsto na primeira legislação. Os Estados-Membros que aplicarem esta derrogação devem constar da lista do anexo XIII, parte II, indicando a prestação familiar a que se aplica a derrogação.
 
 #### Artigo 69.º — Disposições complementares
 
@@ -370,6 +392,8 @@ d) Favorecer tanto quanto possível o recurso a novas tecnologias para facilitar
 
 e) Exercer qualquer outra função que decorra da sua competência nos termos do presente regulamento e do regulamento de aplicação ou de qualquer acordo ou instrumento celebrado no âmbito dos mesmos;
 
+e-A) Emitir pareceres, se solicitados pela Comissão, na fase inicial da elaboração dos atos de execução a que se referem o artigo 88.º-B do presente regulamento e o artigo 86.º-A do regulamento de aplicação, e apresentar à Comissão quaisquer propostas pertinentes para a revisão desses atos de execução;
+
 f) Apresentar à
 
 Comissão Europeia propostas relevantes em matéria de coordenação dos regimes de segurança social, tendo em vista melhorar e modernizar o acervo comunitário através da elaboração de regulamentos posteriores ou mediante outros instrumentos previstos pelo Tratado;
@@ -437,6 +461,14 @@ Comissão Europeia , da Comissão Administrativa ou por sua própria iniciativa,
 a) Examinar as questões gerais ou de princípio e os problemas decorrentes da aplicação das disposições comunitárias em matéria de coordenação dos sistemas de segurança social, nomeadamente no que se refere a certas categorias de pessoas;
 
 b) Emitir para a Comissão Administrativa pareceres sobre aquela matéria, bem como propostas tendo em vista a eventual revisão das referidas disposições.
+
+### Artigo 75.º-A
+
+Obrigações das autoridades competentes
+
+1. As autoridades competentes asseguram, em conformidade com o direito e as práticas nacionais, que as respetivas instituições pertinentes sejam informadas e apliquem todas as disposições de carácter legislativo ou não legislativo, incluindo as decisões da Comissão Administrativa, nos domínios abrangidos pelo presente regulamento e pelo regulamento de aplicação e nos termos previstos nos mesmos.
+
+2. A fim de assegurar a correta determinação da legislação aplicável, as autoridades competentes promovem, sempre que oportuno, a cooperação entre as suas instituições e outros organismos relevantes, tais como as inspeções do trabalho, nos respetivos Estados-Membros.
 
 ## Título V — DISPOSIÇÕES DIVERSAS
 
@@ -546,6 +578,4 @@ ii) a referida instituição considera-se como instituição responsável pela c
 
 c) Os n.ºs 1 e 2 continuam a ser aplicáveis em relação às prestações que não estejam incluídas no acordo de renúncia ou a um reembolso que não dependa do montante das prestações efectivamente concedidas.
 
-### Artigo 86.º — Acordos bilaterais
-
-No que respeita às relações entre o Luxemburgo, por um lado, e a França, a Alemanha e a Bélgica, por outro, a aplicação e a duração do período referido no n.º 7 do artigo 65.º ficam sujeitas à celebração de acordos bilaterais.
+—————

@@ -8,11 +8,11 @@ year: 2001
 date: 2001-05-22
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2025-03-12
-consolidated_celex: "02001R0999-20250312"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02001R0999-20250312"
+last_amended: 2024-04-15
+consolidated_celex: "02001R0999-20240415"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02001R0999-20240415"
 eli: "http://data.europa.eu/eli/reg/2001/999/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-06
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2001-999"
 part: "Anexo VIII a Anexo IX"
@@ -190,9 +190,7 @@ O Estado-Membro deve notificar a Comissão de qualquer alteração das informaç
 
 — Áustria
 
-— Chéquia
-
-— Eslovénia
+— República Checa
 
 — Finlândia
 
