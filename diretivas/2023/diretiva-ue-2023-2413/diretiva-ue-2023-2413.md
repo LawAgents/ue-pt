@@ -55,3 +55,4 @@ Este ato está dividido em partes. Cada parte é um ficheiro; os números de art
 - Decreto-Lei n.º 93/2025, de 9 de setembro de 2026 (id: decreto-lei-93-2025; fonte: https://data.dre.pt/eli/dec-lei/93/2025/p/cons/20260731/pt/html)
 - Decreto-Lei n.º 188/2026, de 21 de setembro de 2026 (fonte: https://data.dre.pt/eli/dec-lei/188/2026/09/21/p/dre/pt/html)
 - Medidas administrativas n.º 37/2026, de 14 de outubro de 2026 (fonte: https://data.dre.pt/eli/declretif/37/2026/10/14/p/dre/pt/html)
+- Decreto-Lei n.º 219-A/2026, de 4 de dezembro de 2026 (fonte: https://data.dre.pt/eli/dec-lei/219-a/2026/12/03/p/dre/pt/html)

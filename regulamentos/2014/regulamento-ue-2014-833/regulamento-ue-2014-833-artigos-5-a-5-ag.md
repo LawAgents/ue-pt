@@ -8,11 +8,11 @@ year: 2014
 date: 2014-07-31
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-07-24
-consolidated_celex: "02014R0833-20260724"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02014R0833-20260724"
+last_amended: 2026-11-27
+consolidated_celex: "02014R0833-20261127"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02014R0833-20261127"
 eli: "http://data.europa.eu/eli/reg/2014/833/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-13
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2014-833"
 part: "Artigos 5.º a 5.º-AG"

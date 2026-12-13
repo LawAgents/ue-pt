@@ -8,11 +8,11 @@ year: 2026
 date: 2026-02-24
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-02-26
-consolidated_celex: "02026R0467-20260226"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02026R0467-20260226"
+last_amended: 2026-11-04
+consolidated_celex: "02026R0467-20261104"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02026R0467-20261104"
 eli: "http://data.europa.eu/eli/reg/2026/467/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-13
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2026-467"
 part: "Capítulo I a Capítulo V"
@@ -22,17 +22,13 @@ part: "Capítulo I a Capítulo V"
 
 ## Capítulo I — DISPOSIÇÕES GERAIS
 
-### Artigo 1.º
-
-Objeto
+### Artigo 1.º — Objeto
 
 1. O presente regulamento dá execução a uma cooperação reforçada relativa ao estabelecimento de um instrumento para a prestação de assistência da União à Ucrânia em 2026 e em 2027 sob a forma de um empréstimo a reembolsar por reparações devidas pela Rússia («Empréstimo de Apoio à Ucrânia»).
 
 2. O presente regulamento estabelece o objetivo do Empréstimo de Apoio à Ucrânia, o seu financiamento, as formas de financiamento pela União ao abrigo do mesmo e as regras de concessão do financiamento.
 
-### Artigo 2.º
-
-Objetivo do Empréstimo de Apoio à Ucrânia
+### Artigo 2.º — Objetivo do Empréstimo de Apoio à Ucrânia
 
 1. O objetivo geral do Empréstimo de Apoio à Ucrânia é prestar assistência financeira e económica à Ucrânia de forma previsível, contínua, ordenada, flexível e atempada, tendo em vista ajudar a Ucrânia a satisfazer as suas necessidades de financiamento, particularmente as que resultam da guerra de agressão da Rússia contra a Ucrânia e do não pagamento das reparações devidas pela Rússia.
 
@@ -42,9 +38,7 @@ a) Apoiar a estabilidade macrofinanceira da Ucrânia por via da atenuação das 
 
 b) Apoiar as capacidades industriais de defesa da Ucrânia por meio de cooperação económica, financeira e técnica.
 
-### Artigo 3.º
-
-Definições
+### Artigo 3.º — Definições
 
 Para efeitos do presente regulamento, entende-se por:
 
@@ -60,9 +54,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 6) «Outros produtos para fins de defesa», produtos, serviços e obras não abrangidos pelo âmbito de aplicação da Diretiva 2009/81/CE, tal como estabelecido no seu artigo 2.º, que sejam necessários para fins de defesa ou a ela destinados.
 
-### Artigo 4.º
-
-Assistência disponível ao abrigo do Empréstimo de Apoio à Ucrânia
+### Artigo 4.º — Assistência disponível ao abrigo do Empréstimo de Apoio à Ucrânia
 
 1. O Empréstimo de Apoio à Ucrânia tem o montante máximo de 90 000 000 000 EUR. Esse montante é disponibilizado à Ucrânia em conformidade com as suas necessidades de financiamento, tal como previsto na Estratégia de Financiamento Ucraniana aprovada nos termos do artigo 8.º.
 
@@ -72,9 +64,7 @@ Assistência disponível ao abrigo do Empréstimo de Apoio à Ucrânia
 
 4. Nos termos do artigo 332.º do TFUE, os Estados-Membros não participantes têm direito a um ajustamento nos termos do artigo 11.º do Regulamento (UE, Euratom) n.º 609/2014 em relação às despesas financiadas pelo orçamento aprovado resultante da execução da cooperação reforçada, com exceção dos custos administrativos em que as instituições incorram, os quais ficam a cargo do orçamento da União. Esse ajustamento inclui, nomeadamente, os eventuais custos do serviço da dívida ou do acionamento da garantia.
 
-### Artigo 5.º
-
-Condições prévias para a assistência ao abrigo do Empréstimo de Apoio à Ucrânia
+### Artigo 5.º — Condições prévias para a assistência ao abrigo do Empréstimo de Apoio à Ucrânia
 
 1. Como condição prévia para a concessão de assistência ao abrigo do Empréstimo de Apoio à Ucrânia, a Ucrânia deve continuar a defender e a respeitar mecanismos democráticos efetivos, incluindo um sistema parlamentar pluripartidário e o Estado de direito, e a garantir o respeito dos direitos humanos, incluindo os direitos das pessoas pertencentes a minorias. A defesa e o respeito do Estado de direito incluem a luta contra a corrupção.
 
@@ -82,9 +72,7 @@ Condições prévias para a assistência ao abrigo do Empréstimo de Apoio à Uc
 
 ## Capítulo II — EXECUÇÃO DO EMPRÉSTIMO DE APOIO À UCRÂNIA
 
-### Artigo 6.º
-
-Estratégia de Financiamento Ucraniana
+### Artigo 6.º — Estratégia de Financiamento Ucraniana
 
 1. A fim de receber assistência financeira e económica ao abrigo do Empréstimo de Apoio à Ucrânia, a Ucrânia apresenta à Comissão, em princípio anualmente, a Estratégia de Financiamento Ucraniana. A Estratégia de Financiamento Ucraniana fornece pormenores sobre as necessidades de financiamento e as fontes de financiamento da Ucrânia, em princípio para os 12 meses seguintes.
 
@@ -130,9 +118,7 @@ i) A fim de apoiar as despesas plurianuais previstas no capítulo IV do presente
 
 3. A Ucrânia pode apresentar atualizações da Estratégia de Financiamento Ucraniana até que o montante máximo do Empréstimo de Apoio à Ucrânia a que se refere o artigo 4.º, n.º 1, tenha sido disponibilizado ao abrigo do Empréstimo de Apoio à Ucrânia nos termos do artigo 8.º.
 
-### Artigo 7.º
-
-Avaliação pela Comissão da Estratégia de Financiamento Ucraniana
+### Artigo 7.º — Avaliação pela Comissão da Estratégia de Financiamento Ucraniana
 
 1. A Comissão avalia, sem demora injustificada, a Estratégia de Financiamento Ucraniana apresentada nos termos do artigo 6.º.
 
@@ -158,9 +144,7 @@ d) Ao cumprimento da condição prévia estabelecida no artigo 5.º, n.º 1.
 
 6. Sempre que a Comissão avaliar uma atualização da Estratégia de Financiamento Ucraniana, aplica-se o presente artigo.
 
-### Artigo 8.º
-
-Decisão de execução do Conselho
+### Artigo 8.º — Decisão de execução do Conselho
 
 1. Se avaliar positivamente a Estratégia de Financiamento Ucraniana ou uma atualização da mesma, a Comissão apresenta ao Conselho uma proposta de decisão de execução do Conselho que disponibilize a assistência financeira e económica.
 
@@ -186,9 +170,7 @@ c) No que respeita à assistência orçamental, determinar em que medida pode se
 
 4. O Conselho adota a decisão de execução referida no n.º 1 sem demora injustificada.
 
-### Artigo 9.º
-
-Complementaridade e coordenação
+### Artigo 9.º — Complementaridade e coordenação
 
 1. Na execução do Empréstimo de Apoio à Ucrânia, a Comissão atua em estreita cooperação com a Ucrânia, os Estados-Membros, os organismos internacionais pertinentes e os doadores à Ucrânia, particularmente no seio da Plataforma de Doadores para a Ucrânia e do Grupo de Contacto para a Defesa da Ucrânia, a fim de assegurar que os apoiantes da Ucrânia seguem uma abordagem coerente e consistente que permita suprir as necessidades de assistência financeira e económica do país. Para o efeito, a Comissão apoia-se nos conhecimentos especializados do SEAE.
 
@@ -196,17 +178,13 @@ Complementaridade e coordenação
 
 ## Capítulo III — ASSISTÊNCIA ORÇAMENTAL SOB A FORMA DE ASSISTÊNCIA MACROFINANCEIRA
 
-### Artigo 10.º
-
-Objetivo
+### Artigo 10.º — Objetivo
 
 1. A assistência macrofinanceira contribui para colmatar o défice de financiamento da Ucrânia, conforme identificado numa Estratégia de Financiamento Ucraniana avaliada positivamente.
 
 2. A Comissão gere a disponibilização da assistência macrofinanceira com base na sua avaliação do cumprimento da condição prévia estabelecida no artigo 5.º, n.º 1, e do cumprimento satisfatório das condições políticas previstas no memorando de entendimento a que se refere o artigo 11.º.
 
-### Artigo 11.º
-
-Memorando de entendimento
+### Artigo 11.º — Memorando de entendimento
 
 1. No que respeita aos montantes de assistência macrofinanceira aprovados a que se refere o artigo 8.º, n.º 2, alínea a), subalínea ii), a Comissão acorda com a Ucrânia as condições políticas a que fica subordinada a assistência macrofinanceira. As referidas condições políticas são estabelecidas num memorando de entendimento.
 
@@ -216,9 +194,7 @@ Memorando de entendimento
 
 ## Capítulo IV — ASSISTÊNCIA PARA APOIAR AS CAPACIDADES INDUSTRIAIS DE DEFESA DA UCRÂNIA
 
-### Artigo 12.º
-
-Objetivo
+### Artigo 12.º — Objetivo
 
 1. A assistência prestada para apoiar as capacidades industriais de defesa da Ucrânia visa permitir ao país realizar investimentos públicos urgentes e avultados para apoiar a sua indústria de defesa e a integração desta na indústria de defesa europeia, em resposta à atual situação de crise e na sequência da mesma. Essa assistência contribui, em especial, para a reconstrução, a recuperação e a modernização da base tecnológica e industrial de defesa ucraniana, com o propósito de aumentar a sua prontidão industrial no domínio da defesa, tendo em conta a sua futura integração gradual na base tecnológica e industrial de defesa europeia, e por meio do apoio à disponibilidade atempada de produtos de defesa e de outros produtos para fins de defesa, através da cooperação entre a União e a Ucrânia.
 
@@ -230,9 +206,7 @@ b) Melhorar a disponibilidade atempada de produtos de defesa ou outros produtos 
 
 c) Reforçar a cooperação transfronteiriça entre a base tecnológica e industrial de defesa europeia e a base tecnológica e industrial de defesa ucraniana, tendo em conta as necessidades de reforço da indústria de defesa e de contratação no setor da defesa da Ucrânia, permitindo a permutabilidade dos produtos de defesa ou outros produtos para fins de defesa fabricados pela indústria de defesa ucraniana e pela indústria de defesa europeia.
 
-### Artigo 13.º
-
-Elegibilidade
+### Artigo 13.º — Elegibilidade
 
 1. As atividades, despesas e medidas de apoio às capacidades industriais de defesa da Ucrânia relacionadas com produtos de defesa ou outros produtos para fins de defesa são elegíveis para assistência se cumprirem as condições de elegibilidade estabelecidas no presente artigo.
 
@@ -280,11 +254,15 @@ f) Pode considerar-se que os fabricantes e os subcontratantes envolvidos na prod
 
 4
 
-) ou (UE) 2023/2418 (
+), (UE) 2023/2418 (
 
 5
 
-) do Parlamento Europeu e do Conselho ou do Regulamento (UE) 2025/1106 e desde que nenhuma alteração posterior ponha em causa o preenchimento dessas condições;
+), ou (UE) 2026/2387 (
+
+6
+
+) do Parlamento Europeu e do Conselho, ou nos termos do Regulamento (UE) 2025/1106 do Conselho, e desde que nenhuma alteração posterior ponha em causa o preenchimento dessas condições;
 
 g) O custo dos componentes originários do exterior da União, de Estados da EFTA membros do EEE ou da Ucrânia não pode ser superior a 35 % do custo estimado dos componentes do produto de defesa. Nenhum componente pode provir de um país terceiro que prejudique os interesses da União e dos Estados-Membros em matéria de segurança e defesa;
 
@@ -340,9 +318,7 @@ Após a entrada em vigor do ato de execução do Conselho, considera-se que o pa
 
 O Conselho, deliberando por maioria qualificada, pode alterar a proposta da Comissão e adotar o texto assim alterado por meio de uma decisão de execução.
 
-### Artigo 14.º
-
-Programas para produtos
+### Artigo 14.º — Programas para produtos
 
 1. No que respeita aos montantes aprovados de assistência para apoiar as capacidades industriais de defesa da Ucrânia a que refere o artigo 8.º, n.º 2, alínea a), subalínea iii), a Ucrânia prepara um programa para cada atividade, despesa ou medida relacionada com um produto de defesa ou outro produto para fins de defesa relativamente à qual tencione solicitar assistência. Esse programa deve conter:
 
@@ -354,9 +330,7 @@ b) Informações relativas ao cumprimento do disposto no artigo 13.º.
 
 3. Em derrogação do n.º 1 do presente artigo, a Ucrânia não tem de preparar um programa de execução para os casos previstos no artigo 13.º, n.º 8, primeiro parágrafo, alínea e).
 
-### Artigo 15.º
-
-Grupo de Peritos sobre as Capacidades Industriais de Defesa da Ucrânia
+### Artigo 15.º — Grupo de Peritos sobre as Capacidades Industriais de Defesa da Ucrânia
 
 1. A fim de apoiar a execução da assistência destinada a apoiar as capacidades industriais de defesa da Ucrânia, a Comissão cria o Grupo de Peritos sobre as Capacidades Industriais de Defesa da Ucrânia.
 
@@ -364,9 +338,7 @@ Grupo de Peritos sobre as Capacidades Industriais de Defesa da Ucrânia
 
 3. O Grupo de Peritos sobre as Capacidades Industriais de Defesa da Ucrânia presta aconselhamento, conhecimentos especializados e apoio sobre os produtos de defesa e outros produtos para fins de defesa, sobre o método de execução e sobre as derrogações nos termos do artigo 13.º, n.º 5, e sobre os programas do produto.
 
-### Artigo 16.º
-
-Gestão da assistência destinada a apoiar as capacidades industriais de defesa da Ucrânia
+### Artigo 16.º — Gestão da assistência destinada a apoiar as capacidades industriais de defesa da Ucrânia
 
 A Ucrânia abre uma conta especial exclusivamente para efeitos de gestão da assistência financeira e económica concedida para apoiar as suas capacidades industriais de defesa. São aplicáveis as seguintes regras a essa conta:
 
@@ -384,9 +356,7 @@ iii) uma descrição da finalidade de cada pagamento e da sua relação com os c
 
 iv) quaisquer outras informações que possam ser razoavelmente solicitadas pela Comissão.
 
-### Artigo 17.º
-
-Monitorização da execução
+### Artigo 17.º — Monitorização da execução
 
 1. A Comissão monitoriza a execução da assistência destinada a apoiar as capacidades industriais de defesa da Ucrânia, incluindo, em particular, a entrega de produtos, nos termos do presente artigo.
 
@@ -406,9 +376,7 @@ Monitorização da execução
 
 9. Se a Ucrânia notificar a Comissão da não execução de um contrato ou acordo nos termos do artigo 20.º, n.º 2, alínea g), ou se a Comissão tomar conhecimento da não entrega de produtos nos termos do presente artigo ou da não utilização de fundos na conta a que se refere o artigo 16.º, a Comissão entra em contacto com a Ucrânia a fim de reorientar esses fundos nos termos do presente regulamento.
 
-### Artigo 18.º
-
-Alteração de acordos-quadro ou de contratos
+### Artigo 18.º — Alteração de acordos-quadro ou de contratos
 
 1. No caso das atividades, despesas e medidas relacionadas com produtos de defesa executadas na União pelos métodos referidos no artigo 13.º, n.º 8, primeiro parágrafo, alínea b) ou c), as regras previstas nos n.ºs 2 a 4 do presente artigo são aplicáveis a um acordo-quadro ou contrato em vigor que tenha por objeto a contratação de produtos de defesa, que aplique um desses métodos de execução e que não preveja a possibilidade de alterações substanciais do seu teor. Sempre que se apliquem os n.ºs 2 e 3 do presente artigo, a entidade adjudicante que celebrou o acordo-quadro ou o contrato deve obter o acordo prévio da empresa com a qual o celebrou.
 
@@ -422,9 +390,7 @@ Alteração de acordos-quadro ou de contratos
 
 6. Nos casos a que se referem os n.ºs 2 e 3, o princípio da igualdade de direitos e obrigações é aplicável entre as entidades adjudicantes que sejam partes no acordo-quadro ou no contrato, em especial no que diz respeito ao custo das quantidades adicionais adquiridas.
 
-### Artigo 19.º
-
-Definição de prioridades de produtos de defesa a título voluntário
+### Artigo 19.º — Definição de prioridades de produtos de defesa a título voluntário
 
 1. Exclusivamente para efeitos do presente regulamento e caso a Ucrânia seja confrontada com graves dificuldades na celebração ou execução de um contrato de fornecimento de produtos de defesa que sejam urgentemente necessários e que cumpram os requisitos de elegibilidade estabelecidos no artigo 13.º, n.º 4 ou 5, um operador económico, juntamente com o Estado-Membro participante em cujo território se situa o seu local de produção, pode apresentar à Comissão um pedido conjunto para que esta adote uma medida de definição de prioridades que dê prioridade a uma determinada encomenda dos produtos em causa fabricados por esse operador económico.
 
@@ -518,9 +484,7 @@ b) As eventuais medidas que a Comissão tencione tomar tendo em conta as conclus
 
 ## Capítulo V — FINANCIAMENTO E EXECUÇÃO
 
-### Artigo 20.º
-
-Acordo do Empréstimo de Apoio à Ucrânia
+### Artigo 20.º — Acordo do Empréstimo de Apoio à Ucrânia
 
 1. As condições financeiras detalhadas do Empréstimo de Apoio à Ucrânia são estabelecidas no Acordo do Empréstimo de Apoio à Ucrânia.
 
@@ -576,9 +540,7 @@ O Acordo do Empréstimo de Apoio à Ucrânia deve prever igualmente todos os out
 
 4. Mediante pedido, o Acordo do Empréstimo de Apoio à Ucrânia é disponibilizado simultaneamente ao Parlamento Europeu e ao Conselho.
 
-### Artigo 21.º
-
-Pedidos de fundos
+### Artigo 21.º — Pedidos de fundos
 
 1. Para receber assistência financeira e económica, a Ucrânia deve apresentar à Comissão um pedido de fundos devidamente justificado. A Ucrânia pode apresentar pedidos de fundos à Comissão, em princípio, seis vezes por ano.
 
@@ -592,17 +554,13 @@ a) O pedido de fundos pode abranger vários produtos. O pedido de fundos deve in
 
 b) Se no pedido de fundos for solicitado financiamento num montante superior a 20 % do montante disponibilizado nos termos da decisão de execução do Conselho a que se refere o artigo 8.º, a Ucrânia apresenta uma justificação pormenorizada, nomeadamente sobre o impacto em futuros pedidos de fundos ao abrigo dessa decisão de execução.
 
-### Artigo 22.º
-
-Subvenção para os custos dos empréstimos contraídos
+### Artigo 22.º — Subvenção para os custos dos empréstimos contraídos
 
 1. Em derrogação do artigo 223.º, n.º 4, alínea e), do Regulamento (UE, Euratom) 2024/2509 e sob reserva dos recursos disponíveis, a União pode suportar os custos decorrentes da contração de empréstimos para o empréstimo à Ucrânia que, de outro modo, seriam suportados por este país («subvenção para os custos dos empréstimos contraídos»). Esses custos incluem os custos de serviço (custos de financiamento, de gestão da liquidez e de serviço relativos às despesas administrativas relacionadas com a contração e a concessão de empréstimos).
 
 2. A Ucrânia pode solicitar anualmente a subvenção para os custos dos empréstimos contraídos. A Comissão pode conceder uma subvenção para os custos dos empréstimos contraídos até um montante que não exceda os limites das dotações disponibilizadas no quadro do processo orçamental.
 
-### Artigo 23.º
-
-Decisão sobre a disponibilização de assistência
+### Artigo 23.º — Decisão sobre a disponibilização de assistência
 
 1. A Comissão decide da disponibilização de assistência em função da sua avaliação do cumprimento dos seguintes requisitos:
 
@@ -622,7 +580,7 @@ ii) a confirmação de que os contratos ou acordos dizem respeito a produtos con
 
 iii) a confirmação de que a Ucrânia respeita amplamente as etapas qualitativas e quantitativas constantes do anexo da Decisão de Execução (UE) 2024/1447 do Conselho (
 
-6
+7
 
 ) e de eventuais alterações do mesmo,
 
@@ -638,9 +596,7 @@ No que respeita à assistência orçamental sob a forma de empréstimo a executa
 
 4. Se avaliar negativamente o pedido de fundos, a Comissão informa sem demora injustificada a Ucrânia, fundamentando a sua avaliação. Uma avaliação negativa não impede a Ucrânia de apresentar um novo pedido de fundos.
 
-### Artigo 24.º
-
-Financiamento do Empréstimo de Apoio à Ucrânia
+### Artigo 24.º — Financiamento do Empréstimo de Apoio à Ucrânia
 
 1. Com vista a financiar a assistência a conceder ao abrigo do Empréstimo de Apoio à Ucrânia, a Comissão fica habilitada a contrair, em nome da União, os empréstimos necessários, nos mercados de capitais ou junto de instituições financeiras, no âmbito da estratégia de financiamento diversificada a que se refere o artigo 224.º do Regulamento (UE, Euratom) 2024/2509.
 
@@ -648,13 +604,11 @@ Financiamento do Empréstimo de Apoio à Ucrânia
 
 3. Em derrogação do disposto no artigo 31.º, n.º 3, segundo período, do Regulamento (UE) 2021/947, a assistência financeira prestada à Ucrânia ao abrigo do Empréstimo de Apoio à Ucrânia não é apoiada pela Garantia para a Ação Externa. Não é constituído qualquer provisionamento para o Empréstimo de Apoio à Ucrânia e, em derrogação do artigo 214.º, n.º 1, do Regulamento (UE, Euratom) 2024/2509, não é fixada qualquer taxa de provisionamento.
 
-### Artigo 25.º
-
-Aplicação das regras sobre informações classificadas e informações sensíveis
+### Artigo 25.º — Aplicação das regras sobre informações classificadas e informações sensíveis
 
 1. As informações classificadas criadas, tratadas, armazenadas, trocadas ou partilhadas ao abrigo do presente regulamento são protegidas em conformidade com as regras de segurança estabelecidas na Decisão (UE, Euratom) 2015/444 da Comissão (
 
-7
+8
 
 ) ou no Acordo entre os Estados-Membros da União Europeia, reunidos no Conselho, sobre a proteção das informações classificadas trocadas no interesse da União, consoante o caso.
 

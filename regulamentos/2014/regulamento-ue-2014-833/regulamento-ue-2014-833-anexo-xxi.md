@@ -8,11 +8,11 @@ year: 2014
 date: 2014-07-31
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-07-24
-consolidated_celex: "02014R0833-20260724"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02014R0833-20260724"
+last_amended: 2026-11-27
+consolidated_celex: "02014R0833-20261127"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02014R0833-20261127"
 eli: "http://data.europa.eu/eli/reg/2014/833/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-13
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2014-833"
 part: "Anexo XXI"
@@ -162,17 +162,16 @@ part: "Anexo XXI"
 | 6815 | Obras de pedra ou de outras matérias minerais (incluindo as fibras de carbono, as obras destas matérias e as de turfa), não especificadas nem compreendidas noutras posições |
 | 6902 | Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes |
 | 6907 | Ladrilhos e placas (lajes), para pavimentação ou revestimento, de cerâmica; Cubos, pastilhas e artigos semelhantes, para mosaicos, de cerâmica, mesmo com suporte (exceto de farinhas siliciosas fósseis ou de terras siliciosas semelhantes, produtos refratários, ladrilhos especialmente adaptados para descanso de pratos, objetos de ornamentação e ladrilhos especificamente fabricados para fogões) |
-| 7005 | Vidro flotado e vidro desbastado ou polido numa ou em ambas as faces, em chapas ou em folhas, mesmo com camada absorvente, refletora ou não, mas não trabalhado de outro modo |
 | 7001 | Cacos, fragmentos e outros desperdícios e resíduos de vidro, exceto o vidro de tubos catódicos e outros vidros ativados da posição 8549; vidro em blocos ou massas |
 | 7002 | Vidro em esferas (exceto as microsferas da posição 7018), barras, varetas e tubos, não trabalhado |
 | 7003 | Vidro vazado ou laminado, em chapas, folhas ou perfis, mesmo com camada absorvente, refletora ou não, mas não trabalhado de outro modo |
 | 7004 | Vidro estirado ou soprado, em folhas, mesmo com camada absorvente, refletora ou não, mas não trabalhado de outro modo |
-| 7007 | Vidros de segurança consistindo em vidros temperados ou formados por folhas contracoladas |
+| 7005 | Vidro flotado e vidro desbastado ou polido numa ou em ambas as faces, em chapas ou em folhas, mesmo com camada absorvente, refletora ou não, mas não trabalhado de outro modo |
 | 7006 | Vidro das posições 7003, 7004 ou 7005, recurvado, biselado, gravado, brocado, esmaltado ou trabalhado de outro modo, mas não emoldurado nem associado a outras matérias |
-| 7010 | Garrafões, garrafas, frascos, boiões, vasos, embalagens tubulares, ampolas e outros recipientes de vidro próprios para transporte ou embalagem; boiões de vidro para conservas; rolhas, tampas e outros dispositivos para fechar recipientes, de vidro |
+| 7007 | Vidros de segurança consistindo em vidros temperados ou formados por folhas contracoladas |
 | 7008 | Vidro isolante de paredes múltiplas |
 | 7009 | Espelhos de vidro, mesmo emoldurados, incluindo os espelhos retrovisores |
-| 7019 | Fibras de vidro (incluindo a lã de vidro) e suas obras (por exemplo, fios, mechas ligeiramente torcidas (rovings), tecidos) |
+| 7010 | Garrafões, garrafas, frascos, boiões, vasos, embalagens tubulares, ampolas e outros recipientes de vidro próprios para transporte ou embalagem; boiões de vidro para conservas; rolhas, tampas e outros dispositivos para fechar recipientes, de vidro |
 | 7011 | Ampolas e invólucros, mesmo tubulares, abertos, e suas partes, de vidro, sem guarnições, para lâmpadas e fontes de luz, elétricas, tubos catódicos ou semelhantes |
 | 7013 | Artigos de vidro para serviço de mesa, cozinha, toucador, escritório, ornamentação de interiores ou usos semelhantes (exceto os das posições 7010 ou 7018) |
 | 7014 | Artigos de vidro para sinalização e elementos de ótica de vidro (exceto os da posição 7015), não trabalhados oticamente |
@@ -180,8 +179,9 @@ part: "Anexo XXI"
 | 7016 | Blocos, placas, tijolos, ladrilhos, telhas e outros artigos, de vidro prensado ou moldado, mesmo armado, para construção; cubos, pastilhas e outros artigos semelhantes de vidro, mesmo com suporte, para mosaicos ou decorações semelhantes; vitrais de vidro; vidro denominado “multicelular” ou “espuma” de vidro, em blocos, painéis, chapas e conchas ou formas semelhantes |
 | 7017 | Artigos de vidro para laboratório, higiene ou farmácia, mesmo graduados ou calibrados |
 | 7018 | Contas, imitações de pérolas naturais ou cultivadas, imitações de pedras preciosas ou semipreciosas e artigos semelhantes, de vidro e suas obras, exceto bijutarias; olhos de vidro, exceto de prótese; estatuetas e outros objetos de ornamentação, de vidro trabalhado a maçarico, exceto bijutarias; microesferas de vidro, de diâmetro não superior a 1 mm: |
-| 7104 | Pedras sintéticas ou reconstituídas, mesmo trabalhadas ou combinadas, mas não enfiadas, nem montadas, nem engastadas; pedras sintéticas ou reconstituídas, não combinadas, enfiadas temporariamente para facilidade de transporte |
+| 7019 | Fibras de vidro (incluindo a lã de vidro) e suas obras (por exemplo, fios, mechas ligeiramente torcidas (rovings), tecidos) |
 | 7020 | Outras obras de vidro |
+| 7104 | Pedras sintéticas ou reconstituídas, mesmo trabalhadas ou combinadas, mas não enfiadas, nem montadas, nem engastadas; pedras sintéticas ou reconstituídas, não combinadas, enfiadas temporariamente para facilidade de transporte |
 | 7106 | Prata (incluindo a prata dourada ou platinada), em formas brutas ou semimanufaturadas, ou em pó |
 | Ex 7110 | Platina, em formas brutas ou semimanufaturadas, ou em pó, com exclusão dos códigos NC 7110 21 e 7110 29 |
 | 7112 | Desperdícios e resíduos de metais preciosos ou de metais folheados ou chapeados de metais preciosos (plaqué); outros desperdícios e resíduos que contenham metais preciosos ou compostos de metais preciosos, do tipo utilizado principalmente para a recuperação de metais preciosos (exceto desperdícios e resíduos fundidos em blocos não trabalhados, lingotes ou formas semelhantes) |

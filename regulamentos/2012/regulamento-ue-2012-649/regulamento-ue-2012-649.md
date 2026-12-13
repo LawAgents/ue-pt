@@ -8,11 +8,11 @@ year: 2012
 date: 2012-07-04
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2025-03-01
-consolidated_celex: "02012R0649-20250301"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02012R0649-20250301"
+last_amended: 2026-10-01
+consolidated_celex: "02012R0649-20261001"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02012R0649-20261001"
 eli: "http://data.europa.eu/eli/reg/2012/649/oj"
-retrieved: 2026-12-06
+retrieved: 2026-12-13
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 ---
 

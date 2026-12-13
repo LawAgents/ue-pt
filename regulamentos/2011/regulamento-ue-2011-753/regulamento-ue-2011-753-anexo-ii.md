@@ -8,11 +8,11 @@ year: 2011
 date: 2011-08-01
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2024-09-13
-consolidated_celex: "02011R0753-20240913"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02011R0753-20240913"
+last_amended: 2026-09-24
+consolidated_celex: "02011R0753-20260924"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02011R0753-20260924"
 eli: "http://data.europa.eu/eli/reg/2011/753/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-13
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2011-753"
 part: "Anexo II"

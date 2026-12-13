@@ -8,11 +8,11 @@ year: 2026
 date: 2026-02-24
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-02-26
-consolidated_celex: "02026R0467-20260226"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02026R0467-20260226"
+last_amended: 2026-11-04
+consolidated_celex: "02026R0467-20261104"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02026R0467-20261104"
 eli: "http://data.europa.eu/eli/reg/2026/467/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-13
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 ---
 

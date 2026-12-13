@@ -8,11 +8,11 @@ year: 2009
 date: 2009-09-16
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2018-01-01
-consolidated_celex: "02009R0987-20180101"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02009R0987-20180101"
+last_amended: 2026-11-01
+consolidated_celex: "02009R0987-20261101"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02009R0987-20261101"
 eli: "http://data.europa.eu/eli/reg/2009/987/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-13
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2009-987"
 part: "Título III"
@@ -22,7 +22,7 @@ part: "Título III"
 
 ## Título III — DISPOSIÇÕES ESPECIAIS RELATIVAS ÀS VÁRIAS CATEGORIAS DE PRESTAÇÕES
 
-### Capítulo I — Prestações por doença, maternidade e paternidade equiparadas
+### Capítulo I — Prestações por doença, para cuidados de longa duração, por maternidade e por paternidade equiparadas
 
 #### Artigo 22.º — Disposições gerais de aplicação
 
@@ -48,11 +48,11 @@ A instituição do lugar de residência deve informar a instituição competente
 
 **A) Procedimento e âmbito do direito**
 
-1. Para efeitos da aplicação do artigo 19.º do regulamento de base, a pessoa segurada deve apresentar ao prestador de cuidados de saúde do Estado-Membro de estada um documento emitido pela instituição competente que indica o seu direito às prestações em espécie. Se a pessoa segurada não apresentar o referido documento, a instituição do lugar de estada deve dirigir-se, a pedido ou se necessário, à instituição competente para obter o documento em causa.
+1. Para efeitos da aplicação do artigo 19.º do regulamento de base, a pessoa segurada deve apresentar ao prestador de cuidados de saúde ou de cuidados de longa duração do Estado-Membro de estada um documento emitido pela instituição competente que indica o seu direito às prestações em espécie. Se a pessoa segurada não apresentar o referido documento, a instituição do lugar de estada deve, a pedido ou se tal se revelar necessário, dirigir-se à instituição competente para obter o documento em causa.
 
 2. Esse documento deve indicar que a pessoa segurada tem direito a prestações em espécie nas condições estabelecidas no artigo 19.º do regulamento de base nos mesmos termos que os aplicáveis às pessoas seguradas ao abrigo da legislação do Estado-Membro de estada.
 
-3. As prestações em espécie mencionadas no artigo 19.º, n.º 1, do regulamento de base visam as prestações em espécie que são concedidas no Estado-Membro de estada, nos termos da legislação deste, e que são clinicamente necessárias para impedir que a pessoa segurada seja obrigada a regressar, antes do termo da duração prevista para a sua estada, ao Estado-Membro competente para aí receber o tratamento necessário.
+3. As prestações em espécie mencionadas no artigo 19.º, n.º 1, do regulamento de base referem-se às prestações em espécie concedidas no Estado-Membro de estada, ao abrigo da legislação deste último, e que se tornem clinicamente necessárias ou que se devam à necessidade de cuidados de longa duração, no intuito de impedir que a pessoa segurada seja obrigada a regressar ao Estado-Membro competente, antes do termo do período previsto para a sua estada, para receber o tratamento necessário ou os cuidados de longa duração.
 
 **B) Procedimento e modalidades de assunção e/ou reembolso dos custos das prestações em espécie**
 
@@ -94,7 +94,7 @@ Na falta de resposta nos prazos fixados pela legislação nacional, considera-se
 
 A instituição competente deve aceitar os diagnósticos e as opções terapêuticas relativos à necessidade de cuidados de saúde urgentes e de carácter vital dos médicos aprovados pela instituição do lugar de residência que emite a autorização.
 
-4. Em qualquer momento do processo de concessão da autorização, a instituição competente mantém a faculdade de mandar examinar a pessoa segurada por um médico da sua escolha no Estado-Membro de estada ou de residência.
+4. A qualquer momento do processo de concessão da autorização, a instituição competente mantém a faculdade de mandar examinar a pessoa segurada por um médico ou por uma pessoa qualificada da sua escolha, nos termos do direito ou das práticas nacionais, no Estado-Membro de residência ou de estada.
 
 5. Se, do ponto de vista médico, lhe parecer adequado completar os cuidados de saúde abrangidos pela autorização em vigor, a instituição do lugar de estada deve informar a instituição competente, sem prejuízo de qualquer decisão relativa à autorização.
 
@@ -180,7 +180,7 @@ Se uma pessoa receber pensões de mais do que um Estado-Membro, o montante das c
 
 1. A instituição competente informa a pessoa interessada da disposição constante do artigo 34.º do regulamento de base relativa à proibição da cumulação de prestações. A aplicação de tais regras deve assegurar à pessoa que não resida no Estado-Membro competente o direito a prestações num montante ou valor total pelo menos igual àquele a que teria direito se residisse neste Estado-Membro.
 
-2. A instituição competente informa igualmente a instituição do lugar de residência ou de estada do pagamento de prestações pecuniárias para cuidados de longa duração quando a legislação que esta última instituição aplica previr prestações em espécie para cuidados de longa duração que constem da lista a que se refere o n.º 2 do artigo 34.º do regulamento de base.
+2. A instituição competente também informa a instituição do lugar de residência ou de estada a respeito do pagamento de prestações pecuniárias para cuidados de longa duração quando a legislação que esta última instituição aplica previr prestações em espécie para cuidados de longa duração que constem da lista a que se refere o artigo 33.º-A, n.º 1, do regulamento de base.
 
 **B) Procedimento a seguir pela instituição do lugar de residência ou de estada**
 
@@ -190,7 +190,7 @@ Se uma pessoa receber pensões de mais do que um Estado-Membro, o montante das c
 
 #### Artigo 32.º — Medidas de aplicação especiais
 
-1. Sempre que uma pessoa ou um grupo de pessoas tenham sido dispensados, mediante pedido, da inscrição obrigatória num seguro de doença e, por conseguinte, não estejam abrangidos por um regime de seguro de doença ao qual se aplique o regulamento de base, tal dispensa, por si só, não constitui motivo para que a instituição de outro Estado-Membro passe a ser responsável por suportar os custos das prestações em espécie ou pecuniárias concedidas a essas pessoas ou aos seus familiares ao abrigo do título III, capítulo I, do regulamento de base.
+1. Quando uma pessoa ou um grupo de pessoas tenham, mediante pedido, sido dispensados da inscrição obrigatória num seguro de doença ou de cuidados de longa duração e, por conseguinte, não estejam abrangidos por um regime de seguro de doença ou de cuidados de longa duração ao qual o regulamento de base se aplique, tal dispensa não constitui, por si só, motivo para que a instituição de outro Estado-Membro passe a ser responsável por suportar os custos das prestações em espécie ou pecuniárias concedidas a essas pessoas ou aos seus familiares ao abrigo do título III, capítulo I, do regulamento de base.
 
 2. Para os Estados-Membros referidos no anexo 2, as disposições do capítulo I do título III do regulamento de base que visam prestações em espécie só se aplicam às pessoas que têm direito a prestações em espécie exclusivamente ao abrigo de um regime especial aplicável aos funcionários públicos na medida em que nele esteja especificado.
 
@@ -288,9 +288,7 @@ Do pedido devem constar as informações exigidas por força da legislação apl
 
 2. Quando não tenham sido tidos em conta períodos de seguro voluntário ou facultativo continuado por força do disposto no n.º 3 do artigo 12.º do regulamento de aplicação, a instituição do Estado-Membro ao abrigo de cuja legislação esses períodos tenham sido cumpridos calcula o montante correspondente a esses períodos de acordo com as disposições da legislação por ela aplicada. O montante efectivo da prestação, calculado nos termos da alínea b) do n.º 1 do artigo 52.º do regulamento de base, é acrescido do montante correspondente aos períodos de seguro voluntário ou facultativo continuado.
 
-3. A instituição de cada Estado-Membro calcula, nos termos da legislação por ela aplicada, o montante devido correspondente aos períodos de seguro voluntário ou facultativo continuado que, por força da alínea c) do n.º 3 do artigo 53.º do regulamento de base, não esteja sujeito às cláusulas de supressão, redução ou suspensão de outro Estado-Membro.
-
-Sempre que a legislação aplicada pela instituição competente não lhe permitir determinar este montante directamente por a legislação atribuir valores diferentes aos períodos de seguro, deve ser estabelecido um montante convencional. A Comissão Administrativa fixa as regras adequadas para a determinação desse montante convencional.
+3. A instituição de cada Estado-Membro calcula, nos termos da sua legislação aplicável, os montantes devidos correspondentes aos períodos de seguro voluntário ou facultativo continuado que, por força do artigo 53.º, n.º 3, alínea c), do regulamento de base, não estão sujeitos às cláusulas de supressão, redução ou suspensão de outro Estado-Membro.
 
 #### Artigo 44.º — Contagem dos períodos de educação de filhos
 
@@ -402,25 +400,23 @@ b) Com antecedência suficiente relativamente à idade mínima para iniciar os d
 
 #### Artigo 54.º — Totalização de períodos e cálculo das prestações
 
-1. O disposto no n.º 1 do artigo 12.º do regulamento de aplicação é aplicável, com as necessárias adaptações, ao artigo 61.º do regulamento de base. Sem prejuízo das obrigações subjacentes das instituições em causa, o interessado pode apresentar à instituição competente um documento emitido pela instituição do Estado-Membro a cuja legislação tenha estado sujeito durante a sua última actividade por conta de outrem ou por conta própria que indique todos os períodos cumpridos ao abrigo dessa legislação.
+1. O disposto no n.º 1 do artigo 12.º do regulamento de aplicação é aplicável, com as necessárias adaptações, ao artigo 60.º-A do regulamento de base. Sem prejuízo das obrigações subjacentes das instituições em causa, o interessado pode apresentar à instituição competente um documento emitido pela instituição do Estado-Membro a cuja legislação tenha estado sujeito durante a sua última atividade por conta de outrem ou por conta própria, que indique todos os períodos cumpridos ao abrigo dessa legislação.
 
 2. Para efeitos de aplicação do artigo 62.º, n.º 3, do regulamento de base, a instituição competente do Estado-Membro a cuja legislação a pessoa interessada tenha estado sujeita durante a sua última atividade por conta de outrem ou por conta própria comunica sem demora, a pedido da instituição do lugar de residência, todos os elementos necessários para o cálculo das prestações de desemprego que possam ser obtidas no Estado-Membro onde está localizada, nomeadamente o montante do salário ou do rendimento profissional recebido.
 
 3. Para efeitos de aplicação do artigo 62.º do regulamento de base e sem prejuízo do seu artigo 63.º, a instituição competente de um Estado-Membro cuja legislação preveja que o cálculo das prestações varie consoante o número de familiares tem igualmente em conta os familiares do interessado que residam noutro Estado-Membro, como se residissem no Estado-Membro competente. Esta disposição não é aplicável se, no Estado-Membro de residência dos familiares, outra pessoa tiver direito a prestações por desemprego para cujo cálculo sejam tidos em consideração esses familiares.
 
+#### Artigo 54.º-A — Procedimentos para a aplicação do artigo 61.º, n.º 2, do regulamento de base
+
+1. Na situação referida no artigo 61.º, n.º 2, do regulamento de base, o desempregado inscreve-se como pessoa à procura de trabalho junto dos serviços de emprego do Estado-Membro do período mais recente de seguro, emprego ou atividade por conta própria e apresenta um pedido de prestações à instituição desse Estado-Membro. Se o pedido for apresentado à instituição do Estado-Membro referido no artigo 61.º, n.º 2, do regulamento de base, essa instituição envia imediatamente o pedido à instituição do Estado-Membro do período mais recente de seguro, emprego ou atividade por conta própria para efeitos de investigação. A data em que o pedido inicial foi apresentado aplicar-se-á a todas as instituições em causa.
+
+2. Se a instituição do Estado-Membro em que a pessoa desempregada cumpriu o período mais recente de seguro, emprego ou atividade por conta própria determinar, na sequência da investigação do pedido, que essa pessoa não satisfaz as condições referidas no artigo 61.º, n.º 1 do regulamento de base para a totalização dos períodos, e se for evidente, segundo as informações de que dispõe, que a pessoa desempregada completou o período necessário para ter direito a receber prestações nos termos do artigo 61.º, n.º 2, do regulamento de base, envia imediatamente um documento à instituição do Estado-Membro referido nessa disposição. Se não for manifesto que o desempregado cumpriu o período necessário para beneficiar das prestações nos termos do artigo 61.º, n.º 2, do regulamento de base, a instituição do Estado-Membro do período mais recente de seguro, emprego ou atividade por conta própria contacta a instituição do Estado-Membro referido nessa disposição antes de enviar o documento, a fim de determinar se o período especificado no artigo 61.º, n.º 2, do regulamento de base foi completado nesse Estado-Membro.
+
+3. O documento referido no n.º 2 inclui as informações necessárias sobre a situação da pessoa desempregada. A Comissão Administrativa determina o formato e o conteúdo do documento.
+
 #### Artigo 55.º — Condições e limites da manutenção do direito às prestações para o desempregado que se desloque para outro Estado-Membro
 
-1. Para poder beneficiar do disposto nos artigos 64.º ou 65.º-A do regulamento de base, a pessoa desempregada que se desloque para outro Estado-Membro informa, antes da partida, a instituição competente e requer um documento que ateste que continua a ter direito às prestações nas condições estabelecidas no artigo 64.º, n.º 1, alínea b), do regulamento de base.
-
-Esta instituição informa-o das obrigações que lhe incumbem e faculta-lhe o referido documento, que menciona, nomeadamente:
-
-a) A data em que o desempregado deixou de estar à disposição dos serviços de emprego do Estado competente;
-
-b) O prazo concedido, nos termos da alínea b) do n.º 1 do artigo 64.º do regulamento de base, para efeitos de inscrição como candidato a emprego no Estado-Membro para onde o desempregado se tiver deslocado;
-
-c) O período máximo durante o qual o direito às prestações pode ser mantido, nos termos da alínea c) do n.º 1 do artigo 64.º do regulamento de base;
-
-d) Os factos susceptíveis de modificar o direito às prestações.
+1. Para poder beneficiar do disposto no artigo 64.º, no artigo 64.º-A, n.º 2, ou no artigo 65.º, n.º 4, do regulamento de base, um desempregado que se desloque para outro Estado-Membro informa a instituição competente, antes da partida, e requer um documento que ateste que continua a ter direito às prestações nas condições estabelecidas no artigo 64.º, n.º 1, alínea b), do regulamento de base.
 
 2. O desempregado inscreve-se como candidato a emprego nos serviços de emprego do Estado-Membro para onde se desloque, em conformidade com o disposto na alínea b) do n.º 1 do artigo 64.º do regulamento de base, e apresenta à instituição desse Estado-Membro o documento referido no n.º 1. Caso tenha informado a instituição competente em conformidade com o disposto no n.º 1 mas não tenha apresentado o referido documento, a instituição do Estado-Membro para onde o desempregado se deslocou dirige-se à instituição competente para obter as informações necessárias.
 
@@ -428,29 +424,43 @@ d) Os factos susceptíveis de modificar o direito às prestações.
 
 4. A instituição do Estado-Membro para onde o desempregado se deslocou envia imediatamente à instituição competente um documento do qual constem a data de inscrição do desempregado nos serviços de emprego e o seu novo endereço.
 
-Se, durante o período em que o desempregado tiver direito à manutenção das prestações, ocorrer algum facto susceptível de modificar esse direito, a instituição do Estado-Membro para onde o desempregado se deslocou transmite de imediato à instituição competente e ao interessado um documento do qual constem as informações pertinentes.
+Se, durante o período em que o desempregado conserva o direito às prestações, ocorrer algum facto suscetível de modificar esse direito, a instituição do Estado-Membro para onde o desempregado se deslocou transmite de imediato à instituição competente e ao interessado um documento do qual constem as informações pertinentes.
 
-A pedido da instituição competente, a instituição do Estado-Membro para onde o desempregado se deslocou transmite mensalmente as informações pertinentes sobre o acompanhamento da situação do desempregado, indicando, nomeadamente, se este ainda se encontra inscrito nos serviços de emprego e cumpre os procedimentos de controlo organizados.
+A instituição do Estado-Membro para o qual o desempregado se deslocou deve transmitir mensalmente informações pertinentes sobre o acompanhamento da situação do desempregado, indicando, em particular, se este ainda se encontra inscrito nos serviços de emprego e respeita os procedimentos de controlo organizados e os procedimentos de ativação ou de colocação no emprego.
 
-5. A instituição do Estado-Membro para onde se deslocou o desempregado procede ou manda proceder ao controlo, como se se tratasse de um desempregado beneficiário de prestações ao abrigo da legislação por ela aplicada. Se necessário, informa imediatamente a instituição competente da ocorrência de quaisquer factos previstos na alínea d) do n.º 1.
+5. A instituição do Estado-Membro para o qual o desempregado se deslocou procede ou manda proceder a controlos, como se a pessoa em questão fosse um desempregado beneficiário de prestações ao abrigo da sua legislação. Se necessário, informa imediatamente a instituição competente da ocorrência de quaisquer circunstâncias suscetíveis de afetar o direito da pessoa desempregada às prestações, como o regresso ao trabalho.
 
 6. As autoridades ou as instituições competentes de dois ou mais Estados-Membros podem definir entre si procedimentos específicos e prazos para o acompanhamento da situação do desempregado, assim como outras medidas destinadas a favorecer a procura de emprego por parte dos desempregados que se deslocam para um destes Estados-Membros ao abrigo do artigo 64.º do regulamento de base.
 
-7. Os n.ºs 2 a 6 aplicam-se, com as necessárias adaptações, à situação abrangida pelo artigo 65.º-A, n.º 3, do regulamento de base.
+7. Os n.ºs 2 a 6 do presente artigo aplicam-se, com as necessárias adaptações, às situações abrangidas pelo artigo 64.º-A, n.º 1, do regulamento de base.
 
 #### Artigo 56.º — Desempregados residentes num Estado-Membro que não o Estado-Membro competente
 
-1. Caso uma pessoa desempregada decida, nos termos do artigo 65.º, n.º 2, ou do artigo 65.º-A, n.º 1, do regulamento de base, colocar-se à disposição dos serviços de emprego também no Estado-Membro que não concede as prestações, inscrevendo-se nele como uma pessoa que procura trabalho, deve informar a instituição e os serviços de emprego do Estado-Membro que concede as prestações.
+-1. A instituição competente informa as pessoas em situação de desemprego completo referidas no artigo 65.º, n.º 1, no artigo 65.º, n.º 2, terceiro parágrafo, e no artigo 65.º, n.º 3, do regulamento de base dos seus direitos e obrigações e fornece-lhes documentos que incluam todas as informações necessárias relacionadas com o benefício das prestações por desemprego de acordo com a legislação aplicável. As instituições competentes trocam entre si as informações necessárias para apoiar as atividades de procura de emprego dos desempregados que residem num Estado-Membro, que não seja o Estado-Membro competente, e informam-se mutuamente sobre os procedimentos e condições de controlo aplicáveis, bem como sobre o serviço de emprego junto do qual se devem colocar à disposição. A instituição do Estado-Membro de residência, a pedido da instituição competente, informa imediatamente a instituição competente de quaisquer circunstâncias de que tenha conhecimento e que sejam suscetíveis de afetar o direito às prestações, em especial se uma pessoa em situação de desemprego completo tiver aceitado um emprego ou começado a trabalhar por conta própria no Estado-Membro de residência.
 
-A pedido dos serviços de emprego do Estado-Membro que não concede as prestações, os serviços de emprego do Estado-Membro que concede as prestações transmitem as informações pertinentes relativas à inscrição e à procura de emprego da pessoa desempregada.
+1. Sempre que um desempregado decidir, ao abrigo do artigo 65.º, n.º 6, do regulamento de base, colocar-se à disposição dos serviços de emprego no Estado-Membro que não concede as prestações, além de no Estado-Membro que concede as prestações, inscrevendo-se como pessoa que procura trabalho, deve informar a instituição e os serviços de emprego do Estado-Membro que concede as prestações.
+
+Sempre que tal seja solicitado pelos serviços de emprego do Estado-Membro que não concede as prestações, os serviços de emprego do Estado-Membro que concede as prestações transmitem as informações pertinentes relativas à inscrição e à procura de trabalho do desempregado.
+
+Os serviços de emprego do Estado-Membro que não concede as prestações devem, a pedido da instituição competente, informar imediatamente a instituição competente de quaisquer circunstâncias de que tenham conhecimento e que sejam suscetíveis de afetar o direito a prestações, em especial se a pessoa em situação de desemprego completo tiver aceitado um emprego ou começado a trabalhar por conta própria no Estado-Membro de residência.
 
 2. Caso a legislação aplicável nos Estados-Membros em causa imponha à pessoa desempregada o cumprimento de certas obrigações e/ou o exercício de atividades de procura de emprego, têm prioridade as obrigações cumpridas e/ou as atividades de procura de emprego realizadas no Estado-Membro que concede as prestações.
 
 O incumprimento pela pessoa desempregada de todas as obrigações e/ou a falta do exercício de atividades de procura de emprego no Estado-Membro que não concede as prestações não afeta as prestações concedidas no outro Estado-Membro.
 
-3. Para efeitos de aplicação da alínea b) do n.º 5 do artigo 65.º do regulamento de base, a instituição do Estado-Membro a cuja legislação o trabalhador esteve sujeito em último lugar indica à instituição do lugar de residência, caso esta o solicite, se o trabalhador tem direito às prestações ao abrigo do artigo 64.º do regulamento de base.
+—————
 
-#### Artigo 57.º — Disposições para a aplicação dos artigos 61.º, 62.º, 64.º e 65.º do regulamento de base relativas a pessoas abrangidas por um regime especial aplicável aos funcionários públicos
+#### Artigo 56.º-A — Medidas reforçadas de apoio e de cooperação para desempregados que residiam num Estado-Membro que não o Estado-Membro competente
+
+1. As autoridades ou as instituições competentes de dois ou mais Estados-Membros cooperam e podem definir procedimentos e prazos específicos para o acompanhamento da situação dos desempregados, assim como outras medidas destinadas a favorecer a procura de emprego por parte dos desempregados que residam num Estado-Membro que não o Estado-Membro competente.
+
+2. Os Estados-Membros em causa devem assegurar que os desempregados a que se refere o artigo 65.º do regulamento de base tenham acesso, em cada um dos seus territórios, à rede europeia de serviços de emprego (EURES) e aos serviços de apoio nas regiões transfronteiriças, se disponíveis, em conformidade com o Regulamento (UE) 2016/589 do Parlamento Europeu e do Conselho (
+
+1
+
+).
+
+#### Artigo 57.º — Disposições para a aplicação dos artigos 60.º-A, 61.º, 62.º, 64.º e 65.º do regulamento de base relativas a pessoas abrangidas por um regime especial aplicável aos funcionários públicos
 
 1. O disposto nos artigos 54.º e 55.º do regulamento de aplicação é aplicável, com as necessárias adaptações, às pessoas abrangidas por um regime especial de desemprego dos funcionários públicos.
 
