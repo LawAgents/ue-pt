@@ -3,17 +3,17 @@
 | ficheiro | tipo | ano inicial | ano final | n.º de atos |
 |---|---|---|---|---|
 | indice-diretivas-1964-2000.md | Diretiva | 1964 | 2000 | 96 |
-| indice-diretivas-2001-2005.md | Diretiva | 2001 | 2005 | 83 |
+| indice-diretivas-2001-2005.md | Diretiva | 2001 | 2005 | 80 |
 | indice-diretivas-2006-2007.md | Diretiva | 2006 | 2007 | 69 |
-| indice-diretivas-2008-2008.md | Diretiva | 2008 | 2008 | 45 |
+| indice-diretivas-2008-2008.md | Diretiva | 2008 | 2008 | 44 |
 | indice-diretivas-2009-2009.md | Diretiva | 2009 | 2009 | 65 |
 | indice-diretivas-2010-2012.md | Diretiva | 2010 | 2012 | 88 |
 | indice-diretivas-2013-2013.md | Diretiva | 2013 | 2013 | 34 |
-| indice-diretivas-2014-2014.md | Diretiva | 2014 | 2014 | 62 |
-| indice-diretivas-2015-2017.md | Diretiva | 2015 | 2017 | 83 |
-| indice-diretivas-2018-2020.md | Diretiva | 2018 | 2020 | 88 |
-| indice-diretivas-2021-2023.md | Diretiva | 2021 | 2023 | 49 |
-| indice-diretivas-2024-2026.md | Diretiva | 2024 | 2026 | 82 |
+| indice-diretivas-2014-2015.md | Diretiva | 2014 | 2015 | 87 |
+| indice-diretivas-2016-2018.md | Diretiva | 2016 | 2018 | 82 |
+| indice-diretivas-2019-2021.md | Diretiva | 2019 | 2021 | 75 |
+| indice-diretivas-2022-2024.md | Diretiva | 2022 | 2024 | 84 |
+| indice-diretivas-2025-2026.md | Diretiva | 2025 | 2026 | 36 |
 | indice-regulamentos-1958-2000.md | Regulamento | 1958 | 2000 | 93 |
 | indice-regulamentos-2001-2003.md | Regulamento | 2001 | 2003 | 72 |
 | indice-regulamentos-2004-a.md | Regulamento | 2004 | 2004 | 84 |
@@ -83,4 +83,4 @@
 | indice-regulamentos-2025-a.md | Regulamento | 2025 | 2025 | 84 |
 | indice-regulamentos-2025-b.md | Regulamento | 2025 | 2025 | 63 |
 | indice-regulamentos-2026-a.md | Regulamento | 2026 | 2026 | 81 |
-| indice-regulamentos-2026-b.md | Regulamento | 2026 | 2026 | 44 |
+| indice-regulamentos-2026-b.md | Regulamento | 2026 | 2026 | 52 |

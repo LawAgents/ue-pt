@@ -8,11 +8,11 @@ year: 2008
 date: 2008-04-25
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2021-03-27
-consolidated_celex: "02008R0429-20210327"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02008R0429-20210327"
+last_amended: 2026-12-16
+consolidated_celex: "02008R0429-20261216"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02008R0429-20261216"
 eli: "http://data.europa.eu/eli/reg/2008/429/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-20
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2008-429"
 part: "Artigo 1.º a Anexo I"
@@ -20,23 +20,21 @@ part: "Artigo 1.º a Anexo I"
 
 # Regulamento (CE) n. o 429/2008 da Comissão, de 25 de Abril de 2008 , relativo às regras de execução do Regulamento (CE) n. o  1831/2003 do Parlamento Europeu e do Conselho no que se refere à preparação e apresentação de pedidos e à avaliação e autorização de aditivos destinados à alimentação animal (Texto relevante para efeitos do EEE) — Artigo 1.º a Anexo I
 
-## Artigo 1.º
-
-Definições
+## Artigo 1.º — Definições
 
 Para efeitos do presente regulamento, entende-se por:
 
-1. «Animais de companhia e outros animais não produtores de géneros alimentícios», animais pertencentes a espécies normalmente alimentadas, criadas ou mantidas, mas não consumidas por seres humanos, à excepção dos cavalos;
+1) «Animais de companhia e outros animais não produtores de géneros alimentícios», animais pertencentes a espécies normalmente alimentadas, criadas ou mantidas, mas não consumidas por seres humanos, conforme especificado no ponto 8 do anexo V;
 
-2. «Espécie menor», animais produtores de géneros alimentícios à excepção dos bovinos (animais produtores de leite e de carne, incluindo vitelos), ovinos (animais produtores de carne), suínos, galinhas (incluindo galinhas poedeiras), perus e peixe pertencentes aos Salmonidae.
+2) «Espécies principais», espécies de animais normalmente utilizadas para consumo humano na União, conforme especificado nos pontos 1 a 4 do anexo V;
+
+3) «Espécies menores», espécies animais normalmente utilizadas para consumo humano na União, conforme especificado nos pontos 1 a 7 do anexo V.
 
 ## Artigo 2.º
 
 Apresentação de um pedido
 
-1. Um pedido de autorização de um aditivo destinado à alimentação animal, tal como previsto no artigo 7.º do Regulamento (CE) n.º 1831/2003, é apresentado utilizando o formulário definido no anexo I.
-
-É acompanhado de um processo, tal como previsto no artigo 3.º (a seguir designado «o processo»), contendo os dados e documentos referidos no n.º 3 do artigo 7.º do Regulamento (CE) n.º 1831/2003.
+1. Um pedido de autorização de um aditivo para a alimentação animal, tal como previsto no artigo 7.º do Regulamento (CE) n.º 1831/2003, é apresentado através do sistema eletrónico de apresentação de pedidos da Comissão. Uma vez apresentado o pedido no sistema eletrónico, o requerente, a Comissão, a Autoridade e os Estados-Membros têm acesso ao formulário de pedido constante do anexo I.
 
 2. Antes da adoção de formatos normalizados de dados nos termos do artigo 39.º-F do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho (
 
@@ -54,7 +52,9 @@ Processo
 
 Os requisitos específicos a cumprir pelo processo, conforme o caso, são os estabelecidos no anexo III.
 
-A duração mínima dos estudos a longo prazo é a estabelecida no anexo IV.
+A terminologia a utilizar para designar as espécies e categorias de animais-alvo, bem como a duração mínima dos estudos de eficácia a longo prazo, são estabelecidas no anexo IV.
+
+As definições das respetivas espécies animais constam do anexo V.
 
 3. Em derrogação ao disposto no n.º 2, o requerente pode apresentar um processo que não cumpra os requisitos previstos no n.º 2, desde que apresente uma justificação para cada elemento que não obedeça a esses requisitos.
 
@@ -72,351 +72,166 @@ Entrada em vigor
 
 O presente regulamento entra em vigor no vigésimo dia seguinte ao da sua publicação no Jornal Oficial da União Europeia.
 
+## Assinatura
+
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
 
-## Anexo I — FORMULÁRIO DE PEDIDO REFERIDO NO N.º 1 DO ARTIGO 2.º E DADOS ADMINISTRATIVOS
+## Anexo I — FORMULÁRIO DE PEDIDO REFERIDO NO ARTIGO 2.º, N.º 1
 
-**1. FORMULÁRIO DE PEDIDO**
+**FORMULÁRIO DE PEDIDO**
 
-**COMISSÃO EUROPEIA**
+COMISSÃO EUROPEIA
 
-**DIRECÇÃO-GERAL**
+DIREÇÃO-GERAL DA SAÚDE E DA SEGURANÇA DOS ALIMENTOS
 
-**SAÚDE E DEFESA DO CONSUMIDOR**
+Assunto: Pedido de autorização de um aditivo para a alimentação animal nos termos do Regulamento (CE) n.º 1831/2003.
 
-(Endereço)
+Data de apresentação: …
 
-Data: …
+**I. TIPO DE APRESENTAÇÃO**
 
-| Assunto | : | Pedido de autorização de um aditivo destinado à alimentação animal em conformidade com o Regulamento (CE) n.º 1831/2003. |
-|---|---|---|
+□ Pedido de autorização de um novo aditivo para a alimentação animal [artigo 4.º, n.º 1, do Regulamento (CE) n.º 1831/2003]
 
- Autorização de um aditivo destinado à alimentação animal ou de uma nova utilização de um aditivo destinado à alimentação animal [n.º 1 do artigo 4.º do Regulamento (CE) n.º 1831/2003]
+□ Pedido de autorização de uma nova utilização e/ou alteração e/ou renovação da autorização de um aditivo para a alimentação animal [artigo 4.º, n.º 1, artigo 13.º, n.º 3 e artigo 14.º do Regulamento (CE) n.º 1831/2003]:
 
- Autorização de um produto existente [n.ºs 2 ou 7 do artigo 10.º do Regulamento (CE) n.º 1831/2003]
+□ Nova utilização [artigo 4.º do Regulamento (CE) n.º 1831/2003]
 
- Alteração de uma autorização existente [n.º 3 do artigo 13.º do Regulamento (CE) n.º 1831/2003]
+□ Alteração de uma autorização existente [artigo 13.º, n.º 3, do Regulamento (CE) n.º 1831/2003]
 
- Renovação de uma autorização de um aditivo destinado à alimentação animal [artigo 14.º do Regulamento (CE) n.º 1831/2003]
+□ Renovação de uma autorização de um aditivo para a alimentação animal [artigo 14.º do Regulamento (CE) n.º 1831/2003]
 
- Autorização urgente [artigo 15.º do Regulamento (CE) n.º 1831/2003]
+□ Apresentação de informações complementares na sequência de um parecer inconclusivo da Autoridade
 
-(Por favor indicar claramente seleccionando uma das caixas)
+**II. OBJETO DO PEDIDO**
 
-O(s) requerente(s) e/ou o(s) seu(s) representante(s) na Comunidade [n.º 3 do artigo 4.º do Regulamento (CE) n.º 1831/2003], nas condições exigidas no n.º 3, alínea a), do artigo 7.º do Regulamento (CE) n.º 1831/2003 (nome, endereço…)
+**1. Objeto do pedido: indicar o nome da substância, da preparação ou do microrganismo;**
 
-…
+— se o pedido diz respeito a uma alteração de uma autorização existente nos termos do artigo 13.º, n.º 3, explicar a alteração solicitada;
 
-…
-
-apresenta(m) o presente pedido a fim de obter uma autorização para o seguinte produto como um aditivo destinado à alimentação animal:
-
-**1.1. Identificação e caracterização do aditivo**
-
-Nome de aditivo [caracterização da(s) substância(s) ou do(s) agente(s) activo(s), tal como definido nas subsecções 2.2.1.1 e 2.2.1.2 do anexo II]:
+— se o pedido diz respeito à renovação de uma autorização existente nos termos do artigo 14.º, explicar a proposta de alteração ou complementação das condições da autorização original nos termos do artigo 14.º, n.º 2, alínea d), conforme apropriado.
 
 …
 
-…
+**2. Identificação e caracterização do aditivo, tal como definido nas subsecções 2.2.1.1 e 2.2.1.2 do anexo II do Regulamento (CE) n.º 429/2008**
 
-Designação comercial (se adequado para as autorizações ligadas ao detentor):
+Tipo(s) de aditivo(s) a colocar no mercado:
 
-…
+□ Substância
 
-…
+□ Microrganismo
 
-na(s) categoria(s) e no(s) grupo(s) funcional(ais) de aditivos (
+□ Preparação
 
-2
+Designação do aditivo: …
 
-) (lista):
+Designação comercial do aditivo (exigida apenas para coccidiostáticos e histomonostáticos): …
 
-…
+Identificadores da substância: …
 
-…
+**3. Categoria(s) e grupo(s) funcional(ais) de aditivos ( 2 )**
 
-Espécie(s)-alvo:
+Categoria: …
 
-…
+Grupo funcional: …
 
-…
+**4. Espécies-alvo e categoria(s) tal como designada(s) no anexo IV do Regulamento (CE) n.º 429/2008**
 
-…
+Espécie: …
 
-Nome do detentor da autorização: [n.º 6 do artigo 9.º do Regulamento (CE) n.º 1831/2003]
+Categoria: …
 
-…
+Especificação ou comentário adicional sobre a espécie/categoria: …
 
-…
+**5. Modo proposto de utilização na alimentação animal**
 
-Este aditivo já está autorizado em legislação relativa à alimentação animal pela Directiva …/…/CE(E) ou pelo Regulamento (CE) n.º …/… sob o número … como (categoria do aditivo)
+□ Utilização em alimentos para animais
 
-…
+□ Utilização na água de abeberamento
 
-Este aditivo já está autorizado em legislação relativa à alimentação humana pela Directiva …/…/CE(E) ou pelo Regulamento (CE) n.º …/… sob o número … como
+□ Condições especiais de utilização
 
-…
+**6. Autorizações existentes, se aplicável**
 
-para utilização em
+Autorização existente na legislação da UE em matéria de alimentos para animais:
 
-…
+Ligação para o EUR-Lex: …
 
-Se o produto consistir em, contiver ou for produzido a partir de um organismo geneticamente modificado (OGM), por favor faculte a seguinte informação:
+Grupo funcional em que o aditivo para a alimentação animal está atualmente autorizado: …
 
- Identificador único [Regulamento (CE) n.º 65/2004 da Comissão (
+Número de identificação do aditivo para a alimentação animal tal como atualmente autorizado: …
+
+Autorização existente ao abrigo da legislação em matéria de OGM
+
+Identificador único [Regulamento (CE) n.º 65/2004 da Comissão (
 
 3
 
-)] (sempre que adequado):
+)] (sempre que adequado): …
 
-…
+Foi concedida uma autorização em conformidade com o disposto no Regulamento (CE) n.º 1829/2003 do Parlamento Europeu e do Conselho?
 
- Quer os pormenores sobre qualquer autorização concedida em conformidade com o Regulamento (CE) n.º 1829/2003 do Parlamento Europeu e do Conselho (
+□ Sim
 
-4
+□ Não
 
-):
+Está pendente algum pedido de autorização nos termos do Regulamento (CE) n.º 1829/2003 do Parlamento Europeu e do Conselho?
 
-…
+□ Sim
 
- Quer os pormenores de qualquer pedido de autorização pendente ao abrigo do Regulamento (CE) n.º 1829/2003:
+□ Não
 
-…
+**III. AMOSTRAS DE REFERÊNCIA**
 
-**1.2. Condições de utilização**
+Número de amostra do Laboratório Comunitário de Referência (LCR) (se aplicável): …
 
-**1.2.1. Utilização em alimentos completos para animais**
+**IV. DADOS ADMINISTRATIVOS**
 
-Espécie ou categoria animal:
+**1. Dados administrativos do requerente**
 
-…
+Nome do requerente (a conservar como nome do detentor da autorização, se aplicável): …
 
-…
+Endereço de correio eletrónico: …
 
-Idade ou peso máximos:
+Número de telefone: …
 
-…
+Sítio Web: …
 
-…
+Endereço: …
 
-Dose mínima (se adequado): mg ou unidades de actividade (
+Código postal: …
 
-5
+País: …
 
-) ou unidades formadoras de colónias (UFC) ou ml/kg de alimento completo para animais com um teor de humidade de 12 %
+**2. Dados de contacto do representante do requerente na UE (se necessário)**
 
-…
+Nome do representante na UE: …
 
-…
+Endereço de correio eletrónico: …
 
-Dose máxima (se adequado): mg ou unidades de actividade ou UFC ou ml/kg de alimento completo para animais com teor de humidade de 12 %
+Número de telefone: …
 
-…
+Sítio Web: …
 
-…
+Endereço: …
 
-Para alimentos líquidos para animais as doses mínimas e máximas podem ser expressas por litro.
+Código postal: …
 
-**1.2.2. Utilização em água**
+País: …
 
-Dose mínima (se adequado): mg ou unidades de actividade ou UFC ou ml/l de água
+**3. Dados de contacto da pessoa de contacto ou pessoa responsável pelo processo**
 
-…
+Nome da pessoa de contacto/pessoa responsável: …
 
-…
+Nome da entidade/organização: …
 
-Dose máxima (se adequado): mg ou unidades de actividade ou UFC ou ml/l de água
+Endereço de correio eletrónico: …
 
-…
+Número de telefone: …
 
-…
+Sítio Web: …
 
-**1.2.3. Condições especiais de utilização (se adequadas)**
+Endereço: …
 
-Espécie ou categoria animal:
+Código postal: …
 
-…
-
-…
-
-Idade máxima:
-
-…
-
-…
-
-Dose mínima (se adequado): mg ou unidades de actividade ou UFC/Kg de alimentos complementares para animais com teor de humidade de 12 %
-
-…
-
-…
-
-Dose máxima (se adequado): mg ou unidades de actividade ou UFC/Kg de alimentos complementares para animais com teor de humidade de 12 %
-
-…
-
-…
-
-Para alimentos líquidos para animais as doses mínimas e máximas podem ser expressas por litro.
-
-Condições ou restrições de utilização (se adequado):
-
-…
-
-…
-
-…
-
-Condições ou restrições específicas de manuseamento (se adequado):
-
-…
-
-…
-
-…
-
-…
-
-Limite máximo de resíduos (se adequado):
-
-Espécie ou categoria animal:
-
-…
-
-…
-
-Resíduo marcador:
-
-…
-
-…
-
-Tecidos ou produtos-alvo:
-
-…
-
-…
-
-…
-
-Resíduos máximos em tecidos ou produtos (μg/kg):
-
-…
-
-…
-
-…
-
-Intervalo de segurança:
-
-…
-
-**1.3. Amostras de referência**
-
-Número de amostra do Laboratório Comunitário de Referência (LCR) (se aplicável):
-
-…
-
-Número/código do lote:
-
-…
-
-Data de fabrico:
-
-…
-
-Data do termo de validade:
-
-…
-
-Concentração:
-
-…
-
-Peso:
-
-…
-
-Descrição física:
-
-…
-
-Descrição dos contentores:
-
-…
-
-Requisitos de armazenamento:
-
-…
-
-**1.4. Modificação solicitada (quando necessário)**
-
-…
-
-…
-
-…
-
-…
-
-A cópia deste pedido foi enviada directamente com o processo à Autoridade e ao LCR com as amostras de referência.
-
-Assinatura …
-
-**1.5. Anexos**
-
-□ Processo completo;
-
-□ Resumo do processo em conformidade com artigo 7.º, n.º 3, alínea h), do Regulamento (CE) n.º 1831/2003;
-
-□ Resumo científico do processo;
-
-□ Todas a informação relativa à notificação dos estudos, em conformidade com o artigo 32.º-B do Regulamento (CE) n.º 178/2002;
-
-□ Pedido de confidencialidade em conformidade com o artigo 18.º do Regulamento (CE) n.º 1831/2003;
-
-□ Cópia dos dados administrativos do(s) requerente(s);
-
-□ Três amostras do aditivo destinado à alimentação animal para o LCR, em conformidade com o artigo 7.º, n.º 3, alínea f), do Regulamento (CE) n.º 1831/2003;
-
-□ Para o LCR: ficha de segurança para o material;
-
-□ Para o LCR: certificado de identificação e análise; e
-
-□ Confirmação do pagamento da taxa ao LCR [artigo 4.º do Regulamento (CE) n.º 378/2005 (
-
-6
-
-)].
-
-Preencher as partes adequadas do formulário e suprimir as que não são relevantes. O formulário de pedido original (com os restantes anexos solicitados) é enviado directamente para a Comissão Europeia.
-
-**2. DADOS ADMINISTRATIVOS DO(S) REQUERENTE(S)**
-
-Pormenores de contacto para apresentar um pedido de autorização de um aditivo destinado à alimentação animal ao abrigo do Regulamento (CE) n.º 1831/2003
-
-1. Empresa ou pessoa requerente
-
-a) Nome da empresa ou pessoa requerente
-
-b) Endereço (rua, número, código postal, cidade, país)
-
-c) Telefone
-
-d) Fax
-
-e) Correio electrónico (se disponível)
-
-2. Pessoa de contacto (para toda a correspondência com a Comissão, a Autoridade e o LCR)
-
-a) Nome da pessoa de contacto
-
-b) Cargo
-
-c) Endereço (rua, número, código postal, cidade e país)
-
-d) Telefone
-
-e) Fax
-
-f) Correio electrónico (se disponível)
+País: …

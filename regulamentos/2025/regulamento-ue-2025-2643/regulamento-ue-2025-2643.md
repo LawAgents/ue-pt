@@ -7,10 +7,12 @@ number: "2025/2643"
 year: 2025
 date: 2025-12-16
 status: "em vigor"
-text_version: "original sem consolidação"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32025R2643"
+text_version: "consolidado"
+last_amended: 2025-12-29
+consolidated_celex: "02025R2643-20251229"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02025R2643-20251229"
 eli: "http://data.europa.eu/eli/reg/2025/2643/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-20
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 ---
 
@@ -20,23 +22,20 @@ Este ato está dividido em partes. Cada parte é um ficheiro; os números de art
 
 | parte | caminho | primeiro artigo | último artigo |
 |---|---|---|---|
-| Considerandos, Considerando 1 a Considerando 65 | regulamentos/2025/regulamento-ue-2025-2643/regulamento-ue-2025-2643-considerandos-considerando-1-a-considerando-65.md |  |  |
-| Considerandos, Considerando 66 a Capítulo I | regulamentos/2025/regulamento-ue-2025-2643/regulamento-ue-2025-2643-considerandos-considerando-66-a-capitulo-i.md | 1.º | 3.º |
-| Capítulo II | regulamentos/2025/regulamento-ue-2025-2643/regulamento-ue-2025-2643-capitulo-ii.md | 4.º | 21.º |
+| Capítulo I a Capítulo II | regulamentos/2025/regulamento-ue-2025-2643/regulamento-ue-2025-2643-capitulo-i-a-capitulo-ii.md | 1.º | 21.º |
 | Capítulo III a Capítulo VI | regulamentos/2025/regulamento-ue-2025-2643/regulamento-ue-2025-2643-capitulo-iii-a-capitulo-vi.md | 22.º | 51.º |
 | Capítulo VII, Secção 1 a Secção 4 | regulamentos/2025/regulamento-ue-2025-2643/regulamento-ue-2025-2643-capitulo-vii-seccao-1-a-seccao-4.md | 52.º | 71.º |
 | Capítulo VII, Secção 5 a Assinatura | regulamentos/2025/regulamento-ue-2025-2643/regulamento-ue-2025-2643-capitulo-vii-seccao-5-a-assinatura.md | 72.º | 86.º |
 
 ## Estrutura
 
-- Considerandos (regulamento-ue-2025-2643-considerandos-considerando-1-a-considerando-65.md)
-- Capítulo I — DISPOSIÇÕES GERAIS (regulamento-ue-2025-2643-considerandos-considerando-66-a-capitulo-i.md)
-- Capítulo II — O PROGRAMA (regulamento-ue-2025-2643-capitulo-ii.md)
-  - Secção 1 — DISPOSIÇÕES GERAIS APLICÁVEIS AO PROGRAMA (regulamento-ue-2025-2643-capitulo-ii.md)
-  - Secção 2 — AÇÕES ELEGÍVEIS (regulamento-ue-2025-2643-capitulo-ii.md)
-  - Secção 3 — FUNDO PARA ACELERAR A TRANSFORMAÇÃO DAS CADEIAS DE ABASTECIMENTO DE DEFESA (FAST) (regulamento-ue-2025-2643-capitulo-ii.md)
-  - Secção 4 — CONTRATAÇÃO (regulamento-ue-2025-2643-capitulo-ii.md)
-  - Secção 5 — CRITÉRIOS DE CONCESSÃO E PROGRAMAS DE TRABALHO (regulamento-ue-2025-2643-capitulo-ii.md)
+- Capítulo I — DISPOSIÇÕES GERAIS (regulamento-ue-2025-2643-capitulo-i-a-capitulo-ii.md)
+- Capítulo II — O PROGRAMA (regulamento-ue-2025-2643-capitulo-i-a-capitulo-ii.md)
+  - Secção 1 — DISPOSIÇÕES GERAIS APLICÁVEIS AO PROGRAMA (regulamento-ue-2025-2643-capitulo-i-a-capitulo-ii.md)
+  - Secção 2 — AÇÕES ELEGÍVEIS (regulamento-ue-2025-2643-capitulo-i-a-capitulo-ii.md)
+  - Secção 3 — FUNDO PARA ACELERAR A TRANSFORMAÇÃO DAS CADEIAS DE ABASTECIMENTO DE DEFESA (FAST) (regulamento-ue-2025-2643-capitulo-i-a-capitulo-ii.md)
+  - Secção 4 — CONTRATAÇÃO (regulamento-ue-2025-2643-capitulo-i-a-capitulo-ii.md)
+  - Secção 5 — CRITÉRIOS DE CONCESSÃO E PROGRAMAS DE TRABALHO (regulamento-ue-2025-2643-capitulo-i-a-capitulo-ii.md)
 - Capítulo III — O INSTRUMENTO DE APOIO À UCRÂNIA (regulamento-ue-2025-2643-capitulo-iii-a-capitulo-vi.md)
   - Secção 1 — DISPOSIÇÕES GERAIS APLICÁVEIS AO INSTRUMENTO DE APOIO À UCRÂNIA (regulamento-ue-2025-2643-capitulo-iii-a-capitulo-vi.md)
   - Secção 2 — AÇÕES ELEGÍVEIS (regulamento-ue-2025-2643-capitulo-iii-a-capitulo-vi.md)

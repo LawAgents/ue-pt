@@ -1,28 +1,180 @@
 ---
-id: "regulamento-ue-2025-2643-capitulo-ii"
+id: "regulamento-ue-2025-2643-capitulo-i-a-capitulo-ii"
 celex: "32025R2643"
-title: "Regulamento (UE) 2025/2643 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2025, que estabelece o Programa da Indústria de Defesa Europeia e um regime de medidas para assegurar a disponibilidade e o aprovisionamento atempados de produtos de defesa («Regulamento EDIP») (Texto relevante para efeitos do EEE) — Capítulo II"
+title: "Regulamento (UE) 2025/2643 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2025, que estabelece o Programa da Indústria de Defesa Europeia e um regime de medidas para assegurar a disponibilidade e o aprovisionamento atempados de produtos de defesa («Regulamento EDIP») (Texto relevante para efeitos do EEE) — Capítulo I a Capítulo II"
 type: "Regulamento"
 number: "2025/2643"
 year: 2025
 date: 2025-12-16
 status: "em vigor"
-text_version: "original sem consolidação"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32025R2643"
+text_version: "consolidado"
+last_amended: 2025-12-29
+consolidated_celex: "02025R2643-20251229"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02025R2643-20251229"
 eli: "http://data.europa.eu/eli/reg/2025/2643/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-20
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2025-2643"
-part: "Capítulo II"
+part: "Capítulo I a Capítulo II"
 ---
 
-# Regulamento (UE) 2025/2643 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2025, que estabelece o Programa da Indústria de Defesa Europeia e um regime de medidas para assegurar a disponibilidade e o aprovisionamento atempados de produtos de defesa («Regulamento EDIP») (Texto relevante para efeitos do EEE) — Capítulo II
+# Regulamento (UE) 2025/2643 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2025, que estabelece o Programa da Indústria de Defesa Europeia e um regime de medidas para assegurar a disponibilidade e o aprovisionamento atempados de produtos de defesa («Regulamento EDIP») (Texto relevante para efeitos do EEE) — Capítulo I a Capítulo II
+
+## Capítulo I — DISPOSIÇÕES GERAIS
+
+### Artigo 1.º
+
+Objetivos gerais e objeto
+
+1. O presente regulamento visa reforçar a liderança tecnológica, a inovação, a prontidão, a competitividade a longo prazo, a resiliência, a integração e a preparação da base tecnológica e industrial de defesa europeia (BTIDE), assegurando a disponibilidade e o fornecimento atempados de produtos de defesa e contribuindo para a recuperação, reconstrução e modernização da base tecnológica e industrial de defesa ucraniana («BTID ucraniana»).
+
+2. O presente regulamento estabelece um orçamento para o período de 2025 a 2027 e o seguinte:
+
+1) O Programa da Indústria de Defesa Europeia («Programa»), que inclui medidas para reforçar a competitividade, resposta e capacidade da BTIDE, conforme estabelecido no capítulo II;
+
+2) O Instrumento de Apoio à Ucrânia, um programa de cooperação com a Ucrânia com vista à recuperação, reconstrução e modernização da BTID ucraniana, tendo em conta a eventual futura integração da BTID ucraniana na BTIDE, conforme estabelecido no capítulo III;
+
+3) Um regime jurídico para os Projetos Europeus de Defesa de Interesse Comum (EDPCI), conforme estabelecido no capítulo IV;
+
+4) Um Mecanismo de Vendas Militares Europeu, conforme estabelecido no capítulo V;
+
+5) Um regime jurídico para as Estruturas para Programas de Armamento Europeus (SEAP), conforme estabelecido no capítulo VI;
+
+6) Um regime jurídico para preparar e dar resposta ao impacto das crises de aprovisionamento no mercado interno, conforme estabelecido no capítulo VII, que se destina a assegurar:
+
+a) A segurança do aprovisionamento de produtos relevantes em situação de crise; e
+
+b) O bom funcionamento do mercado interno dos produtos de defesa, nomeadamente evitando o aparecimento de obstáculos.
+
+3. O presente regulamento aplica-se sem prejuízo do facto de a segurança nacional ser da exclusiva responsabilidade de cada Estado-Membro, conforme previsto no artigo 4.º, n.º 2, do Tratado da União Europeia (TUE), e do direito de cada Estado-Membro a proteger os interesses essenciais da sua segurança, nos termos do artigo 346.º do Tratado sobre o Funcionamento da União Europeia (TFUE).
+
+### Artigo 2.º
+
+Definições
+
+Para efeitos do presente regulamento, entende-se por:
+
+1) «Acordo prévio de aquisição», um contrato público com um ou mais operadores económicos que visa apoiar o rápido desenvolvimento ou a rápida produção de um produto e por força do qual o direito de adquirir um número específico de produtos, num determinado prazo e a um determinado preço, está sujeito ao pré-financiamento de parte dos custos iniciais suportados pelos operadores económicos em causa; embora seja juridicamente vinculativo para as autoridades adjudicantes participantes e para o contratante, um acordo prévio de aquisição tem ainda de ser executado através da celebração de contratos com os contratantes em causa;
+
+2) «Entidade de outro país terceiro», uma entidade jurídica estabelecida num país terceiro não associado que não a Ucrânia ou, caso esteja estabelecida na União, na Ucrânia ou num país associado, mas que tem as suas estruturas de gestão executiva num país terceiro não associado que não a Ucrânia;
+
+3) «Países associados», os membros da Associação Europeia de Comércio Livre que são membros do Espaço Económico Europeu e que aplicam o presente regulamento em conformidade com o Acordo sobre o Espaço Económico Europeu;
+
+4) «Estrangulamento», um ponto de congestionamento num sistema de produção que interrompe ou atrasa gravemente a produção;
+
+5) «Operação de financiamento misto», uma ação apoiada pelo orçamento da União, inclusive no âmbito de um mecanismo ou plataforma de financiamento misto na aceção do artigo 2.º, ponto 6, do Regulamento Financeiro, que combina formas de apoio não reembolsáveis ou instrumentos financeiros do orçamento da União com formas de apoio reembolsáveis de instituições de desenvolvimento ou de outras instituições financeiras públicas, ou de instituições financeiras comerciais e investidores;
+
+6) «Informações classificadas», qualquer informação ou material, sob qualquer forma, cuja divulgação não autorizada possa causar prejuízos de ordem vária aos interesses da União, ou aos de um ou mais Estados-Membros, e que ostente uma marca de classificação da UE ou uma marca de classificação correspondente, conforme previsto no Acordo entre os Estados-Membros da União Europeia, reunidos no Conselho, sobre a proteção das informações classificadas trocadas no interesse da União Europeia (
+
+1
+
+);
+
+7) «Autoridades adjudicantes», as autoridades adjudicantes na aceção do artigo 2.º, n.º 1, ponto 1, da Diretiva 2014/24/UE do Parlamento Europeu e do Conselho (
+
+2
+
+) e do artigo 3.º, n.º 1, da Diretiva 2014/25/UE do Parlamento Europeu e do Conselho (
+
+3
+
+);
+
+8) «Controlo», a capacidade de exercer influência decisiva sobre uma entidade jurídica, quer diretamente, quer indiretamente, através de uma ou várias entidades jurídicas intermediárias;
+
+9) «Produtos relevantes em situação de crise», os produtos de defesa, ou os seus componentes ou matérias-primas, ou quaisquer produtos ou serviços críticos para a sua produção, cuja disponibilidade é indispensável para assegurar o bom funcionamento do mercado interno e das suas cadeias de abastecimento e que têm de ser garantidos para responder a uma crise de aprovisionamento.
+
+10) «Ação de inovação para a defesa», uma ação que consiste essencialmente em atividades que visam diretamente a elaboração de planos e modalidades ou conceções para produtos, processos ou serviços de defesa novos, alterados ou melhorados, podendo incluir a prototipagem, o ensaio, a demonstração, a realização de projetos-piloto, a validação de produtos em larga escala e a primeira aplicação comercial;
+
+11) «Produtos de defesa», quaisquer produtos relacionados com a defesa a que se refere o anexo da Diretiva 2009/43/CE, bem como obras, fornecimentos e serviços diretamente relacionados com esses produtos em relação a um ou a todos os elementos do seu ciclo de vida, na aceção do artigo 2.º, alínea c), da Diretiva 2009/81/CE;
+
+12) «Gestão dinâmica da disponibilidade», o fornecimento de produtos de defesa em tempo útil, no local acordado e nos níveis de disponibilidade acordados, bem como a gestão dos riscos de disponibilidade que possam concretizar-se sob a forma de escassez do produto de defesa em causa; neste contexto, «disponibilidade» é a capacidade de o produto de defesa funcionar sem falhas sob condições definidas e estar pronto a ser utilizado, sempre que necessário;
+
+13) «Estrutura de gestão executiva», um órgão de uma entidade jurídica designado nos termos do direito nacional que, se for caso disso, presta contas ao diretor executivo, com poderes para definir a estratégia, os objetivos e a direção global da entidade jurídica, e que supervisiona e monitoriza o processo de tomada de decisões de gestão da entidade jurídica;
+
+14) «Informação nova», dados, conhecimento ou informações, independentemente da sua forma ou natureza, gerados no âmbito de uma determinada ação ao abrigo do presente regulamento;
+
+15) «Prazo de conclusão», o período de tempo decorrido entre a receção da nota de encomenda e a conclusão da encomenda pelo fabricante;
+
+16) «Entidade jurídica», uma pessoa coletiva, constituída e reconhecida como tal nos termos do direito da União, do direito nacional ou do direito internacional, dotada de personalidade jurídica e com capacidade para agir em nome próprio, exercer direitos e estar sujeita a obrigações, ou uma entidade sem personalidade jurídica a que se refere o artigo 200.º, n.º 2, alínea c), do Regulamento Financeiro;
+
+17) «Ciclo de vida», todas as possíveis etapas sucessivas de um produto, desde a investigação e desenvolvimento à desativação e eliminação;
+
+18) «Manutenção», todas as ações empreendidas para assegurar a prontidão e a capacidade operacional de um produto de defesa, em especial para que o equipamento se mantenha ou volte a estar nas condições especificadas até ao final da sua utilização, nomeadamente a prontidão para missões, a longevidade e as atualizações, a personalização e a especialização, a inspeção, a reforma, o ensaio, a revisão, as modificações, a classificação em função do estado de funcionamento, a reparação, a recuperação, o recondicionamento, a reabilitação, o aproveitamento de salvados e a canibalização;
+
+19) «Empresa de média capitalização», uma empresa que não é uma PME e que emprega, no máximo, 3 000 pessoas, sendo o cálculo dos efetivos efetuado nos termos dos artigos 3.º a 6.º do anexo da Recomendação 2003/361/CE da Comissão (
+
+4
+
+);
+
+20) «Entidade de um país terceiro não associado», uma entidade jurídica estabelecida num país terceiro não associado ou, caso esteja estabelecida na União ou num país associado, que tem as suas estruturas de gestão executiva num país terceiro não associado;
+
+21) «Custos não recorrentes», os custos que ocorrem uma única vez ou em intervalos irregulares, em especial os custos de conceção, de desenvolvimento e de investimento necessários para a produção ou a manutenção de produtos de defesa ou para a reserva de capacidades de fabrico;
+
+22) «Acordo de compra», qualquer acordo contratual entre, por um lado, pelo menos três Estados-Membros e, consoante o caso, países associados ou a Ucrânia, e, por outro, pelo menos um fabricante de produtos de defesa, que inclua um compromisso por parte dos Estados-Membros e, consoante o caso, de países associados ou da Ucrânia de procederem à contratação de uma determinada quantidade de produtos de defesa durante um determinado período, ou um compromisso por parte do fabricante de produtos de defesa de dar aos Estados-Membros e, consoante o caso, aos países associados ou à Ucrânia a opção de procederem a tal contratação;
+
+23) «Entidade de origem», a instituição, órgão ou organismo da União, o Estado-Membro ou uma entidade estabelecida ao abrigo do presente regulamento sob cuja autoridade foram geradas informações classificadas;
+
+24) «Agente responsável pela contratação», uma autoridade adjudicante estabelecida num Estado-Membro ou num país associado, uma Estrutura para Programas de Armamento Europeus (SEAP), a Agência Europeia de Defesa (AED) ou uma organização internacional designada por Estados-Membros, por países associados, pela Ucrânia ou por uma SEAP para realizar uma contratação conjunta em seu nome;
+
+25) «Matéria-prima», uma matéria-prima na aceção do artigo 2.º, ponto 1, do Regulamento (UE) 2024/1252 do Parlamento Europeu e do Conselho (
+
+5
+
+);
+
+26) «Resultados», quaisquer efeitos, tangíveis ou intangíveis, de uma determinada ação, tais como dados, conhecimento ou informações, independentemente da sua forma ou natureza e de serem ou não passíveis de proteção, bem como quaisquer direitos a eles associados, incluindo os direitos de propriedade intelectual;
+
+27) «Selo de excelência», um rótulo de qualidade que indica que uma proposta apresentada no âmbito de um convite à apresentação de propostas ao abrigo do Programa ou do Instrumento de Apoio à Ucrânia passou todos os limiares de avaliação estabelecidos no programa de trabalho, mas não pôde ser financiada devido à falta de orçamento disponível para esse convite à apresentação de propostas no programa de trabalho, podendo beneficiar de apoio de outras fontes de financiamento da União ou nacionais;
+
+28) «Informações sensíveis», informações e dados não classificados que devam ser protegidos contra o acesso ou a divulgação não autorizados por força de obrigações definidas no direito da União ou no direito nacional, consoante o caso, ou a fim de proteger a privacidade ou a segurança de uma pessoa singular ou coletiva;
+
+29) «Pequenas e médias empresas» (PME), as pequenas e médias empresas na aceção do artigo 2.º do anexo da Recomendação 2003/361/CE;
+
+30) «Pequena empresa de média capitalização», na aceção que lhe é atribuída no anexo da Recomendação (UE) 2025/1099 da Comissão (
+
+6
+
+);
+
+31) «Subcontratante», um operador económico proposto por um candidato, proponente ou contratante para executar tarefas ou serviços específicos sob a supervisão do contratante principal, contribuindo para a conceção ou o fabrico de um produto de defesa, que não sejam disponibilizados pelos fornecedores para executar o contrato, ao qual são atribuídos pelo menos 15 % do valor do contrato e que necessita de acesso a informações classificadas para a execução desse contrato; para efeitos da presente definição, entende-se por «fornecedor» um operador económico que entrega componentes de conceção ou produção própria ao contratante.
+
+### Artigo 3.º
+
+Orçamento
+
+1. O enquadramento financeiro para a execução do Programa durante o período compreendido entre 30 de dezembro de 2025 e 31 de dezembro de 2027 é composto por:
+
+a) 1 200 000 000 EUR a preços correntes; e
+
+b) Contribuições suplementares nos termos do artigo 5.º.
+
+2. O enquadramento financeiro para a execução do Instrumento de Apoio à Ucrânia durante o período compreendido entre 30 de dezembro de 2025 e 31 de dezembro de 2027 é composto por:
+
+a) 300 000 000 EUR a preços correntes; e
+
+b) Contribuições suplementares, nos termos do artigo 23.º, na medida em que sejam objeto de afetação.
+
+3. O financiamento da União ao abrigo do presente regulamento cobre apenas os custos necessários para a consecução dos objetivos do Programa e do Instrumento de Apoio à Ucrânia. Por conseguinte, o financiamento da União ao abrigo do Programa e do Instrumento de Apoio à Ucrânia não cobre os custos de aquisição e de manutenção de produtos de defesa para fins militares ou de defesa, nomeadamente no contexto da criação, gestão e manutenção de reservas para a prontidão industrial da defesa a que se refere o artigo 38.º («reservas para a prontidão industrial da defesa»). O financiamento da União ao abrigo do presente regulamento pode cobrir os custos incorridos no contexto da aquisição ou da manutenção desse tipo de produtos sempre que esses custos sejam necessários para o reforço da competitividade da BTIDE ou para a recuperação, reconstrução e modernização da BTID ucraniana, em especial os custos não recorrentes.
+
+4. Pelo menos 15 % do enquadramento financeiro a que se refere o n.º 1, alínea a), do presente artigo são atribuídos às ações a que se refere o artigo 11.º. Pelo menos 30 % desse enquadramento financeiro é atribuído às ações a que se refere o artigo 12.º. Até 25 % desse enquadramento financeiro pode ser atribuído às ações a que se refere o artigo 35.º.
+
+5. A fim de dar resposta a situações imprevistas ou a novos desenvolvimentos e necessidades, a Comissão pode transferir os montantes a que se referem os n.ºs 1 e 2 do presente artigo entre o Programa e o Instrumento de Apoio à Ucrânia, nos termos do Regulamento Financeiro.
+
+6. Até 3,5 % do montante a que se referem os n.ºs 1 e 2 do presente artigo podem ser utilizados para prestar assistência técnica e administrativa para a execução do Programa e do Instrumento de Apoio à Ucrânia, designadamente para atividades de preparação, monitorização, controlo, auditoria e avaliação, incluindo investigações de preços e sistemas e plataformas informáticos institucionais, e todos os outros tipos de assistência técnica e administrativa ou despesas relacionadas com o pessoal incorridas pela Comissão para a gestão do Programa e do Instrumento de Apoio à Ucrânia.
+
+7. As autorizações orçamentais correspondentes a atividades cuja execução se prolongue por vários exercícios financeiros podem ser repartidas em parcelas anuais, ao longo de vários anos.
+
+8. Caso se revele necessário para permitir a gestão de ações não concluídas até 31 de dezembro de 2027, podem ser inscritas dotações no orçamento da União até 2033 de modo a cobrir as despesas necessárias para cumprir os objetivos estabelecidos no artigo 4.º para o Programa ou, consoante o caso, no artigo 22.º para o Instrumento de Apoio à Ucrânia, a fim de permitir a gestão de ações não concluídas até ao final do Programa ou do Instrumento de Apoio à Ucrânia e de cobrir as despesas relacionadas com atividades e serviços operacionais críticos.
 
 ## Capítulo II — O PROGRAMA
 
 ### Secção 1 — DISPOSIÇÕES GERAIS APLICÁVEIS AO PROGRAMA
 
-#### Artigo 4.º — Objetivos
+#### Artigo 4.º
+
+Objetivos
 
 1. O Programa visa aumentar a competitividade, resiliência e prontidão da BTIDE, iniciando e acelerando a adaptação da indústria às alterações estruturais impostas pela evolução do ambiente de segurança. Em especial, o Programa visa o seguinte:
 
@@ -36,7 +188,9 @@ c) Melhorar a segurança do aprovisionamento e a resiliência da BTIDE, apoiando
 
 3. O Programa é coerente com a cooperação dos Estados-Membros no âmbito da cooperação estruturada permanente, das iniciativas e projetos da AED e da assistência civil e militar da União à Ucrânia. O Programa tem devidamente em conta as atividades pertinentes desenvolvidas pela Organização do Tratado do Atlântico Norte (OTAN) e outros parceiros, sempre que essas atividades sirvam os interesses da União em matéria de segurança e defesa.
 
-#### Artigo 5.º — Recursos financeiros suplementares
+#### Artigo 5.º
+
+Recursos financeiros suplementares
 
 1. Os Estados-Membros, as instituições, órgãos e organismos da União, os países terceiros, as organizações internacionais, as instituições financeiras internacionais ou outros terceiros podem conceder contribuições financeiras suplementares ao Programa, inclusive ao Fundo para Acelerar a Transformação das Cadeias de Abastecimento de Defesa (FAST) a que se refere o artigo 14.º do presente regulamento, nos termos do artigo 211.º, n.º 2, do Regulamento Financeiro. Essas contribuições financeiras constituem receitas afetadas externas na aceção do artigo 21.º, n.º 2, alíneas a), d) ou e), ou do artigo 21.º, n.º 5, do Regulamento Financeiro.
 
@@ -44,7 +198,11 @@ c) Melhorar a segurança do aprovisionamento e a resiliência da BTIDE, apoiando
 
 Em derrogação do artigo 5.º, n.º 2, do artigo 18.º, n.º 4, alínea d), e do artigo 19.º, n.º 3, alínea d), e do anexo V, critério 2.4, do Regulamento (UE) 2021/241, o princípio de «não prejudicar significativamente» não se aplica às contribuições dos Estados-Membros apoiadas pelo Mecanismo de Recuperação e Resiliência, desde que o Estado-Membro em causa justifique, no acordo de contribuição relevante celebrado com a Comissão, que não é viável nem adequado assegurar que o tipo de atividades a apoiar ao abrigo do presente regulamento cumpra o princípio de «não prejudicar significativamente».
 
-3. Quaisquer montantes suplementares recebidos ao abrigo de acordos bilaterais ou multilaterais celebrados nos termos do artigo 17.º do Regulamento (UE) 2025/1106 do Conselho (38) constituem receitas afetadas externas na aceção do artigo 21.º, n.º 5, do Regulamento Financeiro e são utilizados para o Programa em conformidade com as regras do presente regulamento.
+3. Quaisquer montantes suplementares recebidos ao abrigo de acordos bilaterais ou multilaterais celebrados nos termos do artigo 17.º do Regulamento (UE) 2025/1106 do Conselho (
+
+7
+
+) constituem receitas afetadas externas na aceção do artigo 21.º, n.º 5, do Regulamento Financeiro e são utilizados para o Programa em conformidade com as regras do presente regulamento.
 
 4. Os recursos alocados aos Estados-Membros em regime de gestão partilhada podem, a pedido dos Estados-Membros em causa, ser transferidos para o Programa, nas condições estabelecidas no Regulamento (UE) 2021/1060. A Comissão executa esses recursos diretamente, nos termos do artigo 62.º, n.º 1, primeiro parágrafo, alínea a), do Regulamento Financeiro, ou indiretamente, nos termos da alínea c) do mesmo parágrafo. Esses recursos são utilizados em benefício do Estado-Membro em causa.
 
@@ -52,7 +210,9 @@ Em derrogação do artigo 5.º, n.º 2, do artigo 18.º, n.º 4, alínea d), e d
 
 6. Caso a Comissão não tenha assumido um compromisso jurídico ao abrigo de um regime de gestão direta ou indireta relativamente aos recursos transferidos nos termos do n.º 4 do presente artigo, e o mais tardar até 31 de dezembro de 2028, os recursos não afetados correspondentes podem ser transferidos de volta para um ou vários dos respetivos programas de origem, a pedido do Estado-Membro em causa, em conformidade com as condições estabelecidas no Regulamento (UE) 2021/1060.
 
-#### Artigo 6.º — Financiamento alternativo, combinado e cumulativo
+#### Artigo 6.º
+
+Financiamento alternativo, combinado e cumulativo
 
 1. O Programa é executado em sinergia com outros programas da União. Uma ação que tenha recebido uma contribuição ao abrigo de outro programa da União pode receber igualmente uma contribuição ao abrigo do Programa, desde que essas contribuições não cubram os mesmos custos. As regras do programa da União em causa aplicam-se à contribuição correspondente, ou um único conjunto de regras de qualquer um dos programas contribuintes da União pode aplicar-se a todas as contribuições, podendo ser celebrado um único compromisso jurídico. O apoio cumulativo proveniente do orçamento da União não pode exceder o total dos custos elegíveis da ação e pode ser calculado de modo proporcional, em conformidade com os documentos que estabelecem as condições do apoio.
 
@@ -66,7 +226,9 @@ c) Não serem financiadas no âmbito desse convite à apresentação de proposta
 
 3. Nos termos das disposições aplicáveis do Regulamento (UE) 2021/1060, o Fundo Europeu de Desenvolvimento Regional (FEDER) ou o Fundo Social Europeu Mais (FSE+) podem apoiar propostas apresentadas na sequência de um convite à apresentação de propostas ao abrigo do Programa que tenham sido certificadas com um selo de excelência.
 
-#### Artigo 7.º — Execução e formas de financiamento da União
+#### Artigo 7.º
+
+Execução e formas de financiamento da União
 
 1. O Programa é executado em regime de gestão direta, nos termos do Regulamento Financeiro, ou em regime de gestão indireta pelas entidades a que se refere o artigo 62.º, n.º 1, alínea c), do Regulamento Financeiro.
 
@@ -76,11 +238,15 @@ c) Não serem financiadas no âmbito desse convite à apresentação de proposta
 
 4. Em derrogação do artigo 196.º, n.º 2, do Regulamento Financeiro, as contribuições financeiras podem, se pertinente e necessário para a realização de uma ação, abranger ações iniciadas e custos incorridos antes da data de apresentação da proposta relativa a essas ações, desde que tais ações não tenham tido início antes de 5 de março de 2024 e não tenham sido concluídas antes da assinatura da convenção de subvenção.
 
-#### Artigo 8.º — Países terceiros associados ao Programa
+#### Artigo 8.º
+
+Países terceiros associados ao Programa
 
 O Programa está aberto à participação dos países associados, em conformidade com as condições estabelecidas no Acordo sobre o Espaço Económico Europeu.
 
-#### Artigo 9.º — Entidades jurídicas elegíveis
+#### Artigo 9.º
+
+Entidades jurídicas elegíveis
 
 1. Apenas as entidades jurídicas estabelecidas na União ou num país associado e que tenham as suas estruturas de gestão executiva na União ou num país associado são elegíveis para receber financiamento da União ao abrigo do presente regulamento.
 
@@ -92,7 +258,11 @@ O Programa está aberto à participação dos países associados, em conformidad
 
 5. Os destinatários do financiamento da União ao abrigo do Programa não podem estar sujeitos ao controlo por um país terceiro não associado ou por uma entidade de um país terceiro não associado.
 
-6. Em derrogação do n.º 5 do presente artigo, uma entidade jurídica estabelecida na União ou num país associado e controlada por um país terceiro não associado ou por uma entidade de um país terceiro não associado é elegível para ser destinatária de financiamento da União se forem disponibilizadas à Comissão garantias aprovadas em conformidade com os procedimentos nacionais do Estado-Membro ou do país associado em que esteja estabelecida, como sejam as medidas adequadas relativas às análises, na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2019/452 do Parlamento Europeu e do Conselho (39).
+6. Em derrogação do n.º 5 do presente artigo, uma entidade jurídica estabelecida na União ou num país associado e controlada por um país terceiro não associado ou por uma entidade de um país terceiro não associado é elegível para ser destinatária de financiamento da União se forem disponibilizadas à Comissão garantias aprovadas em conformidade com os procedimentos nacionais do Estado-Membro ou do país associado em que esteja estabelecida, como sejam as medidas adequadas relativas às análises, na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2019/452 do Parlamento Europeu e do Conselho (
+
+8
+
+).
 
 As garantias a que se refere o primeiro parágrafo do presente número devem permitir assegurar que a participação de uma entidade jurídica a que se refere esse primeiro parágrafo numa ação não viole os interesses da União e dos seus Estados-Membros em matéria de segurança e defesa, conforme estabelecidos no âmbito da PESC, por força do título V do TUE, nomeadamente o respeito pelo princípio das relações de boa vizinhança, nem os objetivos estabelecidos no artigo 4.º do presente regulamento. Essas garantias devem atestar em especial que, para efeitos de uma ação, foram tomadas medidas destinadas a assegurar que:
 
@@ -126,7 +296,9 @@ d) AED.
 
 ### Secção 2 — AÇÕES ELEGÍVEIS
 
-#### Artigo 10.º — Ações elegíveis
+#### Artigo 10.º
+
+Ações elegíveis
 
 1. As ações elegíveis para financiamento ao abrigo do Programa executam os objetivos estabelecidos no artigo 4.º e podem assumir uma das seguintes formas, ou uma combinação das mesmas:
 
@@ -156,7 +328,9 @@ d) Ações ou partes das mesmas que já sejam integralmente financiadas por outr
 
 6. Sem prejuízo do artigo 5.º da Diretiva 2009/43/CE, os Estados-Membros podem publicar licenças de transferência gerais que visem a transferência para outros Estados-Membros de produtos relacionados com ações apoiadas pelo Programa.
 
-#### Artigo 11.º — Ações de contratação conjunta
+#### Artigo 11.º
+
+Ações de contratação conjunta
 
 1. As ações de contratação conjunta consistem em atividades relacionadas com a cooperação das entidades jurídicas na contratação de produtos de defesa, em qualquer momento do ciclo de vida desses produtos de defesa, inclusive para efeitos de criação, gestão e manutenção de reservas para a prontidão industrial da defesa.
 
@@ -190,7 +364,9 @@ b) Uma SEAP.
 
 10. Antes de lançar um procedimento de contratação para uma ação de contratação conjunta ao abrigo do presente regulamento, o agente responsável pela contratação informa igualmente, sempre que possível, os países associados e a Ucrânia do procedimento previsto e dá-lhes a oportunidade de lhe apresentarem um pedido fundamentado para adquirir quantidades adicionais de produtos de defesa para eles. Se tal pedido for apresentado, o contrato de contratação conjunta deve prever que as autoridades adjudicantes participantes possam reservar-se o direito de adquirirem quantidades adicionais de produtos de defesa para os países associados e para a Ucrânia.
 
-#### Artigo 12.º — Ações de reforço da indústria
+#### Artigo 12.º
+
+Ações de reforço da indústria
 
 1. As ações de reforço da indústria consistem em atividades relacionadas com a aceleração da adaptação às alterações estruturais da capacidade de produção de produtos de defesa, incluindo os seus componentes e as matérias-primas correspondentes, na medida em que se destinem ou sejam utilizados inteiramente na produção de produtos de defesa, em especial:
 
@@ -210,7 +386,9 @@ e) O ensaio, incluindo as infraestruturas necessárias e, se for caso disso, a c
 
 4. Para a produção de munições e mísseis, os destinatários de financiamento da União ou as autoridades governamentais competentes dos Estados-Membros em causa devem ter a capacidade de decidir, sem restrições impostas por países terceiros não associados ou entidades de países terceiros não associados, acerca da definição, adaptação e evolução da conceção do produto de defesa em causa, incluindo a autoridade jurídica para substituir ou remover componentes que estejam sujeitos a restrições impostas por países terceiros não associados ou entidades de países terceiros não associados, ou, em alternativa, em derrogação do artigo 10.º, n.º 5, devem ter recebido do país terceiro não associado ou entidade do país terceiro não associado em causa um compromisso juridicamente vinculativo de que obterão essa capacidade de decisão num prazo razoável proporcional à complexidade da ação em causa e, em qualquer caso, o mais tardar até 31 de dezembro de 2033.
 
-#### Artigo 13.º — Ações de apoio
+#### Artigo 13.º
+
+Ações de apoio
 
 1. As ações de apoio consistem em:
 
@@ -238,7 +416,9 @@ i) Ações de inovação para a defesa, incluindo ações de inovação para a d
 
 ### Secção 3 — FUNDO PARA ACELERAR A TRANSFORMAÇÃO DAS CADEIAS DE ABASTECIMENTO DE DEFESA (FAST)
 
-#### Artigo 14.º — Fundo para Acelerar a Transformação das Cadeias de Abastecimento de Defesa (FAST)
+#### Artigo 14.º
+
+Fundo para Acelerar a Transformação das Cadeias de Abastecimento de Defesa (FAST)
 
 1. A fim de alavancar, proteger dos riscos e acelerar os investimentos necessários para aumentar as capacidades de fabrico no setor da defesa das PME e das pequenas empresas de média capitalização que cumpram critérios equivalentes aos estabelecidos no artigo 9.º, n.º 1 e, consoante o caso, nos n.ºs 3 e 4, pode ser criada uma operação de financiamento misto que preste apoio sob a forma de dívida, de capital próprio ou de ambos, intitulada «Fundo para Acelerar a Transformação das Cadeias de Abastecimento de Defesa» (FAST, do inglês, Fund Accelerating Defence Supply Chains Transformation). Esta operação deve ser executada em conformidade com o título X do Regulamento Financeiro e com o Regulamento (UE) 2021/523.
 
@@ -256,7 +436,9 @@ c) Acelerar o investimento nos domínios do fabrico de produtos de defesa e do d
 
 ### Secção 4 — CONTRATAÇÃO
 
-#### Artigo 15.º — Contratação com apoio da Comissão
+#### Artigo 15.º
+
+Contratação com apoio da Comissão
 
 1. Nos termos do artigo 168.º do Regulamento Financeiro, os Estados-Membros podem solicitar à Comissão que:
 
@@ -292,7 +474,9 @@ c) Os países participantes declaram expressamente se decidem realizar processos
 
 12. À contratação realizada nos termos do n.º 1, alínea a), e do n.º 3 do presente artigo, aplicam-se as regras estabelecidas no artigo 10.º, n.ºs 3 e 5.
 
-#### Artigo 16.º — Aquisição antecipada de produtos de defesa
+#### Artigo 16.º
+
+Aquisição antecipada de produtos de defesa
 
 1. A contratação pública conjunta referida no artigo 15.º, n.º 1, alínea a), pode assumir a forma de acordos prévios de aquisição de produtos de defesa negociados e celebrados em nome ou por conta dos países participantes. Tais acordos podem incluir um mecanismo de pré-pagamento para a produção desses produtos em troca do direito ao resultado, e esse mecanismo não pode exceder as partes do contrato relativas aos custos não recorrentes, inclusive à reserva de capacidades de fabrico.
 
@@ -300,7 +484,9 @@ c) Os países participantes declaram expressamente se decidem realizar processos
 
 3. Caso as quantidades negociadas excedam a procura, a Comissão, a pedido dos países participantes em causa, cria um mecanismo de reafetação às existências nacionais ou de constituição da reserva para a prontidão industrial da defesa.
 
-#### Artigo 17.º — Facilitação dos acordos de compra
+#### Artigo 17.º
+
+Facilitação dos acordos de compra
 
 1. A Comissão cria um sistema para facilitar a celebração de acordos de compra relacionados com o aumento industrial das capacidades de fabrico da BTIDE, entre os Estados-Membros e, se for caso disso, países associados, por um lado, e os operadores económicos da BTIDE, por outro, em conformidade com as regras da União em matéria de concorrência e contratação. A Comissão assegura que seja impedido o acesso de países terceiros não associados ou de entidades de países terceiros não associados a informações classificadas ou sensíveis relacionadas com a ação e que os trabalhadores ou outras pessoas que participam na ação possuam uma credenciação de segurança nacional emitida por um Estado-Membro ou um país associado.
 
@@ -330,7 +516,9 @@ d) A duração pretendida do acordo de compra.
 
 ### Secção 5 — CRITÉRIOS DE CONCESSÃO E PROGRAMAS DE TRABALHO
 
-#### Artigo 18.º — Critérios de concessão
+#### Artigo 18.º
+
+Critérios de concessão
 
 1. As propostas de ações são avaliadas em função dos objetivos estabelecidos para a ação pertinente, dos resultados esperados da ação pertinente e da qualidade e eficiência da execução. Em especial, essa avaliação deve incluir um ou mais dos seguintes critérios:
 
@@ -366,11 +554,15 @@ c) O contributo da ação para a cooperação industrial transfronteiriça no do
 
 5. A comissão de avaliação pode ser assistida por peritos externos independentes, nos termos do artigo 153.º, n.º 3, do Regulamento Financeiro. Os programas de trabalho podem especificar que esses peritos são obrigados a ser titulares de uma credenciação de segurança pessoal válida.
 
-#### Artigo 19.º — Procedimento de seleção e de concessão
+#### Artigo 19.º
+
+Procedimento de seleção e de concessão
 
 Com exceção das ações a que se refere o artigo 11.º, o artigo 13.º, n.º 1, alínea g), e o artigo 10.º, n.º 1, alínea d), a Comissão concede o financiamento ao abrigo do presente capítulo por meio de atos de execução. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 77.º, n.º 4.
 
-#### Artigo 20.º — Contribuição financeira da União
+#### Artigo 20.º
+
+Contribuição financeira da União
 
 1. Para as ações a que se referem os artigos 13.º e 35.º do presente regulamento, e, em derrogação do artigo 193.º, n.º 1, do Regulamento Financeiro, caso a contribuição financeira da União assuma a forma de subvenções, o Programa pode financiar até 100 % dos custos elegíveis.
 
@@ -422,7 +614,9 @@ c) A ação contribui para o estabelecimento de novas capacidades de fabrico ou 
 
 8. Os programas de trabalho referidos no artigo 21.º definem mais pormenores.
 
-#### Artigo 21.º — Programas de trabalho
+#### Artigo 21.º
+
+Programas de trabalho
 
 1. O Programa é executado por meio dos programas de trabalho a que se refere o artigo 110.º do Regulamento Financeiro. Os programas de trabalho podem ser plurianuais, se for o caso. Os programas de trabalho estabelecem as ações e o orçamento conexo necessários para cumprir os objetivos do Programa e, quando aplicável, o montante global reservado para as operações de financiamento misto.
 

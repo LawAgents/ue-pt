@@ -8,11 +8,11 @@ year: 2024
 date: 2024-01-19
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-05-28
-consolidated_celex: "02024R0386-20260528"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02024R0386-20260528"
+last_amended: 2026-11-16
+consolidated_celex: "02024R0386-20261116"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02024R0386-20261116"
 eli: "http://data.europa.eu/eli/reg/2024/386/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-20
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 ---
 
@@ -338,6 +338,7 @@ O presente regulamento é obrigatório em todos os seus elementos e diretamente 
 | 20. | Abu Khalil AL-QUDS <br> أبو خليل القدس | Sexo: masculino <br> Função: membro do Gabinete Político do Hamas («Politburo») | Abu Khalil al-Quds é membro do Politburo desde 2021. Enquanto membro desse órgão de decisão, é responsável pelas ações violentas do Hamas. | 28.5.2026 |
 | 21. | Fathi HAMAD <br> فتحي حماد <br> t.c.p. <br> Fathi Ahmad HAMMAD, Fathy Ahmed HAMAD | Data de nascimento: 1961 <br> Local de nascimento: Jabaliya, Gaza <br> Sexo: masculino <br> Função: membro do Gabinete Político do Hamas («Politburo») | Fathi Hamad é membro do Politburo desde 2017. Enquanto membro desse órgão de decisão, é responsável pelas ações violentas do Hamas. | 28.5.2026 |
 | 22. | Moussa ABU MARZOUK <br> موسى أبو مرزوق <br> t.c.p. <br> Mousa Mohammed ABU MARZOOK, Musa Abu MARZUK, Sa'id ABU-MARZUQ | Data de nascimento: 9.2.1951 <br> Local de nascimento: Gaza <br> Sexo: masculino <br> Função: membro do Gabinete Político do Hamas («Politburo») | Moussa Abu Marzouk é membro do Politburo. Enquanto membro desse órgão de decisão, é responsável pelas ações violentas do Hamas. | 28.5.2026 |
+| 23. | Mustafa Moin AYASH <br> مصطفى معين عياش <br> t.c.p. <br> Mustafa Moen AYYASH, <br> Mustafa AIASH | Data de nascimento: 18.9.1992 <br> Local de nascimento: Gaza <br> Sexo: masculino <br> Documento de viagem austríaco para refugiado n.º K1518177 <br> Passaporte palestiniano n.º 6080310 <br> Passaporte palestiniano n.º 6214861 | Mustafa Moin Ayash é o fundador do canal noticioso nas redes sociais Gaza Now, que procurou angariar donativos para o Hamas, nomeadamente com recurso a criptomoedas. Por conseguinte, participa no financiamento do Hamas. | 16.11.2026 |
 
 **B. Pessoas coletivas, grupos, entidades e organismos**
 
@@ -346,6 +347,7 @@ O presente regulamento é obrigatório em todos os seus elementos e diretamente 
 | 1. | Zawaya Group for Development and Investment Co Ltd <br> T.c.p.: Zawaya Group Co; Zawaya Group for Development and Investment; Zawaya Group for Development and Investment Co; Zawaya Group for Development and Investment Company | Região em que opera: Sudão <br> Proprietário e presidente: Hamza Abdelbasit | O Zawaya Group for Development and Investment Co Ltd é uma empresa sudanesa detida e controlada por Abdelbasit Elhassan Mohamed Khair Hamza, financiador do Hamas, e que está ligada à carteira de investimentos do Hamas. A entidade criou empresas de fachada em benefício do Hamas a fim de executar contratos públicos e foi utilizada por Abdelbasit Elhassan Mohamed Khair Hamza para manter alguns dos seus outros investimentos lucrativos, utilizados para financiar o Hamas. <br> Por conseguinte, o Zawaya Group for Development and Investment Co Ltd participa no financiamento do Hamas. | 28.6.2024 |
 | 2. | Al Zawaya Group for Development and Investment Sociedad limitada | Região em que opera: Espanha <br> Proprietário e presidente: Hamza Abdelbasit | A Al Zawaya Group for Development and Investment Sociedad limitada é uma empresa imobiliária espanhola detida e controlada por Abdelbasit Elhassan Mohamed Khair Hamza, financiador do Hamas, que facilita as atividades deste financiador e está ligada à carteira de investimentos do Hamas. Serve de empresa de fachada para facilitar os fluxos financeiros do Hamas. <br> Por conseguinte, a Al Zawaya Group for Development and Investment Sociedad limitada participa no financiamento do Hamas. | 28.6.2024 |
 | 3. | Larrycom for Investment Ltd. | Região em que opera: Sudão <br> Proprietário e presidente: Hamza Abdelbasit | A Larrycom for Investment Ltd. é uma empresa sudanesa detida e controlada por Abdelbasit Hamza, financiador do Hamas, através do Zawaya Group for Development and Investment Co. Ltd. A Larrycom investe em diversas indústrias, desde telecomunicações e construção a recursos naturais vitais, como o petróleo, o ouro e a goma. A Larrycom gera receitas provenientes dos seus investimentos, que são depois utilizadas por Abdelbasit Elhassan Mohamed Khair Hamza para financiar o Hamas. <br> Por conseguinte, a Larrycom for Investment Ltd. participa no financiamento do Hamas. | 28.6.2024 |
+| 4. | Gaza Now <br> غزة الآن | Principal local de atividade: Europa | O Gaza Now, fundado por Mustafa Moin Ayash, é um canal noticioso nas redes sociais através do qual se procura angariar donativos para o Hamas. Por conseguinte, participa no financiamento do Hamas. | 16.11.2026 |
 
 ## Anexo II — Sítios Web para informações sobre as autoridades competentes e endereço para o envio de notificações à Comissão
 

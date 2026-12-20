@@ -7,10 +7,12 @@ number: "2025/2643"
 year: 2025
 date: 2025-12-16
 status: "em vigor"
-text_version: "original sem consolidação"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32025R2643"
+text_version: "consolidado"
+last_amended: 2025-12-29
+consolidated_celex: "02025R2643-20251229"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02025R2643-20251229"
 eli: "http://data.europa.eu/eli/reg/2025/2643/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-20
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2025-2643"
 part: "Capítulo III a Capítulo VI"
@@ -22,13 +24,17 @@ part: "Capítulo III a Capítulo VI"
 
 ### Secção 1 — DISPOSIÇÕES GERAIS APLICÁVEIS AO INSTRUMENTO DE APOIO À UCRÂNIA
 
-#### Artigo 22.º — Objetivos
+#### Artigo 22.º
+
+Objetivos
 
 1. O Instrumento de Apoio à Ucrânia contribui para a recuperação, reconstrução e modernização da BTID ucraniana, com vista a aumentar a sua prontidão industrial da defesa, tendo em conta a sua eventual futura integração na BTIDE, por meio da cooperação entre a União e a Ucrânia, reforçando assim a estabilidade, a segurança, a paz, a prosperidade, a resiliência e a sustentabilidade mútuas.
 
 2. O objetivo estabelecido no n.º 1 é concretizado dando ênfase ao reforço da cooperação transfronteiriça entre a BTIDE e a BTID ucraniana, tendo em conta as necessidades da Ucrânia no que respeita ao reforço da indústria da defesa e à contratação no setor da defesa, por meio da criação ou do aumento de capacidades de fabrico — em consonância com as normas da OTAN e outras normas pertinentes —, da proteção de ativos, da assistência técnica e do intercâmbio de pessoal, do reforço da cooperação na contratação conjunta de produtos de defesa em que a Ucrânia e a BTID ucraniana participem, incluindo a manutenção desses produtos, e da cooperação em matéria de licenciamento da produção através de parcerias público-privadas ou de outras formas de cooperação, tais como empresas comuns. É dedicada especial atenção ao objetivo de ajudar a Ucrânia a alinhar-se progressivamente pelas regras, normas, políticas e práticas da União, com vista à futura adesão à União.
 
-#### Artigo 23.º — Recursos financeiros suplementares
+#### Artigo 23.º
+
+Recursos financeiros suplementares
 
 1. Os Estados-Membros, as instituições, os órgãos e organismos da União, os países terceiros, as organizações internacionais, as instituições financeiras internacionais ou outros terceiros podem conceder contribuições financeiras suplementares ao Instrumento de Apoio à Ucrânia, nos termos do artigo 208.º, n.º 2, do Regulamento Financeiro. Essas contribuições financeiras constituem receitas afetadas externas na aceção do artigo 21.º, n.º 2, alínea a), d) ou e), ou do artigo 21.º, n.º 5, do Regulamento Financeiro.
 
@@ -42,7 +48,9 @@ part: "Capítulo III a Capítulo VI"
 
 6. Caso a Comissão não tenha assumido um compromisso jurídico ao abrigo de um regime de gestão direta ou indireta relativamente aos recursos transferidos nos termos do n.º 4 do presente artigo, e o mais tardar até 31 de dezembro de 2028, os recursos não afetados correspondentes podem ser transferidos de volta para um ou vários respetivos programas de origem, a pedido do Estado-Membro em causa, nos termos do Regulamento (UE) 2021/1060.
 
-#### Artigo 24.º — Financiamento alternativo, combinado e cumulativo
+#### Artigo 24.º
+
+Financiamento alternativo, combinado e cumulativo
 
 1. O Instrumento de Apoio à Ucrânia é executado em sinergia com outros programas da União. Uma ação que tenha recebido uma contribuição ao abrigo de outro programa da União pode receber igualmente uma contribuição ao abrigo do Instrumento de Apoio à Ucrânia, desde que essas contribuições não cubram os mesmos custos. As regras do programa da União pertinente aplicam-se à contribuição correspondente, ou um único conjunto de regras de qualquer um dos programas contribuintes da União pode aplicar-se a todas as contribuições, podendo ser celebrado um único compromisso jurídico. O apoio cumulativo proveniente do orçamento da União não deve exceder o total dos custos elegíveis da ação e pode ser calculado de modo proporcional, em conformidade com os documentos que estabelecem as condições do apoio.
 
@@ -56,7 +64,9 @@ c) Não são financiadas no âmbito desse convite à apresentação de propostas
 
 3. Nos termos das disposições aplicáveis do Regulamento (UE) 2021/1060, o FEDER ou o FSE+ podem apoiar propostas apresentadas na sequência de um convite à apresentação de propostas ao abrigo do Instrumento de Apoio à Ucrânia que tenham sido certificadas com um selo de excelência.
 
-#### Artigo 25.º — Execução e formas de financiamento da União
+#### Artigo 25.º
+
+Execução e formas de financiamento da União
 
 1. O Instrumento de Apoio à Ucrânia é executado em regime de gestão direta, nos termos do Regulamento Financeiro, ou em regime de gestão indireta, com as entidades a que se refere o artigo 62.º, n.º 1, alínea c), do Regulamento Financeiro.
 
@@ -66,7 +76,9 @@ c) Não são financiadas no âmbito desse convite à apresentação de propostas
 
 4. Em derrogação do artigo 195.º, n.º 2, do Regulamento Financeiro, as contribuições financeiras podem, se pertinente e necessário para a execução de uma ação, abranger ações iniciadas e custos incorridos antes da data de apresentação da proposta relativa a essas ações, desde que tais ações não tenham tido início antes de 5 de março de 2024 e não tenham sido concluídas antes da assinatura da convenção de subvenção.
 
-#### Artigo 26.º — Entidades jurídicas elegíveis
+#### Artigo 26.º
+
+Entidades jurídicas elegíveis
 
 1. Apenas as entidades jurídicas estabelecidas na União ou na Ucrânia e que tenham as suas estruturas de gestão executiva na União ou na Ucrânia são elegíveis para receber financiamento da União ao abrigo do presente regulamento.
 
@@ -114,7 +126,9 @@ d) AED.
 
 ### Secção 2 — AÇÕES ELEGÍVEIS
 
-#### Artigo 27.º — Ações elegíveis
+#### Artigo 27.º
+
+Ações elegíveis
 
 1. As ações elegíveis para financiamento ao abrigo do Instrumento de Apoio à Ucrânia executam os objetivos estabelecidos no artigo 22.º e podem assumir uma das seguintes formas, ou uma combinação das mesmas:
 
@@ -148,7 +162,9 @@ d) Ações ou partes das mesmas que já sejam integralmente financiadas por outr
 
 ### Secção 3 — CONTRATAÇÃO
 
-#### Artigo 28.º — Contratação com apoio da Comissão
+#### Artigo 28.º
+
+Contratação com apoio da Comissão
 
 1. Em derrogação do artigo 168.º, n.º 2, segundo parágrafo, do Regulamento Financeiro, a Ucrânia pode, juntamente com pelo menos um Estado-Membro, solicitar à Comissão que participe na contratação pública conjunta, tal como referida no artigo 168.º, n.º 2, do Regulamento Financeiro, nos termos da qual os Estados-Membros e a Ucrânia podem adquirir, alugar ou tomar em locação na íntegra os produtos de defesa objeto da contratação conjunta. As outras condições estabelecidas no artigo 168.º, n.º 2, do Regulamento Financeiro são aplicáveis a essa contratação pública conjunta.
 
@@ -178,7 +194,9 @@ c) Os países participantes declaram expressamente se decidem realizar processos
 
 11. À contratação realizada nos termos do n.º 1 do presente artigo aplicam-se as regras estabelecidas no artigo 27.º, n.ºs 3 e 5.
 
-#### Artigo 29.º — Contratação antecipada de produtos de defesa
+#### Artigo 29.º
+
+Contratação antecipada de produtos de defesa
 
 1. A contratação pública conjunta a que se refere o artigo 28.º pode assumir a forma de acordos prévios de aquisição de produtos de defesa negociados e celebrados em nome ou por conta dos países participantes. Tais acordos podem incluir um mecanismo de pré-pagamento para a produção desses produtos em troca do direito ao resultado, que não deve exceder as partes do contrato relativas aos custos não recorrentes, incluindo a reserva de capacidades de fabrico.
 
@@ -186,7 +204,9 @@ c) Os países participantes declaram expressamente se decidem realizar processos
 
 3. Caso as quantidades negociadas excedam a procura, a Comissão, a pedido dos países participantes em causa, cria um mecanismo de reafetação às existências nacionais ou de constituição da reserva para a prontidão industrial da defesa.
 
-#### Artigo 30.º — Facilitação dos acordos de compra
+#### Artigo 30.º
+
+Facilitação dos acordos de compra
 
 1. A Comissão cria um sistema para facilitar a celebração de acordos de compra relacionados com o aumento industrial das capacidades de fabrico da BTID ucraniana, entre os Estados-Membros ou a Ucrânia, por um lado, e os operadores económicos da BTID ucraniana, por outro, em conformidade com as regras da União em matéria de concorrência e contratação. A Comissão assegura que seja impedido o acesso de um país terceiro não associado que não a Ucrânia ou de uma entidade de outro país terceiro a informações classificadas ou sensíveis relacionadas com a ação, e que os trabalhadores ou outras pessoas que participam na ação disponham de uma credenciação de segurança nacional emitida por um Estado-Membro, um país associado ou pela Ucrânia.
 
@@ -216,7 +236,9 @@ d) A duração prevista do acordo de compra.
 
 ### Secção 4 — CRITÉRIOS DE CONCESSÃO E PROGRAMAS DE TRABALHO
 
-#### Artigo 31.º — Critérios de concessão
+#### Artigo 31.º
+
+Critérios de concessão
 
 1. As propostas de ação são avaliadas em função dos objetivos definidos para as ações pertinentes a que se refere o artigo 22.º, dos resultados esperados da ação pertinente e da qualidade e eficiência da execução.
 
@@ -240,11 +262,15 @@ c) A contribuição para a cooperação industrial transfronteiriça no domínio
 
 5. A comissão de avaliação pode ser assistida por peritos externos independentes, nos termos do artigo 153.º, n.º 3, do Regulamento Financeiro. Os programas de trabalho podem especificar que esses peritos são obrigados a ser titulares de uma credenciação de segurança pessoal válida.
 
-#### Artigo 32.º — Procedimento de seleção e de concessão
+#### Artigo 32.º
+
+Procedimento de seleção e de concessão
 
 Com exceção das ações a que se refere o artigo 11.º e o artigo 13.º, n.º 1, alínea g), a Comissão concede o financiamento ao abrigo do presente capítulo por meio de atos de execução. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 77.º, n.º 4.
 
-#### Artigo 33.º — Contribuição financeira da União
+#### Artigo 33.º
+
+Contribuição financeira da União
 
 1. Caso a contribuição da União assuma a forma de subvenções, nos termos do artigo 193.º, n.º 3, do Regulamento Financeiro, o Instrumento de Apoio à Ucrânia pode financiar até 100 % dos custos elegíveis no que respeita às ações a que se refere o artigo 27.º, n.º 1, alíneas b) e c) do presente regulamento.
 
@@ -270,7 +296,9 @@ g) As dificuldades e os riscos associados à guerra de agressão da Rússia cont
 
 5. Os programas de trabalho a que se refere o artigo 34.º definem mais pormenores.
 
-#### Artigo 34.º — Programas de trabalho
+#### Artigo 34.º
+
+Programas de trabalho
 
 1. O Instrumento de Apoio à Ucrânia é executado por meio dos programas de trabalho a que se refere o artigo 110.º do Regulamento Financeiro. Os programas de trabalho podem ser plurianuais, se for necessário. Os programas de trabalho estabelecem as ações e o orçamento associado necessários para cumprir os objetivos do Instrumento de Apoio à Ucrânia.
 
@@ -294,7 +322,9 @@ f) Os métodos para determinar e, se for caso disso, ajustar o financiamento.
 
 ## Capítulo IV — PROJETOS EUROPEUS DE DEFESA DE INTERESSE COMUM
 
-### Artigo 35.º — Projetos europeus de defesa de interesse comum
+### Artigo 35.º
+
+Projetos europeus de defesa de interesse comum
 
 1. Os projetos europeus de defesa de interesse comum (EDPCI, do inglês, European Defence Projects of Common Interest) consistem em projetos industriais colaborativos que visam reforçar a competitividade da BTIDE em toda a União, contribuindo simultaneamente para o desenvolvimento das capacidades militares que são críticas para os interesses da União em matéria de segurança e defesa, e incluindo as capacidades que garantem o acesso a todos os domínios operacionais, nomeadamente terrestre, marítimo, aéreo, espacial e cibernético.
 
@@ -346,7 +376,9 @@ b) Estabelece a lista dos países participantes no EDPCI à data da adoção do 
 
 c) Calcula a dimensão financeira global do EDPCI.
 
-7. O Conselho adota os atos de execução a que se refere o n.º 3, deliberando por maioria qualificada. O Conselho pode alterar as propostas de projetos a que se refere o n.º 4, deliberando por maioria qualificada.
+7. O Conselho adota os atos de execução a que se refere o n.º 3, deliberando por maioria qualificada.
+
+O Conselho pode alterar as propostas a que se refere o n.º 3, deliberando por maioria qualificada.
 
 8. A implantação de um EDPCI elegível para financiamento da União a que se refere o artigo 10.º, n.º 1, alínea d), apenas pode consistir em uma ou mais atividades relacionadas com:
 
@@ -372,7 +404,23 @@ d) O desenvolvimento e a contratação das infraestruturas necessárias.
 
 15. Os Estados-Membros podem, sem prejuízo dos artigos 107.º e 108.º do TFUE, aplicar regimes de apoio e prestar apoio administrativo a EDPCI.
 
-16. Pode considerar-se que o planeamento, a construção e a exploração de instalações de produção relacionadas com um EDPCI constituem razões imperativas de superior interesse público na aceção do artigo 6.º, n.º 4, e do artigo 16.º, n.º 1, alínea c), da Diretiva 92/43/CEE do Conselho (40) e do artigo 4.º, n.º 7, da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho (41), servem os interesses em matéria de defesa, na aceção do artigo 2.º, n.º 3, do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho (42), e os interesses da saúde e da segurança públicas, na aceção do artigo 9.º, n.º 1, alínea a), da Diretiva 2009/147/CE do Parlamento Europeu e do Conselho (43), desde que sejam cumpridas as restantes condições previstas nessas disposições.
+16. Pode considerar-se que o planeamento, a construção e a exploração de instalações de produção relacionadas com um EDPCI constituem razões imperativas de superior interesse público na aceção do artigo 6.º, n.º 4, e do artigo 16.º, n.º 1, alínea c), da Diretiva 92/43/CEE do Conselho (
+
+9
+
+) e do artigo 4.º, n.º 7, da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho (
+
+10
+
+), servem os interesses em matéria de defesa, na aceção do artigo 2.º, n.º 3, do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho (
+
+11
+
+), e os interesses da saúde e da segurança públicas, na aceção do artigo 9.º, n.º 1, alínea a), da Diretiva 2009/147/CE do Parlamento Europeu e do Conselho (
+
+12
+
+), desde que sejam cumpridas as restantes condições previstas nessas disposições.
 
 17. Os Estados-Membros que participam num EDPCI apresentam anualmente à Comissão um relatório conjunto sobre a execução das atividades do EDPCI, nomeadamente sobre o cumprimento dos requisitos estabelecidos no n.º 10 do presente artigo.
 
@@ -382,7 +430,9 @@ d) O desenvolvimento e a contratação das infraestruturas necessárias.
 
 ## Capítulo V — MECANISMO DE VENDAS MILITARES EUROPEU
 
-### Artigo 36.º — Mecanismo de vendas militares europeu
+### Artigo 36.º
+
+Mecanismo de vendas militares europeu
 
 1. A fim de reforçar a competitividade da BTIDE, bem como, consoante o caso, da BTID ucraniana, em especial aumentando a capacidade da BTIDE para assegurar a disponibilidade de produtos de defesa em tempo útil e em volume, é criado um Mecanismo de vendas militares europeu.
 
@@ -394,13 +444,25 @@ b) A possibilidade de criação, gestão e manutenção de reservas para a pront
 
 c) Medidas que contribuam para a facilitação dos procedimentos de contratação conjunta de produtos de defesa.
 
-### Artigo 37.º — Catálogo de vendas militares europeu
+### Artigo 37.º
+
+Catálogo de vendas militares europeu
 
 1. A Comissão, após consultar a AED, cria e mantém atualizado um catálogo único e centralizado de produtos de defesa desenvolvidos pela BTIDE e pela BTID ucraniana («catálogo»). A Comissão consulta a AED e tem em conta os seus pontos de vista na elaboração das especificações técnicas do catálogo e, se for caso disso, adquire por contratação a plataforma informática interna necessária para criar o catálogo. Os Estados-Membros, a Ucrânia e os operadores económicos são convidados a preencher o catálogo numa base voluntária.
 
-2. Os produtos de defesa presentes no catálogo são fabricados por operadores económicos respeitando os critérios de elegibilidade estabelecidos no artigo 9.º, n.ºs 1, 3 e 4 ou artigo 26.º, n.ºs 1, 3 e 4. Além disso, o catálogo indica se o operador económico tem a capacidade de decidir, sem restrições impostas por países terceiros não associados ou entidades de países terceiros não associados, acerca da definição, adaptação e evolução da conceção do produto de defesa, incluindo a autoridade jurídica para substituir ou remover componentes que estejam sujeitos a restrições impostas por países terceiros não associados ou por entidades de países terceiros não associados. O apoio recebido ao abrigo do Programa, do Instrumento de Apoio à Ucrânia ou do Regulamento (UE) 2018/1092 do Parlamento Europeu e do Conselho (44), do Regulamento (UE) 2021/697 do Parlamento Europeu e do Conselho (45), ou dos Regulamentos (UE) 2023/1525 ou (UE) 2023/2418 pode também vir indicado no catálogo.
+2. Os produtos de defesa presentes no catálogo são fabricados por operadores económicos respeitando os critérios de elegibilidade estabelecidos no artigo 9.º, n.ºs 1, 3 e 4 ou artigo 26.º, n.ºs 1, 3 e 4. Além disso, o catálogo indica se o operador económico tem a capacidade de decidir, sem restrições impostas por países terceiros não associados ou entidades de países terceiros não associados, acerca da definição, adaptação e evolução da conceção do produto de defesa, incluindo a autoridade jurídica para substituir ou remover componentes que estejam sujeitos a restrições impostas por países terceiros não associados ou por entidades de países terceiros não associados. O apoio recebido ao abrigo do Programa, do Instrumento de Apoio à Ucrânia ou do Regulamento (UE) 2018/1092 do Parlamento Europeu e do Conselho (
 
-### Artigo 38.º — Reservas para a prontidão industrial da defesa
+13
+
+), do Regulamento (UE) 2021/697 do Parlamento Europeu e do Conselho (
+
+14
+
+), ou dos Regulamentos (UE) 2023/1525 ou (UE) 2023/2418 pode também vir indicado no catálogo.
+
+### Artigo 38.º
+
+Reservas para a prontidão industrial da defesa
 
 1. Um consórcio de três Estados-Membros, países associados ou a Ucrânia, ou uma SEAP, pode criar, gerir e manter reservas para prontidão industrial da defesa e, para o efeito, convidar a AED a disponibilizar os seus conhecimentos especializados.
 
@@ -418,13 +480,17 @@ b) A criação e o funcionamento da SEAP para efeitos de gestão e manutenção 
 
 5. Para efeitos de aquisições efetuadas pelos Estados-Membros ou, se for caso disso, por países associados a partir da reserva para a prontidão industrial da defesa criada, gerida e mantida por uma SEAP, a contratação é considerada como sendo um contrato adjudicado por um governo a outro governo a que se refere o artigo 13.º, alínea f), da Diretiva 2009/81/CE.
 
-### Artigo 39.º — Facilitação dos procedimentos para a contratação conjunta de produtos de defesa
+### Artigo 39.º
+
+Facilitação dos procedimentos para a contratação conjunta de produtos de defesa
 
 Caso os Estados-Membros celebrem um acordo para a contratação conjunta de produtos de defesa, podem aplicar as regras e os procedimentos previstos no artigo 11.º, n.ºs 9 e 10, e nos artigos 52.º e 53.º, sujeito às condições neles estabelecidas.
 
 ## Capítulo VI — ESTRUTURA PARA PROGRAMAS DE ARMAMENTO EUROPEU
 
-### Artigo 40.º — Objetivo específico e atividades de uma Estrutura para Programas de Armamento Europeus
+### Artigo 40.º
+
+Objetivo específico e atividades de uma Estrutura para Programas de Armamento Europeus
 
 1. A Estrutura para Programas de Armamento Europeus (SEAP, do inglês, Structure for European Armament Programme) promove a competitividade da BTIDE e, consoante o caso, da BTID ucraniana. Para tal, há que agregar a procura dos produtos de defesa e assegurar a sua disponibilidade e aprovisionamento atempados ao longo do seu ciclo de vida, bem como estimular a cooperação industrial transfronteiriça.
 
@@ -440,7 +506,9 @@ d) A gestão dinâmica da disponibilidade de quantidades adicionais, assegurando
 
 3. Mediante um acordo de contribuição, as SEAP podem confiar a uma ou mais das entidades elegíveis a que se refere o artigo 11.º, n.º 2, a execução de uma ou mais das atribuições a que se refere o n.º 2 do presente artigo. As SEAP são responsáveis por assegurar o cumprimento das obrigações que lhe incumbem por força do direito da União e, em especial, do presente regulamento.
 
-### Artigo 41.º — Requisitos relativos à criação de uma SEAP
+### Artigo 41.º
+
+Requisitos relativos à criação de uma SEAP
 
 1. A fim de reforçar a competitividade da BTIDE ou da BTID ucraniana, uma SEAP deve cumprir cumulativamente os seguintes requisitos:
 
@@ -454,7 +522,9 @@ d) Contar com, pelo menos, três membros, dos quais pelo menos dois sejam Estado
 
 2. Uma SEAP utiliza procedimentos normalizados para iniciar e gerir programas de armamento cooperativos. Tendo em conta os pontos de vista expressos pelos Estados-Membros, a Comissão pode estabelecer orientações ou modelos para esses procedimentos, incluindo orientações sobre gestão de projetos, contratação, gestão financeira e apresentação de relatórios.
 
-### Artigo 42.º — Pedido de criação de uma SEAP
+### Artigo 42.º
+
+Pedido de criação de uma SEAP
 
 1. Os pedidos de criação de uma SEAP são apresentados à Comissão. O pedido deve incluir os seguintes elementos:
 
@@ -482,7 +552,9 @@ b) Rejeitar o pedido se concluir que os requisitos estabelecidos no presente reg
 
 5. O ato de execução que cria a SEAP referido no n.º 3, alínea a), do presente artigo é adotado pelo procedimento de exame a que se refere o artigo 77.º, n.º 4, e é publicado no Jornal Oficial da União Europeia.
 
-### Artigo 43.º — Estatuto e sede de uma SEAP
+### Artigo 43.º
+
+Estatuto e sede de uma SEAP
 
 1. Uma SEAP é dotada de personalidade jurídica a partir da data em que o ato de execução relativo à sua criação produz efeitos.
 
@@ -490,7 +562,9 @@ b) Rejeitar o pedido se concluir que os requisitos estabelecidos no presente reg
 
 3. Uma SEAP tem uma sede social, que deve estar localizada no território de um Estado-Membro.
 
-### Artigo 44.º — Critérios de composição de uma SEAP
+### Artigo 44.º
+
+Critérios de composição de uma SEAP
 
 1. Os seguintes países podem tornar-se membros de uma SEAP:
 
@@ -506,7 +580,9 @@ c) Ucrânia.
 
 4. Uma SEAP pode igualmente cooperar com um país terceiro não associado que não a Ucrânia ou com uma entidade de outro país terceiro, nomeadamente ao utilizar os ativos, infraestruturas, instalações e recursos dessa entidade jurídica, desde que tal cooperação não viole os interesses da União e dos seus Estados-Membros em matéria de segurança e defesa, nomeadamente o respeito pelo princípio das relações de boa vizinhança.
 
-### Artigo 45.º — Estatutos de uma SEAP
+### Artigo 45.º
+
+Estatutos de uma SEAP
 
 1. Os estatutos de uma SEAP devem incluir, pelo menos, os seguintes elementos:
 
@@ -548,7 +624,9 @@ Para efeitos do primeiro parágrafo, alínea k), do presente número, as regras 
 
 4. Qualquer alteração da abordagem relativa à exportação de produtos de defesa é decidida por unanimidade pelos membros da SEAP.
 
-### Artigo 46.º — Alteração dos estatutos de uma SEAP
+### Artigo 46.º
+
+Alteração dos estatutos de uma SEAP
 
 1. Qualquer alteração dos estatutos de uma SEAP relacionada com os elementos a que se refere o artigo 45.º, n.º 1, alíneas a) a k), é adotada em conformidade com a regra de votação especificada nos estatutos, nos termos do artigo 45.º, n.º 1, alínea k), e apresentada à Comissão pela SEAP para aprovação.
 
@@ -566,7 +644,9 @@ a) O texto da alteração proposta ou, se for caso disso, o texto da alteração
 
 b) A versão alterada consolidada dos estatutos.
 
-### Artigo 47.º — Condições específicas em matéria de contratação
+### Artigo 47.º
+
+Condições específicas em matéria de contratação
 
 1. Nos termos do artigo 40.º, n.º 3, uma SEAP pode confiar a uma entidade elegível a que se refere o artigo 11.º, n.º 2, a realização de ações de contratação. Tal entidade atua em nome ou por conta dessa SEAP.
 
@@ -578,7 +658,9 @@ b) A versão alterada consolidada dos estatutos.
 
 5. Caso os Estados-Membros ou, se for caso disso, os países associados adquiram produtos de defesa a uma SEAP, inclusive a uma reserva para a prontidão industrial da defesa, essa contratação é considerada como sendo um contrato adjudicado por um governo a outro governo, a que se refere o artigo 13.º, alínea f), da Diretiva 2009/81/CE.
 
-### Artigo 48.º — Responsabilidade e seguros
+### Artigo 48.º
+
+Responsabilidade e seguros
 
 1. A SEAP é responsável pelas suas dívidas.
 
@@ -592,7 +674,9 @@ b) A versão alterada consolidada dos estatutos.
 
 6. A União não é responsável por qualquer dívida de uma SEAP.
 
-### Artigo 49.º — Direito aplicável e jurisdição competente
+### Artigo 49.º
+
+Direito aplicável e jurisdição competente
 
 1. A criação e o funcionamento interno de uma SEAP regem-se:
 
@@ -606,7 +690,9 @@ c) Pelo direito do Estado-Membro em cujo território a SEAP tem a sua sede socia
 
 3. Os acordos de contribuição a que se refere o artigo 40.º, n.º 3, determinam qual a jurisdição do Estado-Membro que é competente para a resolução de litígios relacionados com o acordo de contribuição em causa. Os acordos de contribuição podem também prever mecanismos de resolução amigável de litígios, o que não prejudica os casos em que o Tribunal de Justiça da União Europeia é competente ao abrigo dos Tratados.
 
-### Artigo 50.º — Liquidação e insolvência
+### Artigo 50.º
+
+Liquidação e insolvência
 
 1. Os estatutos de uma SEAP determinam o procedimento a aplicar em caso de liquidação da SEAP na sequência de uma decisão da assembleia dos membros ou no caso de a Comissão revogar o ato de execução que estabelece a SEAP a que se refere o artigo 51.º, n.º 7. A liquidação pode levar à transferência de atividades e da propriedade dos produtos de defesa para outra entidade jurídica.
 
@@ -618,7 +704,9 @@ c) Pelo direito do Estado-Membro em cujo território a SEAP tem a sua sede socia
 
 5. No caso de não conseguir pagar as suas dívidas, a SEAP notifica imediatamente a Comissão do facto. A Comissão publica um aviso adequado desse facto no Jornal Oficial da União Europeia.
 
-### Artigo 51.º — Apresentação de relatórios e controlo
+### Artigo 51.º
+
+Apresentação de relatórios e controlo
 
 1. A SEAP elabora um relatório anual de atividades com uma descrição técnica e um relatório financeiro das suas atividades a que se refere o artigo 40.º. O relatório é transmitido à Comissão no prazo de seis meses a contar do final do exercício. A Comissão envia esse relatório a todos os Estados-Membros.
 

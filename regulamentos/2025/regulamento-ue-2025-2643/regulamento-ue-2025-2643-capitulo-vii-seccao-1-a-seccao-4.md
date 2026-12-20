@@ -7,10 +7,12 @@ number: "2025/2643"
 year: 2025
 date: 2025-12-16
 status: "em vigor"
-text_version: "original sem consolidação"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:32025R2643"
+text_version: "consolidado"
+last_amended: 2025-12-29
+consolidated_celex: "02025R2643-20251229"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02025R2643-20251229"
 eli: "http://data.europa.eu/eli/reg/2025/2643/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-20
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2025-2643"
 part: "Capítulo VII, Secção 1 a Secção 4"
@@ -22,7 +24,9 @@ part: "Capítulo VII, Secção 1 a Secção 4"
 
 ### Secção 1 — CONTRATAÇÃO COLABORATIVA NA DEFESA
 
-#### Artigo 52.º — Alteração de acordos-quadro no contexto de uma crise nos termos da Diretiva 2009/81/CE
+#### Artigo 52.º
+
+Alteração de acordos-quadro no contexto de uma crise nos termos da Diretiva 2009/81/CE
 
 1. Sempre que um mínimo de dois Estados-Membros celebrem um acordo para proceder à contratação conjunta de produtos de defesa para si próprios ou para a Ucrânia, e caso se justifique devido a uma urgência resultante de uma crise na aceção do artigo 1.º, ponto 10, da Diretiva 2009/81/CE, as regras previstas nos n.ºs 2 a 6 do presente artigo podem ser aplicadas a acordos-quadro que não incluam regras que prevejam a possibilidade de alterar o acordo substancialmente. Ao aplicar as regras dos n.ºs 2 e 3 do presente artigo, a autoridade adjudicante que tiver celebrado o acordo-quadro chega a acordo com a empresa com a qual celebrou o acordo-quadro.
 
@@ -36,7 +40,9 @@ part: "Capítulo VII, Secção 1 a Secção 4"
 
 6. Uma autoridade adjudicante que tenha alterado um acordo-quadro nos casos a que se refere o n.º 2 ou o n.º 3 do presente artigo deve publicar um anúncio para esse efeito no Jornal Oficial da União Europeia. Esse anúncio é publicado nos termos do artigo 32.º da Diretiva 2009/81/CE.
 
-#### Artigo 53.º — Casos que justificam o recurso ao procedimento por negociação sem publicação de anúncio de concurso no âmbito de uma iniciativa de cooperação no domínio da defesa
+#### Artigo 53.º
+
+Casos que justificam o recurso ao procedimento por negociação sem publicação de anúncio de concurso no âmbito de uma iniciativa de cooperação no domínio da defesa
 
 Sempre que criar uma nova iniciativa real de cooperação no domínio da defesa estabelecida por um acordo ou convénio internacional entre Estados-Membros e, consoante o caso, um ou mais países associados ou a Ucrânia, com o objetivo de convergência das capacidades militares, ou sempre que aderir a uma tal iniciativa já existente, uma autoridade adjudicante de um Estado-Membro pode adjudicar um contrato a uma empresa, ou com ela celebrar um acordo-quadro sobre um produto de defesa, nos termos do artigo 28.º, n.º 1, alínea e), da Diretiva 2009/81/CE, desde que estejam preenchidas todas as seguintes condições:
 
@@ -52,13 +58,17 @@ e) A adjudicação do contrato ou a celebração do acordo-quadro ser necessári
 
 ### Secção 2 — PREPARAÇÃO
 
-#### Artigo 54.º — Aceleração do processo de licenciamento para assegurar a disponibilidade e o aprovisionamento atempados dos produtos relevantes em situação de crise
+#### Artigo 54.º
+
+Aceleração do processo de licenciamento para assegurar a disponibilidade e o aprovisionamento atempados dos produtos relevantes em situação de crise
 
 1. Os Estados-Membros devem assegurar que os pedidos administrativos relativos ao planeamento, à construção e à exploração de instalações de produção, à transferência de insumos na União, bem como à qualificação e certificação dos produtos finais sejam tratados com eficiência e celeridade. Para o efeito, todas as autoridades nacionais em causa devem assegurar que tais pedidos sejam tratados com a maior celeridade legalmente possível.
 
 2. Os Estados-Membros devem garantir que, no processo de planeamento e licenciamento, seja dada prioridade à construção e exploração de fábricas e instalações de produção de produtos de defesa relevantes em situação de crise ao ponderarem os interesses jurídicos em cada caso concreto.
 
-#### Artigo 55.º — Facilitação do processo de certificação cruzada
+#### Artigo 55.º
+
+Facilitação do processo de certificação cruzada
 
 1. Os Estados-Membros adotam uma lista das autoridades nacionais de certificação para efeitos de defesa e notificam desse facto a Comissão, que a deve colocar à disposição dos Estados-Membros.
 
@@ -68,7 +78,9 @@ e) A adjudicação do contrato ou a celebração do acordo-quadro ser necessári
 
 4. As autoridades nacionais de certificação a que se refere o n.º 1 cooperam entre si no desempenho das suas funções nos termos do presente regulamento e prestam às autoridades dos outros Estados-Membros todo o apoio necessário para o efeito. A Comissão apoia essa cooperação a fim de facilitar uma circulação eficiente e eficaz dos produtos de defesa no mercado interno, convidando, se pertinente, a AED a disponibilizar os seus conhecimentos especializados.
 
-#### Artigo 56.º — Levantamento das cadeias de abastecimento de defesa
+#### Artigo 56.º
+
+Levantamento das cadeias de abastecimento de defesa
 
 1. O levantamento das cadeias de abastecimento de defesa da União tem por objetivo analisar os pontos fortes e fracos dessas cadeias de abastecimento, com ênfase nos estrangulamentos. O levantamento serve de base, se pertinente, à elaboração dos programas de trabalho do Programa e do Instrumento de Apoio à Ucrânia a que se referem os artigos 21 e 34.
 
@@ -116,7 +128,9 @@ c) O impacto que uma perturbação do aprovisionamento do produto relevante em s
 
 15. O presente artigo não prejudica o direito de cada Estado-Membro de proteger os interesses essenciais da sua própria segurança, nos termos do artigo 346.º, n.º 1, alínea a), do TFUE.
 
-#### Artigo 57.º — Monitorização
+#### Artigo 57.º
+
+Monitorização
 
 1. Os Estados-Membros e a Comissão, em cooperação com o Comité, procedem à monitorização regular das capacidades de fabrico da União necessárias para o aprovisionamento de produtos relevantes em situação de crise, identificados nos termos do artigo 56.º, n.º 9, com vista a identificar eventuais riscos no aprovisionamento desses produtos. Na realização dessa monitorização:
 
@@ -144,7 +158,9 @@ A Comissão, após consultar o Comité, define a frequência da monitorização 
 
 8. O presente artigo não prejudica o direito de cada Estado-Membro de proteger os interesses essenciais da sua própria segurança, nos termos do artigo 346.º, n.º 1, alínea a), do TFUE.
 
-#### Artigo 58.º — Testes de esforço
+#### Artigo 58.º
+
+Testes de esforço
 
 1. A Comissão, após consultar o Comité, identifica os temas pertinentes para a realização dos testes de esforço.
 
@@ -164,7 +180,9 @@ c) Identificar, em cooperação com o Comité, medidas de atenuação dos riscos
 
 6. Após a conclusão dos testes de esforço realizados nos termos do presente artigo, a Comissão comunica os resultados aos Estados-Membros participantes. A Comissão apresenta ao Comité, sem demora injustificada, um relatório com recomendações baseadas nos resultados desses testes de esforço. Esses resultados e esse relatório constituem informações classificadas.
 
-#### Artigo 59.º — Alertas e ação preventiva
+#### Artigo 59.º
+
+Alertas e ação preventiva
 
 1. Caso tomem conhecimento de um risco de perturbação grave no aprovisionamento de um produto relevante em situação de crise ou disponha de informações concretas e fiáveis sobre qualquer outro fator de risco ou acontecimento pertinentes que afetem substancialmente o aprovisionamento de um produto relevante em situação de crise, as autoridades competentes de um Estado-Membro devem alertar o Comité, sem demora injustificada.
 
@@ -200,7 +218,9 @@ c) Assegura sinergias com os programas e os atos legislativos da União pertinen
 
 ### Secção 3 — ATENUAÇÃO DE UMA CRISE DE APROVISIONAMENTO
 
-#### Artigo 60.º — Ativação do estado de crise de aprovisionamento
+#### Artigo 60.º
+
+Ativação do estado de crise de aprovisionamento
 
 1. Considera-se que ocorre uma crise de aprovisionamento sempre que:
 
@@ -230,7 +250,9 @@ b) Essas perturbações graves, ou o risco iminente da sua ocorrência, estejam 
 
 12. A Comissão e os Estados-Membros atualizam o levantamento e a monitorização das cadeias de abastecimento de defesa da União nos termos dos artigos 56.º e 57.º, tendo em conta a experiência proveniente da crise de aprovisionamento, o mais tardar seis meses após o termo da vigência ou a cessação antecipada do estado de crise de aprovisionamento.
 
-#### Artigo 61.º — Conjunto de instrumentos em caso de crise de aprovisionamento
+#### Artigo 61.º
+
+Conjunto de instrumentos em caso de crise de aprovisionamento
 
 1. Se o estado de crise de aprovisionamento for ativado nos termos do artigo 60.º, e se tal for necessário para fazer face à crise de aprovisionamento na União, a Comissão pode tomar as medidas previstas nos artigos 62.º e 63.º, tal como especificado no ato de execução adotado pelo Conselho nos termos do artigo 60.º, n.º 3.
 
@@ -242,7 +264,9 @@ b) Essas perturbações graves, ou o risco iminente da sua ocorrência, estejam 
 
 5. A Comissão, tendo em conta a recomendação do Comité, emite orientações sobre a aplicação e a utilização das medidas previstas nos artigos 62.º e 63.º.
 
-#### Artigo 62.º — Pedidos de informações
+#### Artigo 62.º
+
+Pedidos de informações
 
 1. Se o Conselho ativar a medida ao abrigo do presente artigo nos termos do artigo 60.º, n.º 3, a Comissão pode, caso a informação disponível não seja suficiente, solicitar a um operador económico que contribua para a produção de produtos relevantes em situação de crise que não são produtos de defesa que, com o acordo prévio do Estado-Membro em cujo território se situam as instalações de produção desse operador económico, preste informações a esse Estado-Membro, num determinado prazo, sobre as respetivas possibilidades de produção, capacidades de produção e principais perturbações atuais. O Estado-Membro em causa disponibiliza as informações solicitadas à Comissão. As informações solicitadas limitam-se ao necessário para avaliar a natureza da crise de aprovisionamento ou para identificar e avaliar potenciais medidas de atenuação.
 
@@ -278,7 +302,9 @@ f) Indicar as sanções previstas no artigo 72.º.
 
 11. O presente artigo não prejudica o direito de cada Estado-Membro de proteger dos interesses essenciais da sua própria segurança, nos termos do artigo 346.º, n.º 1, alínea a), do TFUE.
 
-#### Artigo 63.º — Atribuição de prioridade a produtos que não são produtos de defesa
+#### Artigo 63.º
+
+Atribuição de prioridade a produtos que não são produtos de defesa
 
 1. Se o Conselho ativar a medida ao abrigo do presente artigo nos termos do artigo 60.º, n.º 3, um Estado-Membro que enfrente graves dificuldades ao efetuar uma encomenda ou ao executar um contrato respeitante ao aprovisionamento de produtos relevantes em situação de crise pode apresentar um pedido à Comissão para solicitar a um operador económico que aceite ou dê prioridade a uma determinada encomenda de produtos relevantes em situação de crise que não são produtos de defesa.
 
@@ -362,7 +388,9 @@ b) Caso o desempenho ou a execução da encomenda represente um encargo económi
 
 ### Secção 4 — ESTADO DE CRISE DE APROVISIONAMENTO RELACIONADA COM A SEGURANÇA
 
-#### Artigo 64.º — Ativação do estado de crise de aprovisionamento relacionada com a segurança
+#### Artigo 64.º
+
+Ativação do estado de crise de aprovisionamento relacionada com a segurança
 
 1. Considera-se que ocorre uma crise de aprovisionamento relacionada com a segurança sempre que:
 
@@ -396,11 +424,15 @@ Durante a preparação e execução das medidas previstas nos artigos 65.º a 71
 
 13. Sempre que o estado de crise de aprovisionamento relacionada com a segurança for ativado, a Comissão pode propor ao Conselho a ativação das medidas previstas nos artigos 62.º e 63.º, nas condições estabelecidas nesses artigos e nos artigos 60.º e 61.º.
 
-#### Artigo 65.º — Pedidos de informações
+#### Artigo 65.º
+
+Pedidos de informações
 
 Se o Conselho ativar a medida ao abrigo do presente artigo nos termos do artigo 64.º, n.º 4, a Comissão pode tomar as medidas previstas no artigo 62.º em relação a produtos de defesa relevantes em situação de crise, nas condições nele definidas.
 
-#### Artigo 66.º — Atribuição de prioridade a produtos de defesa
+#### Artigo 66.º
+
+Atribuição de prioridade a produtos de defesa
 
 1. Se o Conselho ativar a medida ao abrigo do presente artigo nos termos do artigo 64.º, n.º 4, um Estado-Membro pode apresentar um pedido à Comissão para solicitar a um operador económico cujas instalações de produção estejam situadas no seu território que aceite ou dê prioridade a uma determinada encomenda de produtos relevantes em situação de crise que são produtos de defesa, a fim de fazer face às graves dificuldades com que esse Estado-Membro ou outro Estado-Membro se defronta ao efetuar uma encomenda ou ao executar um contrato respeitante ao aprovisionamento desses produtos.
 
@@ -470,13 +502,17 @@ b) Se o desempenho ou a execução do pedido representar um encargo económico i
 
 14. O presente artigo não prejudica o direito de cada Estado-Membro de proteger os interesses essenciais da sua segurança, nos termos do artigo 346.º, n.º 1, alínea b), do TFUE.
 
-#### Artigo 67.º — Transferências intra-UE de produtos de defesa relevantes em situação de crise
+#### Artigo 67.º
+
+Transferências intra-UE de produtos de defesa relevantes em situação de crise
 
 1. Se o Conselho ativar a medida ao abrigo do presente artigo nos termos do artigo 64.º, n.º 4 do presente regulamento, e sem prejuízo da Diretiva 2009/43/CE e das prerrogativas dos Estados-Membros ao abrigo dessa diretiva, os Estados-Membros devem assegurar que os pedidos relacionados com transferências intra-UE sejam tratados de forma eficiente e atempada. Para o efeito, todas as autoridades nacionais em causa devem assegurar que tais pedidos são tratados com a maior celeridade legalmente possível. O ato de execução do Conselho a que se refere o artigo 64.º, n.º 4 do presente regulamento deve especificar o prazo dentro do qual as autoridades nacionais em causa devem tratar os pedidos após terem recebido do requerente todas as informações necessárias. Esse prazo não pode ser superior a duas semanas.
 
 2. Caso, nos termos do artigo 4.º, n.º 8, da Diretiva 2009/43/CE, um Estado-Membro imponha limitações à exportação de componentes que sejam produtos relevantes em situação de crise, não pode exigir mais autorizações para a transferência intra-UE dos componentes em causa caso o destinatário apresente uma declaração de utilização na qual declara que os componentes objeto dessa licença de transferência estão integrados ou serão integrados num produto de defesa e não podem ser transferidos ou exportados como componentes. Tal não prejudica as obrigações que incumbem aos destinatários por força do artigo 10.º da Diretiva 2009/43/CE.
 
-#### Artigo 68.º — Apoio a ações de inovação para a defesa em situações de emergência
+#### Artigo 68.º
+
+Apoio a ações de inovação para a defesa em situações de emergência
 
 Se o Conselho ativar a medida ao abrigo do presente artigo nos termos do artigo 64.º, n.º 4, as ações de inovação relacionadas com uma das seguintes atividades são consideradas elegíveis ao abrigo do Programa:
 
@@ -488,7 +524,9 @@ c) Atividades que visem simplificar significativamente o processo de produção 
 
 d) Atividades que visem substituir componentes por alternativas disponíveis na União ou que sejam facilmente adaptáveis ou que possam ser desenvolvidas atempadamente por operadores económicos estabelecidos na União.
 
-#### Artigo 69.º — Certificação
+#### Artigo 69.º
+
+Certificação
 
 1. Se o Conselho ativar a medida ao abrigo do presente artigo nos termos do artigo 64.º, n.º 4, os Estados-Membros devem assegurar o tratamento mais célere possível dos procedimentos administrativos relacionados com a certificação de produtos de defesa relevantes em situação de crise e, se necessário, com as adaptações técnicas desses produtos, em conformidade com as respetivas disposições legislativas e regulamentares nacionais aplicáveis.
 
@@ -500,12 +538,20 @@ d) Atividades que visem substituir componentes por alternativas disponíveis na 
 
 5. O presente artigo não prejudica o direito de cada Estado-Membro de proteger os interesses essenciais da sua segurança, nos termos do artigo 346.º, n.º 1, alínea b), do TFUE.
 
-#### Artigo 70.º — Tramitação acelerada dos procedimentos nacionais de licenciamento
+#### Artigo 70.º
+
+Tramitação acelerada dos procedimentos nacionais de licenciamento
 
 Se o Conselho ativar a medida ao abrigo do presente artigo nos termos do artigo 64.º, n.º 4, do presente regulamento, a segurança do aprovisionamento de produtos de defesa relevantes em situação de crise pode ser considerada uma razão imperativa de superior interesse público na aceção do artigo 6.º, n.º 4, e do artigo 16.º, n.º 1, alínea c), da Diretiva 92/43/CEE, e do artigo 4.º, n.º 7, da Diretiva 2000/60/CE. Por conseguinte, o planeamento, a construção e a exploração de instalações de produção conexas podem ser considerados de superior interesse público, desde que sejam cumpridas as condições previstas nessas disposições.
 
-#### Artigo 71.º — Continuidade da produção de produtos de defesa relevantes em situação de crise
+#### Artigo 71.º
 
-1. Se o Conselho ativar a medida ao abrigo do presente artigo nos termos do artigo 64.º, n.º 4do presente regulamento, e sempre que a Diretiva 2003/88/CE do Parlamento Europeu e do Conselho (46) se aplicar às atividades de produção em causa, os Estados-Membros podem decidir utilizar as derrogações previstas no artigo 17.º, n.º 3, da Diretiva 2003/88/CE, ou incentivar os operadores económicos cujas instalações de produção se situem no seu território e que produzam os produtos de defesa em causa em situação de crise em causa a fazerem uso dessas derrogações, a fim de permitir o alargamento dos turnos de trabalho, facilitando assim a continuidade da produção dos produtos de defesa relevantes em situação de crise em causa, se considerarem que tal é necessário para alcançar os objetivos do presente regulamento.
+Continuidade da produção de produtos de defesa relevantes em situação de crise
+
+1. Se o Conselho ativar a medida ao abrigo do presente artigo nos termos do artigo 64.º, n.º 4do presente regulamento, e sempre que a Diretiva 2003/88/CE do Parlamento Europeu e do Conselho (
+
+15
+
+) se aplicar às atividades de produção em causa, os Estados-Membros podem decidir utilizar as derrogações previstas no artigo 17.º, n.º 3, da Diretiva 2003/88/CE, ou incentivar os operadores económicos cujas instalações de produção se situem no seu território e que produzam os produtos de defesa em causa em situação de crise em causa a fazerem uso dessas derrogações, a fim de permitir o alargamento dos turnos de trabalho, facilitando assim a continuidade da produção dos produtos de defesa relevantes em situação de crise em causa, se considerarem que tal é necessário para alcançar os objetivos do presente regulamento.
 
 2. Sempre que seja necessária uma autorização prévia, todas as autoridades nacionais pertinentes devem assegurar que é dada a maior celeridade legalmente possível ao tratamento de pedidos de utilização das derrogações a que se refere o n.º 1 apresentados por operadores económicos que produzam produtos de defesa relevantes em situação de crise.

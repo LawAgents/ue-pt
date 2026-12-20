@@ -8,11 +8,11 @@ year: 2008
 date: 2008-04-25
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2021-03-27
-consolidated_celex: "02008R0429-20210327"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02008R0429-20210327"
+last_amended: 2026-12-16
+consolidated_celex: "02008R0429-20261216"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02008R0429-20261216"
 eli: "http://data.europa.eu/eli/reg/2008/429/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-20
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2008-429"
 part: "Anexo II"
@@ -44,7 +44,7 @@ O processo inclui os relatórios pormenorizados de todos os estudos efectuados, 
 
 Os estudos, incluindo os que foram conduzidos e publicados previamente ou provenientes da avaliação interpares, são executados e documentados de acordo com normas de qualidade adequadas [por exemplo, as Boas Práticas de Laboratório (BPL)], em conformidade com a Directiva 2004/10/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação dos princípios de boas práticas de laboratório e ao controlo da sua aplicação nos ensaios sobre as substâncias químicas (
 
-7
+4
 
 ) ou com a Organização Internacional de Normalização (ISO).
 
@@ -52,11 +52,11 @@ Quando forem realizados estudos in vivo ou in vitro fora da Comunidade, o requer
 
 A determinação das propriedades físico-químicas, toxicológicas e ecotoxicológicas tem de ser efectuada pelos métodos fixados na Directiva 67/548/CEE do Conselho, de 27 de Junho de 1967, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas (
 
-8
+5
 
 ), com a última redacção que lhe foi dada pela Directiva 2004/73/CE da Comissão (
 
-9
+6
 
 ), ou por métodos actualizados reconhecidos por organismos científicos internacionais. A utilização de métodos diferentes dos referidos deve ser justificada.
 
@@ -64,7 +64,7 @@ A determinação das propriedades físico-químicas, toxicológicas e ecotoxicol
 
 A descrição dos métodos de análise em alimentos para animais ou na água está em conformidade com as regras de BPL tal como definidas na Directiva 2004/10/CE e/ou na norma EN ISO/IEC 17025. Estes métodos cumprem o disposto no artigo 11.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais (
 
-10
+7
 
 ).
 
@@ -276,7 +276,7 @@ Para definir os pontos críticos do processo que podem ter uma influência na pu
 
 Para microrganismos geneticamente modificados (MGM), utilizados como fonte de aditivos e produzidos em condições de confinamento, aplica-se a Directiva 90/219/CE do Conselho (
 
-11
+8
 
 ). É incluída uma descrição dos processos de fermentação (meio de cultura, condições de fermentação e tratamento a jusante dos produtos da fermentação).
 
@@ -334,7 +334,7 @@ Os pormenores do método de administração proposto e do nível de inclusão de
 
 Tem de ser fornecida uma ficha de segurança para o material formatada em conformidade com a Directiva 91/155/CEE da Comissão, de 5 de Março de 1991, que define e estabelece, nos termos do artigo 10.º da Directiva 88/379/CEE do Conselho, as modalidades do sistema de informação específico relativo às preparações perigosas (
 
-12
+9
 
 ). Se necessário, são propostas medidas de prevenção dos riscos profissionais e meios de protecção durante o fabrico, manipulação, utilização e eliminação.
 
@@ -342,7 +342,7 @@ Tem de ser fornecida uma ficha de segurança para o material formatada em confor
 
 É apresentada uma classificação em conformidade com a Directiva 2000/54/CE do Parlamento Europeu e do Conselho, de 18 de Setembro de 2000, relativa à protecção dos trabalhadores contra riscos ligados à exposição a agentes biológicos durante o trabalho (Sétima directiva especial nos termos do n.º 1 do artigo 16.º da Directiva 89/391/CEE) (
 
-13
+10
 
 ). Para microrganismos não classificados no grupo 1 nesta directiva, é facultada aos clientes informação que lhes permita adoptar as medidas de protecção relevantes para os seus trabalhadores, tal como definido no n.º 2 do artigo 3.º da referida directiva.
 
@@ -358,7 +358,7 @@ De acordo com o Regulamento (CE) n.º 1831/2003 e com o Regulamento (CE) n.º 37
 
 Se o Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal (
 
-14
+11
 
 ), tiver estabelecido um LMR para a substância objecto do pedido, a secção 2.6.2 não será sujeita a avaliação pelo LCR. O requerente preenche a secção 2.6.2 facultando o mesmo método, informação e pormenores (incluindo actualizações relevantes) para apresentação à Agência Europeia dos Medicamentos (AEAM) em conformidade com o anexo V do Regulamento (CEE) n.º 2377/90 e em conformidade com a «Nota aos requerentes e orientações», volume 8 da série «Regras que regem os produtos farmacêuticos na Comunidade Europeia».
 
@@ -382,7 +382,7 @@ Os requerentes referem-se à orientação pormenorizada apresentada pelo LCR em 
 
 — são validados internamente de acordo com orientações internacionais harmonizadas para a validação interna de métodos de análise (
 
-15
+12
 
 ) no que diz respeito aos parâmetros de caracterização mencionados em 2.6.1.2.
 
@@ -402,7 +402,7 @@ Os requerentes referem-se à orientação pormenorizada apresentada pelo LCR em 
 
 2.6.2.2. A caracterização pormenorizada do(s) método(s) inclui as características adequadas tal como estabelecidas no anexo III do Regulamento (CE) n.º 882/2004 e tem em conta os requisitos estabelecidos na Decisão 2002/657/CE da Comissão (
 
-16
+13
 
 ). São considerados, quando necessário, os mesmos critérios de desempenho definidos em decisões da Comissão que estabelecem métodos analíticos a utilizar para detectar certas substâncias e seus resíduos em produtos de origem animal, de acordo com a Directiva 96/23/CE do Conselho.
 
@@ -487,7 +487,7 @@ Se se solicitar a aplicação em leitões não desmamados e desmamados, seria co
 
 | Animais-alvo | Duração dos estudos | Característica dos animais-alvo |
 |---|---|---|
-| Frangos de engorda/frangos para postura | 35 dias | A partir da incubação |
+| Frangos de engorda e frangos criados para postura ou reprodução | 35 dias | A partir da incubação |
 | Galinhas poedeiras | 56 dias | Preferivelmente, durante o primeiro terço do período de postura |
 | Perus de engorda | 42 dias | A partir da incubação |
 
@@ -515,11 +515,11 @@ Se se solicitar a aplicação em vitelos de criação e bovinos de engorda, seri
 
 **Quadro 5**
 
-**Duração dos ensaios de tolerância: Salmonídeos e outros peixes**
+**Duração dos ensaios de tolerância: Salmonídeos**
 
 | Animais-alvo | Duração dos estudos | Característica dos animais-alvo |
 |---|---|---|
-| Salmão e truta | 90 dias |  |
+| Salmões e trutas | 90 dias |  |
 
 Em alternativa a uma duração de 90 dias, poderia ser executado um estudo no qual os peixes aumentem pelo menos por um factor de dois a sua massa corporal inicial relativamente ao início da experiência.
 
@@ -540,7 +540,7 @@ Se o aditivo se destinar a ser utilizado apenas em reprodutores, os ensaios de t
 | Animais-alvo | Duração dos estudos | Característica dos animais-alvo |
 |---|---|---|
 | Coelhos de engorda | 28 dias |  |
-| Coelhas reprodutoras | 1 ciclo | Desde a inseminação até ao fim do período de desmame |
+| Coelhas | 1 ciclo | Desde a inseminação até ao fim do período de desmame |
 
 Se se solicitar a aplicação em coelhos não desmamados e desmamados, seria considerado suficiente um período de 49 dias (com início uma semana após o nascimento) e deve incluir as coelhas até ao desmame.
 
@@ -572,7 +572,7 @@ São apresentados estudos para determinar a capacidade do aditivo de induzir res
 
 Se a(s) substância(s) activa(s) possuir(em) actividade antimicrobiana ao nível de concentração no alimento para animais, é determinada a concentração inibitória mínima (MIC, Minimum Inhibitory Concentration) em espécies bacterianas adequadas, em conformidade com os procedimentos normalizados. Sempre que seja demonstrada actividade antimicrobiana relevante, é estabelecida a capacidade do aditivo de seleccionar estirpes bacterianas resistentes in vitro e nas espécies-alvo e de induzir resistência cruzada aos antibióticos relevantes (
 
-17
+14
 
 ).
 
@@ -618,7 +618,23 @@ Se a substância for um constituinte natural de fluidos do corpo ou tecidos ou s
 
 Para as espécies principais, os estudos avaliam simultaneamente os resíduos totais de importância toxicológica e identificam o resíduo marcador da substância activa no tecido comestível (fígado, rim, músculo, pele, pele + gordura) e em produtos (leite, ovos e mel). O resíduo marcador é o resíduo seleccionado para ensaio cuja concentração tem uma relação conhecida com o resíduo total nos tecidos que causa apreensão a nível toxicológico. Os estudos mostram igualmente a permanência dos resíduos nos tecidos ou produtos de forma a estabelecer um intervalo de segurança adequado.
 
-Para a determinação de um intervalo de segurança, são os seguintes os números mínimos sugeridos de animais e/ou produtos amostrados em cada ponto temporal:
+Para a determinação de um intervalo de segurança, os números mínimos sugeridos de animais e/ou produtos amostrados em cada ponto temporal são os seguintes:
+
+— tecidos comestíveis:
+
+— bovinos, ovelhas, porcos e espécies menores: 4,
+
+— aves de capoeira: 6,
+
+— salmonídeos e outros peixes produtores de géneros alimentícios: 10.
+
+— produtos:
+
+— leite: 8 amostras por ponto temporal,
+
+— ovos: 10 ovos por ponto temporal,
+
+— mel: 8 amostras por ponto temporal.
 
 — Tecidos comestíveis:
 
@@ -790,7 +806,7 @@ A ingestão total do aditivo e/ou dos seus metabolitos de todas as fontes pelo c
 
 O cálculo da ingestão teórica de géneros alimentícios de origem animal é executado considerando a concentração (resíduos totais como a média aritmética e o maior valor individual) medida em tecidos e produtos aquando do fim da utilização do aditivo. Além disso, se necessário, nos diferentes intervalos de segurança, os valores diários provenientes do consumo de géneros alimentícios são determinados de acordo com um cenário pessimista.
 
-Para aditivos destinados a multiespécies, a exposição proveniente dos tecidos é calculada independentemente para mamíferos, aves e peixes e é tomado o valor mais elevado. Sempre que adequado, a exposição proveniente do leite e dos ovos é acrescentada a este número. Por exemplo, sempre que se solicita a aplicação de um aditivo em mamíferos de lactação e aves poedeiras, os respectivos valores mais elevados nos tecidos comestíveis são acrescentados aos do consumo de leite e ovos. Sempre que se solicita a aplicação de um aditivo em peixes, aves poedeiras e mamíferos de lactação, os respectivos valores mais elevados nos tecidos comestíveis são acrescentados aos do consumo de leite e ovos. Outras combinações são previstas da mesma maneira.
+Para aditivos destinados a multiespécies, a exposição a partir dos tecidos é calculada independentemente para mamíferos, aves de capoeira e peixes produtores de géneros alimentícios e é tomado o valor mais elevado. Sempre que adequado, a exposição através do leite e dos ovos é acrescentada a este número. Por exemplo, quando o pedido diz respeito a um aditivo para mamíferos de lactação e aves poedeiras, os respetivos valores mais elevados nos tecidos comestíveis são acrescentados aos aplicáveis ao consumo de leite e ovos. Quando o pedido diz respeito a um aditivo para peixes produtores de géneros alimentícios, aves poedeiras e mamíferos de lactação, os respetivos valores mais elevados nos tecidos comestíveis são acrescentados aos aplicáveis ao consumo de leite e ovos. Outras combinações são previstas da mesma maneira.
 
 Em certas situações (por exemplo, alguns dos aditivos nutritivos e sensoriais ou aditivos destinados a espécies menores), pode ser adequado refinar subsequentemente a avaliação da exposição humana utilizando valores relativos ao consumo mais realistas, mas mantendo mesmo assim a abordagem mais conservadora. Sempre que possível esta abordagem baseia-se em dados comunitários.
 
@@ -798,7 +814,7 @@ Em certas situações (por exemplo, alguns dos aditivos nutritivos e sensoriais 
 
 **Valores teóricos do consumo humano diário (g de tecidos ou produtos)**
 
-|  | Mamíferos | Aves | Peixes | Outros |
+|  | Mamíferos | Poultry | Food-producing finfish | Outros |
 |---|---|---|---|---|
 | Músculo | 300 | 300 | 300 (*1) |  |
 | Fígado | 100 | 100 | — |  |
@@ -937,7 +953,7 @@ Se a PEC para a contaminação da água subterrânea (PECgw) for inferior a 0,1 
 
 **3.4.1.2. Aditivos para animais aquáticos**
 
-Os aditivos destinados à alimentação animal utilizados em aquicultura podem resultar em contaminação do sedimento e da água. Na avaliação dos riscos ambientais para peixes de viveiro em gaiolas, supõe-se que seja o sedimento o compartimento que suscita preocupação. Para peixes de viveiro em sistemas em terra, considera-se que o efluente que flui para a água superficial constitui o risco ambiental principal.
+Os aditivos para a alimentação animal utilizados em aquicultura podem resultar na contaminação do sedimento e da água. Na avaliação dos riscos ambientais para peixes produtores de géneros alimentícios criados em gaiolas, presume-se que o compartimento que suscita preocupação seja o sedimento. Para peixes produtores de géneros alimentícios criados em sistemas em terra, considera-se que o efluente que flui para a água superficial constitui o risco ambiental principal.
 
 Considerando todos os compostos excretados depositados no sedimento, verificar-se-ia a PEC no caso mais desfavorável para o sedimento (PECsediment). Se a PECsediment (por defeito: 20 cm de profundidade) é inferior a 10 μg/kg de peso húmido, não é exigida outra avaliação.
 
@@ -946,6 +962,48 @@ Se a PEC na água superficial (PECsw) for inferior a 0,1 μg/l, não é exigida 
 Fase I — Árvore de decisão
 
 image
+
+Texto de imagem
+
+O aditivo é uma substância fisiológica/natural de segurança estabelecida?
+
+NÃO
+
+SIM
+
+STOP
+
+O aditivo destina-se apenas a animais não produtores de géneros alimentícios?
+
+NÃO
+
+SIM
+
+STOP
+
+PARA ADITIVOS UTILIZADOS EM ESPÉCIES TERRESTRES
+
+O aditivo tem uma PEC na água subterrânea ≥ 0,1 μg/l ou uma PEC soil ≥ 10 μg/kg-?
+
+PARA ADITIVOS UTILIZADOS EM ESPÉCIES AQUÁTICAS
+
+O aditivo tem uma PEC na água superficial ≥ 0,1 μg/l ou uma PEC sediment ≥ 10 μg/ kg?
+
+NÃO
+
+SIM
+
+NÃO
+
+SIM
+
+STOP
+
+FASE II
+
+STOP
+
+FASE II
 
 **3.4.2. Fase II da avaliação**
 
@@ -963,27 +1021,27 @@ Se o rácio PEC/PNEC previr um risco inaceitável (rácio > 1), o requerente pro
 
 Para além dos compartimentos considerados na Fase I, a PEC para a água superficial tem de ser calculada considerando o escoamento e a drenagem.
 
-Com base em dados não considerados na Fase I, pode calcular-se uma PEC mais refinada para cada compartimento ambiental em causa. Ao estimar a PEC refinada, tem-se em conta o seguinte:
+Com base em dados não considerados na Fase I, pode calcular-se uma PEC mais refinada para cada compartimento ambiental que suscita preocupação. Ao estimar a PEC refinada, tem-se em conta o seguinte:
 
-a) A concentração da(s) substância(s) activa(s)/metabolitos que causam preocupação no estrume/fezes de peixe após a administração do aditivo a animais no nível de dose proposto. Este cálculo inclui a consideração das taxas de dosagem e da quantidade de excreções produzidas;
+a) A concentração da(s) substância(s) ativa(s)/dos metabolitos que suscitam preocupação no estrume/fezes de peixe após a administração do aditivo a animais no nível de dose proposto. Este cálculo inclui a consideração das taxas de dosagem e da quantidade de excreções produzidas;
 
-b) A degradação potencial da(s) substância(s) activa(s)/metabolitos que causam preocupação excretados devido à prática normal de processamento e armazenamento do estrume antes da sua aplicação na terra;
+b) A degradação potencial da(s) substância(s) ativa(s)/dos metabolitos que suscitam preocupação excretados devido à prática normal de processamento e armazenamento do estrume antes da sua aplicação na terra;
 
-c) A adsorção/dessorção da(s) substância(s) activa(s)/metabolitos que causam preocupação em solo ou sedimento para aquicultura, determinada, de preferência, por estudos em solo/sedimento (OCDE 106);
+c) A adsorção/dessorção da(s) substância(s) ativa(s)/dos metabolitos que suscitam preocupação no solo ou no sedimento para a aquicultura, determinada, de preferência, por estudos do solo/sedimento (OCDE 106);
 
-d) Degradação em sistemas de solo e água/sedimento (OCDE 307 e 308, respectivamente); e
+d) Degradação em sistemas de solo e água/sedimento (OCDE 307 e 308, respetivamente); e
 
-e) Outros factores tais como hidrólise, fotólise, evaporação, diluição através de lavra.
+e) Outros fatores tais como hidrólise, fotólise, evaporação, diluição através de lavra.
 
-Para efeitos da Fase II da avaliação dos riscos, adopta-se o maior valor da PEC obtida através destes cálculos para cada um dos compartimentos ambientais em causa.
+Para efeitos da Fase II da avaliação dos riscos, adota-se o maior valor da PEC obtida através destes cálculos para cada um dos compartimentos ambientais que suscitam preocupação.
 
 Se estiver prevista uma persistência elevada no solo/sedimento (tempo para a degradação de 90 % da concentração original do composto: DT90 > 1 ano), é considerado o potencial para acumulação.
 
-São determinadas as concentrações de aditivos (ou metabolitos) que produzem efeitos nocivos graves para vários níveis tróficos nos compartimentos ambientais que causam preocupação. Estes ensaios são, em grande medida, ensaios agudos e deveriam seguir as directrizes da OCDE ou directrizes semelhantes bem estabelecidas. Os estudos para o ambiente terrestre incluem: toxicidade para minhocas; três plantas terrestres; e microrganismos do solo (por exemplo, efeitos na fixação do azoto). Os estudos para o ambiente da água doce incluem: toxicidade em peixes; Daphnia magna; algas; e um organismo que habite no sedimento. Em caso de gaiolas marinhas, são estudadas três espécies das diferentes famílias de organismos que habitam no sedimento.
+São determinadas as concentrações de aditivos (ou metabolitos) que produzem efeitos nocivos graves para vários níveis tróficos nos compartimentos ambientais que suscitam preocupação. Estes ensaios são, em grande medida, ensaios agudos e deveriam seguir as diretrizes da OCDE ou diretrizes semelhantes bem estabelecidas. Os estudos para o ambiente terrestre incluem: toxicidade para as minhocas, para três plantas terrestres e para microrganismos do solo (por exemplo, efeitos na fixação do nitrogénio). Os estudos para o ambiente da água doce incluem: toxicidade para os peixes, para Daphnia magna, para as algas e para um organismo que habite no sedimento. Em caso de gaiolas marinhas, são estudadas três espécies de táxones diferentes de organismos que habitam no sedimento.
 
-Efectua-se o cálculo do valor PNEC para cada compartimento ambiental em estudo. A PNEC é normalmente derivada do valor da toxicidade mais baixa observada nos ensaios supra e da divisão por um factor de segurança de, pelo menos, 100 em função do parâmetro e do número de espécies de ensaio utilizadas.
+Efetua-se o cálculo do valor PNEC para cada compartimento ambiental em causa. A PNEC é normalmente derivada do valor de toxicidade mais baixo observado nos ensaios supra e da divisão por um fator de segurança de pelo menos 100, em função do parâmetro e do número de espécies de ensaio utilizadas.
 
-O potencial de bioacumulação pode ser estimado a partir do valor do coeficiente de partição n-octanol/água, Log Kow. Valores ≥ 3 indicam que a substância pode ser bioacumulável. A fim de avaliar o risco para o envenenamento secundário, considera-se realizar um estudo do factor de bioconcentração (BCF) na fase II B.
+O potencial de bioacumulação pode ser estimado a partir do valor do coeficiente de partição n-octanol/água, Log Kow. Valores ≥ 3 indicam que a substância pode ser bioacumulável. A fim de avaliar o risco de envenenamento secundário, considera-se realizar um estudo do fator de bioconcentração (BCF) na fase II B.
 
 **3.4.2.2. Fase II B (estudos toxicológicos mais pormenorizados)**
 
@@ -1031,13 +1089,13 @@ Reconhece-se que a natureza de alguns aditivos torna difícil definir as condiç
 
 **4.4. Duração de estudos de eficácia a longo prazo com animais-alvo**
 
-Em geral, a duração de experiências de eficácia corresponde ao período de aplicação solicitado.
+Em geral, a duração dos ensaios de eficácia corresponde ao período de aplicação solicitado.
 
-As experiências de eficácia são realizadas de acordo com as práticas agrícolas na União Europeia e com a duração mínima, tal como indicada no anexo IV.
+O ensaios de eficácia são realizadas de acordo com as práticas agrícolas na União Europeia e com a duração mínima, tal como indicada no anexo IV.
 
-Se um aditivo for aplicado durante um período específico e mais curto que o estabelecido pela definição de categoria animal, é administrado de acordo com as condições propostas de utilização. Contudo, o período de observação não é mais curto que 28 dias e envolve o parâmetro relevante (por exemplo, para porcas de reprodução o número de leitões nascidos vivos ao considerar o período de gestação, ou o número e peso de leitões desmamados ao considerar o período de lactação).
+No caso das espécies menores para as quais o anexo IV não estabelece um período mínimo de duração dos estudos, a duração mínima deve corresponder à da espécie principal fisiologicamente aparentada, conforme aplicável. No caso de outras espécies e categorias de animais para as quais o anexo IV não estabelece um período mínimo de duração dos estudos, a duração mínima é de 42 dias para os animais em crescimento (desde o nascimento até ao abate ou à entrada no período de reprodução) e de 56 dias para os animais adultos (a partir da entrada no período de reprodução).
 
-Para outras espécies ou categorias animais para as quais não foi estabelecido no anexo IV um período mínimo de duração dos estudos, é tomado em conta um período de administração, de acordo com as condições propostas de utilização.
+Se um aditivo for aplicado durante um período específico mais curto do que o normalmente aplicado à espécie ou categoria animal, é administrado de acordo com as condições propostas de utilização. Contudo, o período de observação não pode ser mais curto que 28 dias e deve envolver os parâmetros relevantes (por exemplo, no caso das porcas, o número de leitões nascidos vivos tendo em conta o período de gestação, ou o número e peso dos leitões desmamados tendo em conta o período de lactação).
 
 **4.5. Requisitos de eficácia para categorias de aditivos e grupos funcionais**
 

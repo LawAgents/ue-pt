@@ -8,11 +8,11 @@ year: 2019
 date: 2019-06-20
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-09-30
-consolidated_celex: "02019R1021-20260930"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02019R1021-20260930"
+last_amended: 2026-12-16
+consolidated_celex: "02019R1021-20261216"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02019R1021-20261216"
 eli: "http://data.europa.eu/eli/reg/2019/1021/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-20
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 ---
 
@@ -23,16 +23,16 @@ Este ato está dividido em partes. Cada parte é um ficheiro; os números de art
 | parte | caminho | primeiro artigo | último artigo |
 |---|---|---|---|
 | Artigo 1.º a Assinatura | regulamentos/2019/regulamento-ue-2019-1021/regulamento-ue-2019-1021-artigo-1-a-assinatura.md | 1.º | 22.º |
-| Anexo I a Anexo VI | regulamentos/2019/regulamento-ue-2019-1021/regulamento-ue-2019-1021-anexo-i-a-anexo-vi.md |  |  |
-| Anexo VII | regulamentos/2019/regulamento-ue-2019-1021/regulamento-ue-2019-1021-anexo-vii.md |  |  |
+| Anexo I a Anexo IV | regulamentos/2019/regulamento-ue-2019-1021/regulamento-ue-2019-1021-anexo-i-a-anexo-iv.md |  |  |
+| Anexo V a Anexo VII | regulamentos/2019/regulamento-ue-2019-1021/regulamento-ue-2019-1021-anexo-v-a-anexo-vii.md |  |  |
 
 ## Estrutura
 
 - Assinatura (regulamento-ue-2019-1021-artigo-1-a-assinatura.md)
-- Anexo I (regulamento-ue-2019-1021-anexo-i-a-anexo-vi.md)
-- Anexo II (regulamento-ue-2019-1021-anexo-i-a-anexo-vi.md)
-- Anexo III (regulamento-ue-2019-1021-anexo-i-a-anexo-vi.md)
-- Anexo IV (regulamento-ue-2019-1021-anexo-i-a-anexo-vi.md)
-- Anexo V (regulamento-ue-2019-1021-anexo-i-a-anexo-vi.md)
-- Anexo VI (regulamento-ue-2019-1021-anexo-i-a-anexo-vi.md)
-- Anexo VII (regulamento-ue-2019-1021-anexo-vii.md)
+- Anexo I (regulamento-ue-2019-1021-anexo-i-a-anexo-iv.md)
+- Anexo II (regulamento-ue-2019-1021-anexo-i-a-anexo-iv.md)
+- Anexo III (regulamento-ue-2019-1021-anexo-i-a-anexo-iv.md)
+- Anexo IV (regulamento-ue-2019-1021-anexo-i-a-anexo-iv.md)
+- Anexo V (regulamento-ue-2019-1021-anexo-v-a-anexo-vii.md)
+- Anexo VI (regulamento-ue-2019-1021-anexo-v-a-anexo-vii.md)
+- Anexo VII (regulamento-ue-2019-1021-anexo-v-a-anexo-vii.md)

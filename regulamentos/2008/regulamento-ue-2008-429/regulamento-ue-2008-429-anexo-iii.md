@@ -8,11 +8,11 @@ year: 2008
 date: 2008-04-25
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2021-03-27
-consolidated_celex: "02008R0429-20210327"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02008R0429-20210327"
+last_amended: 2026-12-16
+consolidated_celex: "02008R0429-20261216"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02008R0429-20261216"
 eli: "http://data.europa.eu/eli/reg/2008/429/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-20
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2008-429"
 part: "Anexo III"
@@ -82,7 +82,7 @@ Nos restantes casos, aplica-se toda a secção 3 do anexo II.
 
 Para substâncias xenobióticas (
 
-18
+15
 
 ): aplica-se toda a subsecção 3.1 do anexo II.
 
@@ -177,7 +177,7 @@ Aditivos de silagem
 
 São efectuados ensaios separados para demonstrar o efeito solicitado no processo de silagem (
 
-19
+16
 
 ). As experiências são realizadas com um exemplo de cada uma das seguintes categorias (sempre que estejam envolvidas todas as forragens ou algumas forragens não especificadas):
 
@@ -241,7 +241,7 @@ Aplica-se na íntegra para cada aditivo a subsecção 3.3 do anexo II.
 
 2. Para substâncias que acrescentam ou restituem a cor em alimentos para animais, os estudos referidos na subsecção 3.1 da secção III são executados em animais alimentados com o aditivo na dose recomendada. Os elementos de prova podem igualmente ser apresentados por referência à literatura científica existente. Aplicam-se as subsecções 3.2 e 3.4 da secção III do anexo II;
 
-3. Para substâncias que afectam favoravelmente a cor de peixes ou aves ornamentais, são exigidos os estudos referidos na subsecção 3.1 da secção III do anexo II e executados em animais alimentados com o aditivo na dose recomendada. Os elementos de prova podem igualmente ser apresentados por referência à literatura científica existente. Contudo, não é exigido o cumprimento das subsecções 3.2 e 3.4.
+3. Para substâncias que afetam favoravelmente a cor de espécies aquáticas ornamentais ou aves ornamentais, são exigidos os estudos referidos na secção III, subsecção 3.1, do anexo II, os quais são realizados em animais alimentados com o aditivo na dose recomendada. Os elementos de prova podem igualmente ser apresentados por referência à literatura científica existente. Contudo, não é exigido o cumprimento das subsecções 3.2 e 3.4.
 
 **2.1.4. Secção IV: Estudos referentes à eficácia do aditivo**
 
@@ -255,9 +255,9 @@ b) Para substâncias que conferem ou restituem a cor dos alimentos para animais:
 
 São apresentadas provas de eficácia pelos estudos de laboratório adequados que reflictam as condições de utilização pretendidas em comparação com alimentos para animais de controlo;
 
-c) Para substâncias que afectam favoravelmente a cor de peixes e pássaros ornamentais:
+c) Para substâncias que afetam favoravelmente a cor de espécies aquáticas ornamentais ou aves ornamentais:
 
-São executados estudos que demonstram o(s) efeito(s) em animais alimentados com o aditivo nos níveis recomendados de utilização. As mudanças de cor são medidas utilizando a metodologia adequada. As provas de eficácia podem igualmente ser apresentadas por outros estudos experimentais (por exemplo, disponibilidade biológica) ou por referência à literatura científica.
+são realizados estudos que demonstram o(s) efeito(s) em animais alimentados com o aditivo nos níveis recomendados de utilização. As mudanças de cor são medidas utilizando a metodologia adequada. As provas de eficácia podem igualmente ser apresentadas por meio de outros estudos experimentais (por exemplo, biodisponibilidade) ou por referência à literatura científica.
 
 **2.1.5. Secção V: Plano de monitorização pós-comercialização**
 
@@ -295,15 +295,15 @@ Além disso:
 
 Para todos os grupos de aromatizantes, são sempre fornecidos, quando disponíveis, o(s) número(s) de identificação em causa (como o do FLAVIS (
 
-20
+17
 
 ), o do Conselho da Europa (
 
-21
+18
 
 ), o do CMPAA, o do CAS (
 
-22
+19
 
 ) ou qualquer outro sistema de numeração internacionalmente aceite) utilizado(s) especificamente para a identificação dos produtos aromatizantes nos alimentos para animais e nos géneros alimentícios.
 
@@ -311,7 +311,7 @@ Para todos os grupos de aromatizantes, são sempre fornecidos, quando disponíve
 
 A caracterização dos produtos naturais definidos botanicamente inclui o nome científico da planta de origem, a sua classificação botânica (família, género, espécie, subespécie e variedade, se adequado) e os nomes e sinónimos comuns em tantas línguas europeias quanto possível ou noutra(s) língua(s) (tal como a(s) do(s) lugar(es) de cultivo ou origem), quando disponível. São indicadas as partes da planta utilizadas (folhas, flores, sementes, frutos, tubérculos, etc.) e, para plantas menos conhecidas, o lugar de cultivo, os critérios de identificação e outros aspectos relevantes destas plantas. São identificados e quantificados os componentes principais do extracto e é apresentada a sua gama ou variabilidade. É dada atenção especial a impurezas, tal como mencionado na subsecção 2.1.4 do anexo II. São igualmente relatadas as concentrações de substâncias que levantam preocupação a nível toxicológico (
 
-23
+20
 
 ) para seres humanos ou animais, que podem ocorrer na planta a partir da qual o extracto é produzido.
 
@@ -331,7 +331,7 @@ Aplica-se a totalidade da subsecção 2.3 do anexo II.
 
 No caso dos produtos naturais não quimicamente bem definidos, de modo geral misturas complexas de muitos compostos obtidos por um processo de extracção, é apresentada uma descrição pormenorizada do processo de extracção. Recomenda-se que a descrição utilize a terminologia relevante tal como óleo essencial, absoluto, tintura, extracto e termos relacionados (
 
-24
+21
 
 ), utilizados amplamente para produtos aromatizantes botanicamente definidos para descrever o processo de extracção. São especificados os solventes de extracção utilizados, as precauções tomadas para evitar resíduos de solventes e os níveis de resíduos sempre que estes levantem uma preocupação a nível toxicológicos e se a sua presença for inevitável. Os termos utilizados para caracterizar o extracto podem incluir uma referência ao método de extracção.
 
@@ -361,11 +361,11 @@ Se estas substâncias forem aromatizantes autorizados para seres humanos, a segu
 
 Em todos os outros casos diferentes do caso em que ambos os níveis de ingestão sejam semelhantes, tal como no caso em que o nível de ingestão pelo animal-alvo proposto pelo requerente seja substancialmente mais alto que o do ser humano através dos géneros alimentícios, ou em que a substância não esteja autorizada para géneros alimentícios, a segurança para os animais-alvo pode ser avaliada tendo em conta os seguintes dados: o princípio do limiar de preocupação a nível toxicológico (
 
-25
+22
 
 ), dados metabólicos e toxicológicos disponíveis para compostos conexos, e consideração do alerta de estrutura química (seguindo, por analogia, o Regulamento (CE) n.º 1565/2000 da Comissão, de 18 de Julho de 2000, que estabelece as medidas necessárias para a adopção de um programa de avaliação em aplicação do Regulamento (CE) n.º 2232/96 do Parlamento Europeu e do Conselho (
 
-26
+23
 
 ).
 
@@ -653,7 +653,7 @@ Aplica-se a totalidade da subsecção 3.4 do anexo II.
 
 **5.4. Secção IV: Estudos referentes à eficácia do aditivo**
 
-Estes aditivos protegem os animais dos resultados de uma invasão de Eimeria spp. ou Histomonas meleagridis. É dada importância aos elementos de prova dos efeitos específicos do aditivo (por exemplo, espécies controladas) e das suas propriedades profilácticas (por exemplo, redução da morbilidade, mortalidade, contagem de oocistos e índice de lesões). São facultadas, se necessário, as informações sobre o efeito no crescimento e na conversão alimentar (aves de engorda, poedeiras de substituição e coelhos), os efeitos na eclosibilidade (aves de reprodução).
+Estes aditivos protegem os animais das consequências de uma invasão de Eimeria spp. ou Histomonas meleagridis. É dada importância aos elementos de prova dos efeitos específicos do aditivo (por exemplo, espécies controladas) e das suas propriedades profiláticas (por exemplo, redução da morbilidade, mortalidade, contagem de oocistos e índice de lesões). São facultadas, se necessário, as informações sobre o efeito no crescimento e na conversão alimentar (aves de engorda, poedeiras de substituição e coelhos) e os efeitos na eclosibilidade (aves de reprodução).
 
 Os dados de eficácia exigidos derivam a partir de três tipos de experiências com animais-alvo:
 
@@ -671,7 +671,7 @@ Esta secção do anexo II aplica-se ao abrigo do disposto no n.º 3, alínea g),
 
 **6. EXTRAPOLAÇÃO DE ESPÉCIES PRINCIPAIS PARA ESPÉCIES MENORES**
 
-As espécies menores estão definidas no n.º 2 do artigo 1.º do presente regulamento.
+«Espécies principais» e «espécies menores» estão definidas no artigo 1.º, n.ºs 2 e 3, do presente regulamento.
 
 Normalmente, aceitar-se-á uma candidatura mais reduzida para uma proposta de extensão da autorização do uso numa espécie próxima, do ponto de vista fisiológico, de outra espécie para a qual a utilização do aditivo já tenha sido concedida.
 
@@ -697,7 +697,7 @@ Aplica-se a secção II do anexo II do seguinte modo:
 
 Aplicam-se os requisitos para as diferentes categorias/grupos funcionais de aditivos.
 
-Em princípio, não são exigidos estudos de tolerância para as espécies menores se o aditivo revelar uma ampla margem de segurança (pelo menos, um factor de dez) nas espécies principais fisiologicamente semelhantes.
+Se três espécies-alvo principais (incluindo mamíferos monogástricos e ruminantes e aves de capoeira) revelarem uma margem semelhante e ampla de segurança, não são exigidos estudos de tolerância adicionais para espécies menores não semelhantes fisiologicamente (por exemplo, cavalos ou coelhos). Sempre que for exigida tolerância, a duração dos estudos para as espécies menores (exceto coelhos) é de, pelo menos, 28 dias para animais em crescimento e 42 dias para animais adultos. Para coelhos, aplicam-se as seguintes durações: 28 dias para coelhos de engorda e um ciclo (desde a inseminação até ao fim do período de desmame) para coelhas. Se o pedido diz respeito a coelhos não desmamados e desmamados, seria considerado suficiente um período de 49 dias (com início uma semana após o nascimento) e tem de incluir as coelhas até ao desmame. Para peixes produtores de géneros alimentícios (com exceção dos salmonídeos) é exigido um período de 90 dias.
 
 Se três espécies-alvo principais (incluindo mamíferos monogástricos e ruminantes e aves de capoeira) revelarem uma margem de segurança semelhante e ampla, não seria exigido um estudo de tolerância adicional para espécies menores não semelhantes fisiologicamente (por exemplo, cavalos ou coelhos). Sempre que for exigida tolerância, a duração dos estudos para as espécies menores (excepto coelhos) é de, pelo menos, 28 dias para animais em crescimento e 42 dias para animais adultos. Para coelhos, aplicam-se as seguintes durações: Coelhos de engorda: 28 dias; Coelhas reprodutoras: Um ciclo (desde a inseminação até ao fim do período de desmame). Se se solicitar a aplicação em coelhos não desmamados e desmamados, seria considerado suficiente um período de 49 dias (com início uma semana após o nascimento) e deve incluir as coelhas até ao desmame. Para peixes (com excepção de salmonídeos) é exigido um período de 90 dias.
 
@@ -715,33 +715,33 @@ Se a espécie menor não for fisiologicamente semelhante a uma espécie principa
 
 Apenas é necessária a quantificação do resíduo marcador em tecidos e produtos comestíveis quando a proximidade metabólica for dada ou demonstrada. Em todos os restantes casos, aplica-se plenamente a subsecção 3.2.1.2 do anexo II.
 
-6.3.2.3. Avaliação de segurança para o consumidor
+6.3.2.3. Avaliação da segurança para o consumidor
 
 Proposta de Limites Máximos de Resíduos (LMR)
 
-A definição de LMR pode ser feita supondo-se que não se verifica nenhuma diferença significativa no teor de resíduos nos tecidos comestíveis de espécies menores em comparação com uma espécie principal semelhante.
+A fixação de LMR pode ser feita partindo do pressuposto de que não se verifica nenhuma diferença significativa no teor de resíduos nos tecidos comestíveis de espécies menores em comparação com uma espécie principal semelhante.
 
-Os LMR podem ser extrapolados em classes de animais do seguinte modo:
+Os LMR podem ser extrapolados dentro de cada classe de animais do seguinte modo:
 
 — de ruminantes principais em crescimento para todos os ruminantes em crescimento,
 
 — de leite de vacas leiteiras para leite de outros ruminantes leiteiros,
 
-— de suínos para todos os mamíferos monogástricos, com exclusão dos cavalos,
+— de porcos para todos os mamíferos monogástricos, com exclusão dos cavalos,
 
-— de galinhas ou perus para outras aves de capoeira,
+— de frangos ou perus para outras aves de capoeira,
 
-— de galinhas poedeiras para outras aves poedeiras, e
+— de galinhas poedeiras para outras aves poedeiras e
 
-— de salmonídeos para todas as espécies de pescado.
+— de salmonídeos para todos os peixes produtores de géneros alimentícios.
 
-Os LMR para cavalos poderiam ser extrapolados quando existem LMR para um ruminante principal e um mamífero monogástrico principal.
+Os LMR para os cavalos poderiam ser extrapolados quando existem LMR para um ruminante principal e um mamífero monogástrico principal.
 
-Se forem derivados LMR idênticos em gado bovino (ou ovino), suínos e galinhas (ou aves de capoeira), que representem espécies principais com capacidades metabólicas e composição de tecido diferentes, pode igualmente ser definido o mesmo LMR para ovinos, equídeos e coelhos, o que significa que é considerada possível uma extrapolação para todos os animais produtores de géneros alimentícios, excepto peixes. Considerando a orientação do Comité dos Medicamentos para Uso Veterinário (CMUV) (
+Se forem derivados LMR idênticos em gado vacum (ou ovelhas), porcos e frangos (ou aves de capoeira), que representem espécies principais com capacidades metabólicas e composição de tecido diferentes, pode igualmente ser definido o mesmo LMR para ovinos, equídeos e coelhos, o que significa que é considerada possível uma extrapolação para todos os animais produtores de géneros alimentícios, exceto animais aquáticos produtores de géneros alimentícios. Considerando a orientação do Comité dos Medicamentos para Uso Veterinário (CMUV) (
 
-27
+24
 
-), na definição de LMR para salmonídeos e outro pescado, que já permite uma extrapolação de LMR no músculo de uma espécie principal para salmonídeos e outro pescado desde que as substâncias de origem sejam aceitáveis como resíduo marcador para o LMR no músculo e na pele, os LMR podem ser extrapolados para todos os animais produtores de géneros alimentícios.
+), na definição de LMR para salmonídeos e outros peixes produtores de géneros alimentícios, que já permite uma extrapolação de LMR no músculo de uma espécie principal para salmonídeos e outros peixes produtores de géneros alimentícios desde que as substâncias de origem sejam aceitáveis como resíduo marcador para o LMR no músculo e na pele, os LMR podem ser extrapolados para todos os animais produtores de géneros alimentícios.
 
 Estão disponíveis métodos analíticos para monitorizar resíduos no tecido e produtos comestíveis de todos os animais produtores de géneros alimentícios.
 

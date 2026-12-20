@@ -8,11 +8,11 @@ year: 2019
 date: 2019-06-20
 status: "em vigor"
 text_version: "consolidado"
-last_amended: 2026-09-30
-consolidated_celex: "02019R1021-20260930"
-source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02019R1021-20260930"
+last_amended: 2026-12-16
+consolidated_celex: "02019R1021-20261216"
+source: "https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX:02019R1021-20261216"
 eli: "http://data.europa.eu/eli/reg/2019/1021/oj"
-retrieved: 2026-10-21
+retrieved: 2026-12-20
 legal_notice: "Texto sem valor legal: só o Jornal Oficial da União Europeia faz fé. Confirma no EUR-Lex antes de o usares. Não substitui aconselhamento jurídico."
 part_of: "regulamento-ue-2019-1021"
 part: "Artigo 1.º a Assinatura"
@@ -56,6 +56,12 @@ Para efeitos do presente regulamento, entende-se por:
 
 13) «Material acumulado», substâncias, misturas ou artigos acumulados pelo detentor que consistam em qualquer das substâncias enumeradas nos anexos I ou II, ou que as contenham;
 
+14) «Prontidão da defesa», o estado de preparação de um Estado-Membro ou de vários Estados-Membros para responder a uma crise, na aceção do artigo 1.º, ponto 10, da Diretiva 2009/81/CE do Parlamento Europeu e do Conselho (
+
+1
+
+), relacionada com a defesa.
+
 ## Artigo 3.º — Controlo do fabrico, da colocação no mercado e da utilização, e inclusão de substâncias nas listas
 
 1. São proibidos o fabrico, a colocação no mercado e a utilização das substâncias inscritas no anexo I, por si só, em misturas ou em artigos, sem prejuízo do disposto no artigo 4.º.
@@ -65,6 +71,8 @@ Para efeitos do presente regulamento, entende-se por:
 3. No âmbito dos sistemas de avaliação e de autorização aplicáveis às substâncias existentes e novas ao abrigo da legislação aplicável da União, os Estados-Membros e a Comissão devem ter em conta os critérios estabelecidos no anexo D, ponto 1, da Convenção e adotar as medidas adequadas para controlar as substâncias existentes e prevenir o fabrico, a colocação no mercado e a utilização de novas substâncias que apresentem características de POP.
 
 4. Ao elaborar uma proposta dirigida ao Conselho, nos termos do artigo 218.º, n.º 9, do TFUE, tendo em vista a inclusão de substâncias nas listas nos termos das disposições da Convenção, a Comissão é assistida pela Agência Europeia dos Produtos Químicos (a seguir designada «Agência»), criada pelo Regulamento (CE) n.º 1907/2006, como referido no artigo 8.º, n.º 1, alínea c). As autoridades competentes dos Estados-Membros podem apresentar à Comissão propostas de inclusão de substâncias nas listas. Nas etapas seguintes do processo de inclusão de substâncias, a Agência assiste a Comissão e as autoridades competentes dos Estados-Membros, como referido no artigo 8.º, n.º 1, alínea e).
+
+4-A. Ao recolher, avaliar e apresentar informações relacionadas com considerações socioeconómicas nos termos do anexo F da Convenção para efeitos da avaliação da gestão dos riscos a que se referem o artigo 8.º, n.ºs 7 e 8, da Convenção, a Comissão e os Estados-Membros devem ter devidamente em conta a prontidão da defesa e as especificidades do setor da defesa, incluindo o impacto nas cadeias de abastecimento da produção no setor da defesa.
 
 5. A Comissão e a Agência colaboram com as autoridades competentes dos Estados-Membros e disponibilizam-lhes informações em todas as fases do processo a que se referem os n.ºs 3 e 4.
 
@@ -112,7 +120,7 @@ A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 18.º,
 
 O detentor deve gerir o material acumulado de uma forma segura, eficiente e que respeite o ambiente, nos termos dos limiares e dos requisitos estabelecidos na Diretiva 2012/18/UE do Parlamento Europeu e do Conselho (
 
-1
+2
 
 ) e adotando todas as medidas adequadas para assegurar que o material acumulado seja gerido de modo a proteger a saúde humana e o ambiente.
 
@@ -128,7 +136,7 @@ Esses planos de ação devem incluir medidas de promoção do desenvolvimento e,
 
 3. Ao apreciarem propostas de construção de novas instalações ou de alteração significativa das instalações existentes que utilizam processos que libertam substâncias químicas enumeradas no anexo III, sem prejuízo da Diretiva 2010/75/UE do Parlamento Europeu e do Conselho (
 
-2
+3
 
 ), os Estados-Membros devem considerar prioritariamente processos, técnicas ou práticas alternativas de utilidade equivalente, mas que evitem a formação e a libertação das substâncias enumeradas no anexo III.
 
@@ -138,7 +146,7 @@ Esses planos de ação devem incluir medidas de promoção do desenvolvimento e,
 
 2. Não obstante o disposto na Diretiva 96/59/CE do Conselho (
 
-3
+4
 
 ), os resíduos que consistam em qualquer das substâncias enumeradas no anexo IV do presente regulamento, que as contenham ou que estejam por elas contaminados, devem ser eliminados ou valorizados, sem demora indevida e nos termos do anexo V, parte 1, do presente regulamento, de uma forma que garanta que o teor de POP seja destruído ou irreversivelmente transformado, de modo a que os resíduos e as libertações remanescentes não apresentem características de POP.
 
@@ -267,6 +275,8 @@ f) Dados estatísticos e de monitorização anuais sobre o fabrico e a colocaç�
 Os Estados-Membros devem atualizar o relatório anualmente, na medida em que haja novos dados ou novas informações disponíveis e, caso contrário. pelo menos, de três em três anos.
 
 Os Estados-Membros devem fornecer o acesso às informações contidas nos relatórios à Comissão e à Agência.
+
+Sempre que necessário, os Estados-Membros podem estabelecer derrogações do presente artigo por razões de proteção de interesses da União ou nacionais de defesa, para proteger informações sensíveis, desde que essas derrogações não prejudiquem o cumprimento, pela União ou pelos Estados-Membros, se for caso disso, das suas obrigações em matéria de comunicação de informações ao abrigo da Convenção.
 
 2. Se um Estado-Membro partilhar as informações a que se refere o n.º 1, alínea e), com a Agência Europeia do Ambiente (AEA), deve indicá-lo no relatório, considerando-se, assim, que cumpriu as suas obrigações de comunicação de informações decorrentes daquela disposição.
 
